@@ -4,6 +4,7 @@
 
 id: early-stage-1
 name: Early Stage 1
+short: ES1
 syllabus: NSW Mathematics K–10 (2022)
 sources: "Sources: NESA Mathematics K–10 Syllabus (2022), Early Stage 1 outcomes, content and teaching advice"
 
@@ -12,6 +13,7 @@ canvas:
   title: Early Stage 1 Maths Thinking Masters
   url: https://claude.ai/artifact/CGnNiqghwg9xZHPPTRTn9E
   created: "2026-12-02T02:32:27Z"
+  logo_url: /_blob/b6e793092fb7759e6f9c9ed756dc82b4   # the logo uploaded to this canvas
 
 # ---------------------------------------------------------------------------
 # Student masters, in print order.

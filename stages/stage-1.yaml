@@ -4,6 +4,7 @@
 
 id: stage-1
 name: Stage 1
+short: S1
 syllabus: NSW Mathematics K–10 (2022)
 sources: "Sources: NESA Mathematics K–10 Syllabus (2022), Stage 1 outcomes, content and teaching advice"
 
@@ -11,6 +12,7 @@ canvas:
   title: Stage 1 Maths Thinking Masters
   url: https://claude.ai/artifact/KWdYRecYiWrh4VCkk6V9kE
   created: "2026-12-02T03:00:00Z"
+  logo_url: /_blob/4a07ff389a60f342c1914e646de1e21f   # the logo uploaded to this canvas
 
 # Wording on the student sheets. Stage 1 students record more of their own thinking.
 voice:

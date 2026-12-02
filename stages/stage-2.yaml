@@ -4,6 +4,7 @@
 
 id: stage-2
 name: Stage 2
+short: S2
 syllabus: NSW Mathematics K–10 (2022)
 sources: "Sources: NESA Mathematics K–10 Syllabus (2022), Stage 2 outcomes, content and teaching advice"
 
@@ -11,6 +12,7 @@ canvas:
   title: Stage 2 Maths Thinking Masters
   url: https://claude.ai/artifact/5DSvFoEkNzPF1e7ZghH49T
   created: "2026-12-02T03:00:00Z"
+  logo_url: /_blob/bd4b10f9140ccd537cd13a5ddec0ec68   # the logo uploaded to this canvas
 
 voice:
   scribe: "Write your thinking. Use maths words."

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} · {{ site.organisation }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --navy: #162b67; --navy-2: #22397f; --ink: #1a1a1a; --muted: #4a5068; --line: #d6dae6; --tint: #eef1f8; --bg: #f7f8fb; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); line-height: 1.45; }
+a { color: var(--navy); }
+.hero { background: var(--navy); color: #fff; padding: 22px 24px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.hero img { height: 76px; width: auto; }
+.hero h1 { margin: 0; font-size: clamp(22px, 3vw, 30px); line-height: 1.15; }
+.hero p { margin: 4px 0 0; font-size: 15px; opacity: .92; max-width: 60ch; }
+main { max-width: 1240px; margin: 0 auto; padding: 18px 20px 40px; }
+.controls { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: grid; gap: 14px; }
+.search { display: flex; flex-direction: column; gap: 6px; }
+.search label, .control-label { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.search input { font: inherit; font-size: 16px; padding: 11px 14px; border: 1.5px solid #b9c0d4; border-radius: 10px; width: 100%; }
+.search input:focus { outline: 3px solid #9fb2e6; border-color: var(--navy); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.chip { font: inherit; font-size: 14px; font-weight: 600; padding: 9px 14px; min-height: 44px; border-radius: 999px; border: 1.5px solid #b9c0d4; background: #fff; color: var(--ink); cursor: pointer; }
+.chip:hover { border-color: var(--navy); }
+.chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.chip:focus-visible, .btn:focus-visible { outline: 3px solid #9fb2e6; outline-offset: 2px; }
+.packs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; font-size: 14px; color: var(--muted); }
+.btn { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; text-decoration: none; padding: 9px 13px; min-height: 40px; border-radius: 9px; background: var(--tint); color: var(--navy); border: 1px solid #cdd5ea; }
+.btn:hover { background: #dfe5f4; }
+.btn.primary { background: var(--navy); color: #fff; border-color: var(--navy); }
+.btn.primary:hover { background: var(--navy-2); }
+.status { margin: 16px 2px 10px; font-size: 14px; color: var(--muted); }
+.group-title { margin: 26px 2px 10px; font-size: 19px; color: var(--navy); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+.thumb { aspect-ratio: 794 / 1123; max-height: 300px; width: 100%; background: var(--tint); display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--line); overflow: hidden; }
+.thumb img { width: 100%; height: 100%; object-fit: contain; object-position: top; background: #fff; }
+.thumb span { font-size: 13px; color: var(--muted); padding: 12px; text-align: center; }
+.body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.card h3 { margin: 0; font-size: 17px; line-height: 1.25; }
+.tag { align-self: flex-start; font-size: 12px; font-weight: 700; color: var(--navy); background: var(--tint); border-radius: 999px; padding: 3px 9px; }
+.use { margin: 0; font-size: 14px; }
+.codes { margin: 0; font-size: 12.5px; color: var(--muted); }
+details { font-size: 13px; color: var(--muted); }
+summary { cursor: pointer; font-weight: 600; color: var(--navy); }
+.links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 4px; }
+.empty { padding: 30px; text-align: center; color: var(--muted); background: #fff; border: 1px dashed var(--line); border-radius: 14px; }
+footer { max-width: 1240px; margin: 0 auto; padding: 0 20px 30px; font-size: 13px; color: var(--muted); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="{{ base }}cedow-logo-white.png" alt="{{ site.organisation }}">
+  <div>
+    <h1>{{ site.title }}</h1>
+    <p>{{ site.subtitle }}</p>
+  </div>
+</header>
+<main>
+  <section class="controls" aria-label="Find a tool">
+    <div class="search">
+      <label for="q">Search</label>
+      <input id="q" type="search" placeholder="Try: fraction, Frayer, number line, area, graph…" autocomplete="off">
+    </div>
+    <div>
+      <span class="control-label" id="stage-label">Stage</span>
+      <div class="row" role="group" aria-labelledby="stage-label" id="stages">
+        <button class="chip" type="button" data-stage="" aria-pressed="true">All stages</button>
+        {%- for s in stages %}
+        <button class="chip" type="button" data-stage="{{ s.id }}" aria-pressed="false">{{ s.name }}</button>
+        {%- endfor %}
+      </div>
+    </div>
+    <div>
+      <span class="control-label" id="group-label">Type</span>
+      <div class="row" role="group" aria-labelledby="group-label" id="groups">
+        <button class="chip" type="button" data-group="" aria-pressed="true">Everything</button>
+        {%- for g in groups %}
+        <button class="chip" type="button" data-group="{{ g }}" aria-pressed="false">{{ g }}</button>
+        {%- endfor %}
+      </div>
+    </div>
+  </section>
+  <div class="packs">
+    <span>Whole stage packs (PDF):</span>
+    {%- for s in stages %}
+    <a class="btn" href="{{ s.pack }}" target="_blank" rel="noopener">{{ s.name }}</a>
+    {%- endfor %}
+  </div>
+  <p class="status" id="status" aria-live="polite"></p>
+  <div id="results"></div>
+</main>
+<footer>
+  {{ site.organisation }} · Built from the NESA Mathematics K–10 Syllabus (2022) outcomes, content and teaching advice. Print PDFs on A4 at actual size (100%).
+</footer>
+<script>
+const DATA = {{ data_json }};
+const STAGES = {{ stages | tojson }};
+const GROUPS = {{ groups | tojson }};
+const stageName = Object.fromEntries(STAGES.map(s => [s.id, s.name]));
+const stageShort = Object.fromEntries(STAGES.map(s => [s.id, s.short]));
+const state = { q: "", stage: "", group: "" };
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const strip = s => String(s ?? "").replace(/<[^>]*>/g, "");
+
+function matches(item) {
+  if (state.group && item.group !== state.group) return false;
+  const entries = state.stage ? item.stages.filter(e => e.stage === state.stage) : item.stages;
+  if (!entries.length) return false;
+  if (!state.q) return true;
+  const hay = [item.title, item.group, ...entries.flatMap(e => [e.use, e.advice, e.codes, stageName[e.stage]])]
+    .map(strip).join(" ").toLowerCase();
+  return state.q.toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w));
+}
+
+function card(item) {
+  const entries = state.stage ? item.stages.filter(e => e.stage === state.stage) : item.stages;
+  const first = entries[0];
+  const links = entries.map(e =>
+    `<a class="btn${entries.length === 1 ? " primary" : ""}" href="${esc(e.pdf)}" target="_blank" rel="noopener" ` +
+    `aria-label="${esc(item.title)}, ${esc(stageName[e.stage])} PDF">${entries.length === 1 ? "Open PDF · " : ""}${esc(stageShort[e.stage])}</a>`).join("");
+  const advice = first.advice ? `<details><summary>From the teaching advice</summary><p>${first.advice}</p></details>` : "";
+  return `<article class="card">
+    <div class="thumb"><img src="${esc(first.thumb)}" alt="Preview of ${esc(item.title)}" loading="lazy"
+      onerror="this.replaceWith(Object.assign(document.createElement('span'), {textContent: 'Preview not available yet'}))"></div>
+    <div class="body">
+      <span class="tag">${esc(item.group)}</span>
+      <h3>${esc(item.title)}</h3>
+      ${first.use ? `<p class="use">${first.use}</p>` : ""}
+      ${first.codes ? `<p class="codes">${esc(first.codes)}</p>` : ""}
+      ${advice}
+      <div class="links">${entries.length > 1 ? '<span class="codes" style="align-self:center">PDF:</span>' : ""}${links}</div>
+    </div>
+  </article>`;
+}
+
+function render() {
+  const shown = DATA.filter(matches);
+  const results = document.getElementById("results");
+  const where = [state.stage ? stageName[state.stage] : "all stages", state.group || "everything"].join(" · ");
+  document.getElementById("status").textContent = `${shown.length} result${shown.length === 1 ? "" : "s"} (${where})`;
+  if (!shown.length) { results.innerHTML = `<div class="empty">Nothing matches. Try another word or clear the filters.</div>`; return; }
+  results.innerHTML = GROUPS.concat(["Tools"]).map(g => {
+    const inGroup = shown.filter(i => i.group === g);
+    return inGroup.length ? `<h2 class="group-title">${esc(g)}</h2><div class="grid">${inGroup.map(card).join("")}</div>` : "";
+  }).join("");
+}
+
+function wire(containerId, key) {
+  const buttons = document.querySelectorAll(`#${containerId} .chip`);
+  buttons.forEach(b => b.addEventListener("click", () => {
+    buttons.forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    state[key] = b.dataset[key === "stage" ? "stage" : "group"];
+    render();
+  }));
+}
+wire("stages", "stage");
+wire("groups", "group");
+document.getElementById("q").addEventListener("input", e => { state.q = e.target.value.trim(); render(); });
+render();
+</script>
+</body>
+</html>

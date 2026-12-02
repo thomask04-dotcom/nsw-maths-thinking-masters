@@ -1,0 +1,18 @@
+# Website settings for the tool finder (docs/index.html, served by GitHub Pages).
+# site_url: where docs/ is published. Links in the finder are absolute so the finder also
+# works when its code is pasted into Google Sites (Insert > Embed > Embed code).
+site_url: https://thomask04-dotcom.github.io/nsw-maths-thinking-masters/
+title: Maths Thinking Tools
+subtitle: Blackline masters, tools and teacher notes for NSW Mathematics K–10 (2022), Early Stage 1 to Stage 3
+organisation: Catholic Education Diocese of Wollongong
+
+finder:
+  stage_order: [early-stage-1, stage-1, stage-2, stage-3]
+  groups:
+    - Thinking masters
+    - Thinking and vocabulary
+    - Number
+    - Measurement and space
+    - Statistics and probability
+    - Visual supports
+    - Teacher notes

@@ -1,17 +1,27 @@
 #!/usr/bin/env python3
-"""Build the thinking masters for every stage.
+"""Build the thinking masters, tools and tool finder for every stage.
 
     python build.py                    # all stages in stages/
     python build.py early-stage-1      # one stage
+    python build.py --pdf              # also make PDFs and thumbnails (needs Google Chrome,
+                                       #   pdftoppm from poppler-utils, and pypdf)
 
 For each stage this writes:
-    output/<stage>/<stage>-print.html   open in a browser, Print > Save as PDF (A4, margins: none)
+    output/<stage>/<stage>-print.html   every page, ready to print (A4, margins: none)
     output/<stage>/canvas/project/...   files for the Claude design canvas
+and for the website (GitHub Pages, served from docs/):
+    docs/index.html                     the tool finder (embed it in Google Sites)
+    docs/pdf/<stage>/...                one PDF per page, plus <stage>-all.pdf   (--pdf)
+    docs/thumbs/<stage>/...             a preview image per page                  (--pdf)
 """
+import base64
 import copy
 import json
 import math
+import shutil
+import subprocess
 import sys
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -19,7 +29,10 @@ import yaml
 from jinja2 import ChainableUndefined, Environment, FileSystemLoader
 
 ROOT = Path(__file__).parent
+DOCS = ROOT / "docs"
 FONTS_URL = "https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Inter:wght@400;600;700&display=swap"
+SITE = yaml.safe_load((ROOT / "site.yaml").read_text(encoding="utf-8"))
+LOGO_DATA_URI = "data:image/png;base64," + base64.b64encode((ROOT / "assets" / "cedow-mark-black.png").read_bytes()).decode()
 
 # Canvas layout: A4 artboards, 80px apart, 120px between rows.
 W, H, GAP_X, GAP_Y, PER_ROW = 794, 1123, 80, 120, 4
@@ -64,32 +77,40 @@ def board(i, title, page, per_row):
 def build_stage(path):
     stage = yaml.safe_load(path.read_text(encoding="utf-8"))
     sid = stage["id"]
+    canvas = stage.get("canvas") or {}
     out = ROOT / "output" / sid
     project = out / "canvas" / "project"
     project.mkdir(parents=True, exist_ok=True)
     by_number = {m["number"]: m for m in stage["masters"]}
-
-    student_pages, teacher_pages, tool_pages, boards, order = [], [], [], {}, []
     tools = load_tools(stage)
+
+    pages, boards, order = [], {}, []
+
+    def add(kind, template, file, slug, title, board_title, board_index, per_row, ctx, meta):
+        """Render one page twice: for the canvas (uploaded logo) and for print (embedded logo)."""
+        on_canvas = render(template, stage=stage, logo_src=canvas.get("logo_url") or "", **ctx)
+        on_paper = render(template, stage=stage, logo_src=LOGO_DATA_URI, **ctx)
+        (project / file).write_text(render("wrapper.html.j2", title=title, page=on_canvas), encoding="utf-8")
+        boards[file] = board(board_index, board_title, kind, per_row)
+        order.append(file)
+        pages.append({"kind": kind, "slug": slug, "title": title, "html": on_paper, **meta})
 
     # Student masters
     for i, m in enumerate(stage["masters"]):
         m.setdefault("options", {})
-        page = render(f"students/{m['template']}.html.j2", stage=stage, master=m)
-        student_pages.append({"title": m["title"], "html": page})
-        (project / m["file"]).write_text(render("wrapper.html.j2", title=m["title"], page=page), encoding="utf-8")
-        boards[m["file"]] = board(i, f"{m['number']} · {m['title']}", "student", PER_ROW)
-        order.append(m["file"])
+        add("student", f"students/{m['template']}.html.j2", m["file"], f"master-{m['number']}-{m['template']}",
+            m["title"], f"{m['number']} · {m['title']}", i, PER_ROW, {"master": m},
+            {"group": "Thinking masters", "use": m["notes"]["purpose"], "advice": "",
+             "codes": m["notes"]["codes"], "label": f"Master {m['number']}"})
 
     # Tools
     for i, t in enumerate(tools):
-        page = render(f"tools/{t['template']}.html.j2", stage=stage, master=t)
-        tool_pages.append({"title": t["title"], "html": page})
-        (project / t["file"]).write_text(render("wrapper.html.j2", title=t["title"], page=page), encoding="utf-8")
-        boards[t["file"]] = board(i, f"Tool {t['number']} · {t['title']}", "tools", PER_ROW)
-        order.append(t["file"])
+        add("tools", f"tools/{t['template']}.html.j2", t["file"], f"tool-{t['id']}",
+            t["title"], f"Tool {t['number']} · {t['title']}", i, PER_ROW, {"master": t},
+            {"group": t.get("group") or "Tools", "use": t.get("use", ""), "advice": t.get("advice", ""),
+             "codes": t.get("codes") or "Any focus area", "label": t["label"]})
 
-    # Teacher overview + notes pages
+    # Teacher overview, notes pages and tools guide
     teacher = [("T0", "How to use these masters", stage["overview"]["file"], "teacher/overview.html.j2", {})]
     for n, np in enumerate(stage["notes_pages"], start=1):
         sections = [{"number": k, "title": by_number[k]["title"], "notes": by_number[k]["notes"]} for k in np["masters"]]
@@ -102,15 +123,11 @@ def build_stage(path):
                         f"TeacherTools{n}.dc.html", "teacher/tools-guide.html.j2",
                         {"rows": tools[k:k + rows_per_page], "first": k == 0}))
     for i, (tag, title, file, tpl, extra) in enumerate(teacher):
-        page = render(tpl, stage=stage, page_tag=tag, **extra)
-        teacher_pages.append({"title": title, "html": page})
-        (project / file).write_text(render("wrapper.html.j2", title=title, page=page), encoding="utf-8")
-        boards[file] = board(i, f"{tag} · {title}", "teacher", len(teacher))
-        order.append(file)
+        add("teacher", tpl, file, f"teacher-{tag.lower()}", title, f"{tag} · {title}", i, len(teacher),
+            {"page_tag": tag, **extra},
+            {"group": "Teacher notes", "use": "", "advice": "", "codes": "", "label": f"Teacher page {tag}"})
 
     # Canvas index
-    canvas = stage.get("canvas") or {}
-    rows = -(-len(stage["masters"]) // PER_ROW)
     index = {
         "v": 3,
         "createdOnFiles": {"v": 1, "at": canvas.get("created") or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")},
@@ -132,20 +149,96 @@ def build_stage(path):
     }
     (project / "canvas.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
-    # One printable file with every page
-    (out / f"{sid}-print.html").write_text(
-        render("print.html.j2", stage=stage, student_pages=student_pages,
-                                  tool_pages=tool_pages, teacher_pages=teacher_pages), encoding="utf-8")
-    print(f"built {sid}: {len(student_pages)} student masters, {len(tool_pages)} tools, "
-          f"{len(teacher_pages)} teacher pages -> {out.relative_to(ROOT)}")
+    # One printable file with every page, in canvas order: student masters, tools, teacher pages
+    print_file = out / f"{sid}-print.html"
+    print_file.write_text(render("print.html.j2", stage=stage,
+                                 student_pages=[p for p in pages if p["kind"] == "student"],
+                                 tool_pages=[p for p in pages if p["kind"] == "tools"],
+                                 teacher_pages=[p for p in pages if p["kind"] == "teacher"]), encoding="utf-8")
+    counts = {k: sum(p["kind"] == k for p in pages) for k in ("student", "tools", "teacher")}
+    print(f"built {sid}: {counts['student']} student masters, {counts['tools']} tools, "
+          f"{counts['teacher']} teacher pages -> {out.relative_to(ROOT)}")
+    return stage, pages, print_file
+
+
+def find_chrome():
+    for name in ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser"):
+        if shutil.which(name):
+            return shutil.which(name)
+    raise SystemExit("--pdf needs Google Chrome or Chromium on the PATH")
+
+
+def make_pdfs(stage, pages, print_file):
+    """Print the stage file to one PDF, then split it into a PDF and a thumbnail per page."""
+    from pypdf import PdfReader, PdfWriter
+
+    sid = stage["id"]
+    pdf_dir, thumb_dir = DOCS / "pdf" / sid, DOCS / "thumbs" / sid
+    for d in (pdf_dir, thumb_dir):
+        shutil.rmtree(d, ignore_errors=True)
+        d.mkdir(parents=True)
+    all_pdf = pdf_dir / f"{sid}-all.pdf"
+    subprocess.run([find_chrome(), "--headless=new", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
+                    "--virtual-time-budget=15000", f"--print-to-pdf={all_pdf}", print_file.resolve().as_uri()],
+                   check=True, capture_output=True)
+    reader = PdfReader(str(all_pdf))
+    if len(reader.pages) != len(pages):
+        raise SystemExit(f"{sid}: expected {len(pages)} PDF pages, got {len(reader.pages)}")
+    with tempfile.TemporaryDirectory() as tmp:
+        for page, pdf_page in zip(pages, reader.pages):
+            writer = PdfWriter()
+            writer.add_page(pdf_page)
+            writer.add_metadata({"/Title": f"{page['title']} · {stage['name']}",
+                                 "/Author": "Catholic Education Diocese of Wollongong"})
+            one = pdf_dir / f"{page['slug']}.pdf"
+            with open(one, "wb") as fh:
+                writer.write(fh)
+            subprocess.run(["pdftoppm", "-png", "-singlefile", "-scale-to", "360", str(one),
+                            str(thumb_dir / page["slug"])], check=True)
+    print(f"  pdfs {sid}: {len(pages)} pages -> {pdf_dir.relative_to(ROOT)}")
+
+
+def build_finder(built):
+    """docs/index.html: a searchable list of every page, grouped across stages."""
+    base = (SITE.get("site_url") or "").rstrip("/")
+    base = base + "/" if base else ""
+    items = {}
+    stages = []
+    for stage, pages, _ in built:
+        sid = stage["id"]
+        stages.append({"id": sid, "name": stage["name"], "short": stage.get("short") or stage["name"],
+                       "pack": f"{base}pdf/{sid}/{sid}-all.pdf", "canvas": (stage.get("canvas") or {}).get("url") or ""})
+        for p in pages:
+            key = f"{p['group']}|{p['title']}"
+            item = items.setdefault(key, {"title": p["title"], "group": p["group"], "kind": p["kind"], "stages": []})
+            item["stages"].append({"stage": sid, "use": p["use"], "advice": p["advice"], "codes": p["codes"],
+                                   "label": p["label"], "pdf": f"{base}pdf/{sid}/{p['slug']}.pdf",
+                                   "thumb": f"{base}thumbs/{sid}/{p['slug']}.png"})
+    groups = SITE["finder"]["groups"]
+    data = sorted(items.values(), key=lambda it: (groups.index(it["group"]) if it["group"] in groups else 99, it["title"]))
+    DOCS.mkdir(exist_ok=True)
+    (DOCS / ".nojekyll").write_text("")
+    shutil.copy(ROOT / "assets" / "cedow-logo-white.png", DOCS / "cedow-logo-white.png")
+    (DOCS / "index.html").write_text(render("finder.html.j2", site=SITE, stages=stages, groups=groups,
+                                            data_json=json.dumps(data, ensure_ascii=False).replace("</", "<\\/"), base=base),
+                                     encoding="utf-8")
+    print(f"built tool finder: {len(data)} items -> docs/index.html")
 
 
 def main(args):
+    want_pdf = "--pdf" in args
+    names = [a for a in args if not a.startswith("--")]
     stage_files = sorted(p for p in (ROOT / "stages").glob("*.yaml") if not p.name.startswith("_"))
-    if args:
-        stage_files = [ROOT / "stages" / f"{a.removesuffix('.yaml')}.yaml" for a in args]
-    for p in stage_files:
-        build_stage(p)
+    if names:
+        stage_files = [ROOT / "stages" / f"{a.removesuffix('.yaml')}.yaml" for a in names]
+    order = SITE["finder"]["stage_order"]
+    built = [build_stage(p) for p in stage_files]
+    built.sort(key=lambda b: order.index(b[0]["id"]) if b[0]["id"] in order else 99)
+    if want_pdf:
+        for b in built:
+            make_pdfs(*b)
+    if not names:
+        build_finder(built)
 
 
 if __name__ == "__main__":

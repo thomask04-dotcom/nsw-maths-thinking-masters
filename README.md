@@ -56,7 +56,10 @@ stages/            the CONTENT, one file per stage
   early-stage-1.yaml   outcome codes, wording, options, teacher notes
   _new-stage-template.yaml   copy this to start a new stage
   _tools.yaml          the shared tool library
-build.py           combines the two
+build.py           combines the two (python build.py --pdf also makes PDFs and previews)
+site.yaml          tool finder settings (website address, title, groups)
+assets/            Catholic Education Diocese of Wollongong logo files
+docs/              the website: tool finder, PDFs, previews (GitHub Pages)
 output/            what the build makes (don’t edit by hand)
   early-stage-1/early-stage-1-print.html   every page, ready to print
   early-stage-1/canvas/project/…           files for the Claude design canvas
@@ -127,6 +130,30 @@ Set once at the top of a stage file to change the instructions on every sheet. E
 ## The Claude design canvas
 
 `output/<stage>/canvas/` holds the same pages in the format used by Claude’s design canvas, where they can be viewed, edited and exported. These files only display inside the canvas. Opened straight from GitHub they won’t look right, so use the print file to view or print. To update a canvas after changes here, ask Claude to “publish output/early-stage-1/canvas to the canvas”. The canvas link for each stage is in its stage file. If you edit a page directly on the canvas, ask Claude to copy that change back into the templates, so the repository stays the source of truth.
+
+## Tool finder (website) and Google Sites
+
+`docs/index.html` is a searchable **tool finder**: every master, tool and teacher page, filterable by stage and type, with a preview and a PDF for each stage. GitHub Pages publishes the `docs/` folder as a website.
+
+**One-time setup (turn on GitHub Pages):**
+1. In this repository on github.com, open **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**, branch **main**, folder **/docs**, then **Save**.
+3. After a minute or two the finder is live at
+   **https://thomask04-dotcom.github.io/nsw-maths-thinking-masters/**
+
+**Add it to Google Sites:**
+- **By URL (recommended):** in your Google Site, **Insert → Embed → By URL**, paste the address above, choose **Whole page**, then drag the box taller.
+- **Embed code:** **Insert → Embed → Embed code**, and paste:
+
+```html
+<iframe src="https://thomask04-dotcom.github.io/nsw-maths-thinking-masters/" title="Maths Thinking Tools" style="width:100%;height:1800px;border:0"></iframe>
+```
+
+The finder, PDFs and previews update themselves whenever the Build action runs (any change to `templates/`, `stages/`, `assets/`, `site.yaml` or `build.py`). To rebuild them on your own computer: `python build.py --pdf` (needs Google Chrome and `poppler-utils`).
+
+## Branding
+
+Every page carries the Catholic Education Diocese of Wollongong mark and name in its footer (`brand_footer` in `templates/macros.html.j2`; logo files in `assets/`). The tool finder uses the white logo on navy. Change the footer once there and every page, for every stage, follows.
 
 ## Source
 

@@ -8,8 +8,5 @@
   </div>
 {% endif %}
 {% block body %}{% endblock %}
-  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
-    <span>{{ stage.name }} · {{ master.footer }}</span>
-    <span>{{ master.label or ("Master " ~ master.number) }}</span>
-  </div>
+{% import "macros.html.j2" as brand with context %}  {{ brand.brand_footer(stage.name ~ " · " ~ master.footer, master.label or ("Master " ~ master.number)) }}
 </div>

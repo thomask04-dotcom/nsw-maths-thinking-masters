@@ -5,6 +5,7 @@
 #     - {id: number-chart-120, from: number-chart, title: "Number chart 1–120", options: {rows: 12}}
 #
 #   template: file in templates/tools (without .html.j2)
+#   group:    heading in the tool finder
 #   use:      “Use it for” column of the Tools guide
 #   advice:   “From the teaching advice” column of the Tools guide
 #   options:  defaults; each template lists what it understands at the top of README.md
@@ -12,6 +13,7 @@
 tools:
   frayer:
     template: frayer
+    group: Thinking and vocabulary
     title: Frayer model
     icon: compare
     use: "Build the meaning of a maths word: definition, characteristics, examples and non-examples."
@@ -19,6 +21,7 @@ tools:
 
   examples-nonexamples:
     template: examples-nonexamples
+    group: Thinking and vocabulary
     title: Examples and non-examples
     icon: question
     use: "Draw or sort examples and close non-examples of a concept, then write the rule."
@@ -26,6 +29,7 @@ tools:
 
   number-talk:
     template: number-talk
+    group: Thinking and vocabulary
     title: Number talk recording sheet
     icon: speech
     use: "Record a mental strategy and a classmate’s strategy, then compare efficiency."
@@ -33,6 +37,7 @@ tools:
 
   number-chart:
     template: number-chart
+    group: Number
     title: Number chart
     icon: grid
     use: "Counting patterns, one/ten more and less, crossing a hundred, multiples."
@@ -41,6 +46,7 @@ tools:
 
   track-and-line:
     template: track-and-line
+    group: Number
     title: Numeral track and number line
     icon: ruler
     use: "Compare a numeral track (counting) with a number line (length), and locate numbers on both."
@@ -49,6 +55,7 @@ tools:
 
   bead-string:
     template: bead-string
+    group: Number
     title: Bead string and empty number line
     icon: beads
     use: "Show a calculation on a bead string grouped in fives, then record the jumps on the line."
@@ -57,6 +64,7 @@ tools:
 
   rekenrek:
     template: rekenrek
+    group: Number
     title: Rekenrek
     icon: beads
     use: "Show numbers to 20 using the five and ten structure; circle what you moved."
@@ -64,6 +72,7 @@ tools:
 
   jump-split:
     template: jump-split
+    group: Number
     title: Jump and split strategies
     icon: scale
     use: "Record a jump strategy on an empty number line, and a split (tens and ones) strategy for addition."
@@ -71,6 +80,7 @@ tools:
 
   array-grid:
     template: array-grid
+    group: Number
     title: Array dot paper
     icon: grid
     use: "Draw and partition arrays; record rows, columns and the total."
@@ -79,6 +89,7 @@ tools:
 
   area-model:
     template: area-model
+    group: Number
     title: Area model for multiplication
     icon: grid
     use: "Partition both factors and record the partial products (e.g. 24 × 15)."
@@ -86,6 +97,7 @@ tools:
 
   fraction-strips:
     template: fraction-strips
+    group: Number
     title: Fraction strips
     icon: tenframe
     use: "Compare fractions and find equivalence; cut out strips to fold or measure."
@@ -94,6 +106,7 @@ tools:
 
   fraction-lines:
     template: fraction-lines
+    group: Number
     title: Fraction number lines
     icon: ruler
     use: "Locate and compare fractions as numbers between 0 and 1."
@@ -102,6 +115,7 @@ tools:
 
   unit-strip:
     template: unit-strip
+    group: Measurement and space
     title: Make, mark and move unit strip
     icon: ruler
     use: "Make an informal measuring tape from uniform units before using a ruler."
@@ -109,6 +123,7 @@ tools:
 
   square-grid:
     template: square-grid
+    group: Measurement and space
     title: Square grid paper
     icon: grid
     use: "Area by counting squares, drawing rectangles and arrays, and drawing shapes."
@@ -117,6 +132,7 @@ tools:
 
   isometric-dots:
     template: isometric-dots
+    group: Measurement and space
     title: Isometric dot paper
     icon: grid
     use: "Draw 3D objects and cube models."
@@ -124,6 +140,7 @@ tools:
 
   grid-map:
     template: grid-map
+    group: Measurement and space
     title: Grid map
     icon: grid
     use: "Locate positions and describe routes using grid references (e.g. C4) and compass directions."
@@ -132,6 +149,7 @@ tools:
 
   coordinate-plane:
     template: coordinate-plane
+    group: Measurement and space
     title: Coordinate plane
     icon: chart
     use: "Plot, label and record points; draw shapes from coordinates."
@@ -140,6 +158,7 @@ tools:
 
   clock-faces:
     template: clock-faces
+    group: Measurement and space
     title: Clock faces
     icon: clock
     use: "Show and read times on analog and digital clocks."
@@ -148,6 +167,7 @@ tools:
 
   calendar:
     template: calendar
+    group: Measurement and space
     title: Calendar
     icon: calendar
     use: "Days, weeks and months; count the days until an event."
@@ -155,6 +175,7 @@ tools:
 
   balance:
     template: balance
+    group: Measurement and space
     title: Equal-arm balance recording
     icon: scale
     use: "Record mass comparisons and informal-unit measurements."
@@ -162,6 +183,7 @@ tools:
 
   tally:
     template: tally
+    group: Statistics and probability
     title: Tally and data collection
     icon: chart
     use: "Collect and organise data with tallies and totals, then interpret it."
@@ -170,6 +192,7 @@ tools:
 
   graph:
     template: graph
+    group: Statistics and probability
     title: Picture graph
     icon: chart
     use: "Display data with a baseline, equal spacing and same-sized symbols."
@@ -178,6 +201,7 @@ tools:
 
   dot-plot:
     template: dot-plot
+    group: Statistics and probability
     title: Dot plot
     icon: chart
     use: "Display discrete data with one dot per value; compare two sets."
@@ -186,6 +210,7 @@ tools:
 
   two-way-table:
     template: two-way-table
+    group: Statistics and probability
     title: Two-way table
     icon: grid
     use: "Organise data by two categories and find totals."
@@ -193,6 +218,7 @@ tools:
 
   spinners:
     template: spinners
+    group: Statistics and probability
     title: Spinners
     icon: spinner
     use: "Make spinners for chance experiments; predict, then compare results."
@@ -201,6 +227,7 @@ tools:
 
   first-then:
     template: first-then
+    group: Visual supports
     title: First–then board
     icon: box
     hide_name: true
@@ -209,6 +236,7 @@ tools:
 
   visual-schedule:
     template: visual-schedule
+    group: Visual supports
     title: Visual schedule
     icon: calendar
     hide_name: true

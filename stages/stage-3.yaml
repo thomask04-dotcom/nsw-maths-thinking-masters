@@ -4,6 +4,7 @@
 
 id: stage-3
 name: Stage 3
+short: S3
 syllabus: NSW Mathematics K–10 (2022)
 sources: "Sources: NESA Mathematics K–10 Syllabus (2022), Stage 3 outcomes, content and teaching advice"
 
@@ -11,6 +12,7 @@ canvas:
   title: Stage 3 Maths Thinking Masters
   url: https://claude.ai/artifact/L8MB8rLSKnXASaipHF9rkK
   created: "2026-12-02T03:00:00Z"
+  logo_url: /_blob/f85948efedaaf562fa454d0b8204e131   # the logo uploaded to this canvas
 
 voice:
   scribe: "Justify your thinking. Use maths words."
