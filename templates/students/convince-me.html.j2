@@ -11,5 +11,5 @@
     {{ m.chips(o.strategies or ["counted", "matched", "moved them", "lined them up", "drew it", "just knew"], 18) }}
   </div>
 
-  {{ m.scribe_box("My words", "Student writes, or teacher scribes the student’s words.", 130) }}
+  {{ m.scribe_box("My words", stage.voice.scribe_or_write or "Student writes, or teacher scribes the student’s words.", 130) }}
 {% endblock %}

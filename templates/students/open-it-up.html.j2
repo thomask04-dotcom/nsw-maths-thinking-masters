@@ -15,5 +15,5 @@
     {%- endfor %}
   </div>
 
-  {{ m.scribe_box("Have you found them all? How do you know?", "Teacher scribes the student’s words.", 96, with_icon=false) }}
+  {{ m.scribe_box("Have you found them all? How do you know?", stage.voice.scribe or "Teacher scribes the student’s words.", 96, with_icon=false) }}
 {% endblock %}

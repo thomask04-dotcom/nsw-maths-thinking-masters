@@ -17,7 +17,7 @@ Each stage gets the same set of open templates:
 
 Plus a teacher overview page and teacher notes (purpose, how to use it, questions to ask, ideas for each focus area, what to look for).
 
-Stages so far: **Early Stage 1**.
+Stages so far: **Early Stage 1** and **Stage 1**.
 
 ---
 
@@ -69,17 +69,29 @@ Set these under `options:` for a master in a stage file. Leave one out to use th
 
 | Master | Option | Default | Example |
 |---|---|---|---|
-| number-thinkboard | `ten_frames` | 2 | `1` for numbers to 10 |
+| number-thinkboard | `panels` | draw, tenframes, fingers, write | `[base10, partition, numberline, write]` (Stage 1) |
+| | `ten_frames` | 2 | `1` for numbers to 10 |
 | | `show_neighbours` | true | `false` hides the One less / One more row |
 | | `neighbour_labels` | One less, My number, One more | `["10 less", "My number", "10 more"]` |
 | part-whole | `ten_frames` | 1 | `2` for wholes to 20 |
-| | `sentence` | `["and", "makes"]` | `["+", "="]` from Stage 1 |
+| | `sentences` | `[["and", "makes"]]` | `[["+", "="], ["−", "="]]` for related facts (Stage 1) |
 | | `prompt` | Make the whole… | any sentence |
 | always-sometimes-never | `rows` | 3 | `2` for more room |
 | open-it-up | `ways` | 6 | `4` or `8` |
 | convince-me | `strategies` | counted, matched, moved them… | any list |
 
 Every master also accepts `heading:` to change its big title.
+
+### Stage-wide wording (`voice:`)
+
+Set once at the top of a stage file to change the instructions on every sheet. Early Stage 1 uses the defaults (teacher scribes). Stage 1 asks students to write their own thinking:
+
+| Key | Where it appears | Default |
+|---|---|---|
+| `scribe` | under the dashed “tell” boxes | Teacher scribes the student’s words. |
+| `scribe_or_write` | Convince me, “My words” box | Student writes, or teacher scribes the student’s words. |
+| `tell` | Same and different boxes | Draw, point or tell. Your teacher can write your words. |
+| `said_it_heading` / `said_it` | Blank thinkboard, third panel | I said it / Tell your teacher what you did… |
 
 ## The Claude design canvas
 

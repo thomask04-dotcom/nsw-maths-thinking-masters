@@ -1,0 +1,278 @@
+# Stage 1 (Years 1 and 2)
+# Everything stage-specific lives here: outcome codes, wording, options and teacher notes.
+# Layouts live in /templates and are shared by every stage.
+
+id: stage-1
+name: Stage 1
+syllabus: NSW Mathematics K–10 (2022)
+sources: "Sources: NESA Mathematics K–10 Syllabus (2022), Stage 1 outcomes, content and teaching advice"
+
+canvas:
+  title: Stage 1 Maths Thinking Masters
+  url: https://claude.ai/artifact/KWdYRecYiWrh4VCkk6V9kE
+  created: "2026-12-02T03:00:00Z"
+
+# Wording on the student sheets. Stage 1 students record more of their own thinking.
+voice:
+  scribe: "Write your thinking, or tell your teacher."
+  scribe_or_write: "Write your thinking. Use “because”."
+  tell: "Draw, write or tell. Use maths words."
+  said_it_heading: "I explained it"
+  said_it: "Explain what you did. Use “because”."
+
+masters:
+  - number: 1
+    template: number-thinkboard
+    file: Main.dc.html
+    title: Number thinkboard
+    footer: "Representing whole numbers · MA1-RWN-01, MA1-RWN-02 · MAO-WM-01"
+    options:
+      panels: [base10, partition, numberline, write]
+      neighbour_labels: ["10 less", "My number", "10 more"]
+    notes:
+      codes: "MA1-RWN-01 · MA1-RWN-02"
+      purpose: "Students show a two- or three-digit number with base 10, partitions, a number line and words, building place value."
+      how:
+        - "Write a number in <b>My number is</b> (e.g. 47, then 326). Build it with bundled pop sticks or base 10 first."
+        - "In <b>Split it</b>, ask for a standard and a non-standard split (32 tens and 6 ones)."
+        - "Change the bottom row to 100 less / 100 more by retyping it on the canvas."
+      ask:
+        - "What does the 4 in 47 stand for? Show me with the sticks."
+        - "Which ten (or hundred) is it closest to? How do you know?"
+        - "What is 10 more? Did the ones change?"
+      try_it_with:
+        - "<b>Number of the day</b> with two- and three-digit numbers"
+        - "<b>Crossing 100</b>: 109, 110 and 120. Many students are unsure what follows 109."
+        - "<b>Zero as a place holder</b>: 107, 270, 300"
+        - "<b>Money</b>: 100 cents in $1, ten 10c coins"
+        - "<b>Estimate</b> a collection to the nearest ten, then check by grouping"
+      look_for:
+        - "Says the 1 in 16 is one unit, not one ten (digit-correspondence)"
+        - "Writes 10010 for one hundred and ten (literal transcoding)"
+        - "Uses digit rules to ‘round’ instead of finding the nearest ten"
+
+  - number: 2
+    template: part-whole
+    file: PartWhole.dc.html
+    title: Part–part–whole thinkboard
+    footer: "Combining and separating quantities · MA1-CSQ-01 · MAO-WM-01"
+    options:
+      ten_frames: 2
+      prompt: "Make the whole. Split it into two parts. Write the related facts."
+      sentences: [["+", "="], ["−", "="]]
+    notes:
+      codes: "MA1-CSQ-01"
+      purpose: "Builds number bonds to 10 and 20 and the link between addition and subtraction (related facts)."
+      how:
+        - "Give a whole (to 20) or two parts. Students build it, then record an addition and a related subtraction."
+        - "Vary the recording: 8 = 5 + 3 as well as 5 + 3 = 8."
+        - "Read = aloud as “is the same as”."
+      ask:
+        - "If you know 5 + 3 = 8, what else do you know?"
+        - "Which bond to 10 helps here?"
+        - "Is 4 + 5 the same as 5 + 4? Can you swap the numbers in a subtraction?"
+      try_it_with:
+        - "<b>All combinations</b> of a number: 5 + 0, 4 + 1… (MA1-CSQ-01)"
+        - "<b>Bonds to 10</b> on the ten frame, then to 20"
+        - "“I have 13 cards. Kim gave me some more. Now I have 16.” (key progress point)"
+        - "“I have $23. How much more to make $30?” (bridging to 10)"
+      look_for:
+        - "Knows bonds but still counts on by ones"
+        - "Won’t accept 8 = 5 + 3 (treats = as ‘work it out’)"
+        - "Finds ‘how many more?’ harder than take-away"
+
+  - number: 3
+    template: blank-thinkboard
+    file: Thinkboard.dc.html
+    title: Blank thinkboard
+    footer: "Any focus area · MAO-WM-01 Working mathematically (communicating, reasoning)"
+    notes:
+      codes: "Any focus area"
+      purpose: "A recording sheet for any task: students move between making, drawing, explaining and writing number sentences."
+      how:
+        - "Write, draw or glue the task into <b>The problem</b>."
+        - "Ask for a number sentence and an empty number line in <b>Numbers and words</b>."
+        - "Compare two students’ boards in a number talk."
+      ask:
+        - "How did you work it out?"
+        - "Which way was quicker? Why?"
+        - "How does your number line match your blocks?"
+      try_it_with:
+        - "“38 + 25: show two ways.” Resting on 60 or on 40 (MA1-CSQ-01)"
+        - "“Make 4 rows of 3. How many?” (MA1-FG-01)"
+        - "“Share 22 into groups of 4. Any left over?” (MA1-FG-01)"
+        - "“Measure the desk with pop sticks, then cubes. Why are the numbers different?” (MA1-GM-02)"
+        - "“Make a picture graph of our favourite fruit.” (MA1-DATA-01)"
+      look_for:
+        - "Uses tens and number bonds, not only counting by ones"
+        - "Links each representation to the others"
+
+  - number: 4
+    template: who-is-correct
+    file: WhoIsCorrect.dc.html
+    title: Who is correct?
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "Any focus area"
+      purpose: "Students judge two answers and justify their choice. Use it for the common errors named in the Stage 1 teaching advice."
+      how:
+        - "Write the problem and each friend’s answer: one correct and one a common error, or both correct."
+        - "Students check with materials or a number line, then write why."
+        - "Discuss what the incorrect friend was thinking."
+      ask:
+        - "What did each friend do?"
+        - "Where did the mistake happen?"
+        - "How could you check another way?"
+      try_it_with:
+        - "<b>96 − 58</b>: “42” (split tens and ones, then 8 − 6) vs “38”. Use the split strategy for addition only. (MA1-CSQ-01)"
+        - "<b>After 109</b>: “1010” vs “110” (MA1-RWN-01)"
+        - "<b>Length</b>: 8 cubes with gaps vs 10 cubes end to end (MA1-GM-02)"
+        - "<b>4 + _ = 10 + 5</b>: “6” vs “11” (MA1-CSQ-01, equality)"
+      look_for:
+        - "Explains the error, not just the right answer"
+        - "Checks with a different strategy"
+
+  - number: 5
+    template: same-and-different
+    file: SameDifferent.dc.html
+    title: Same and different
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "Any focus area"
+      purpose: "Students compare two things using mathematical features. This builds classification and precise vocabulary."
+      how:
+        - "You choose two things to target a feature, or students choose their own."
+        - "Students draw or glue each thing, name it, then list similarities and differences."
+        - "Push for mathematical words (side, vertex, face, tens, rows)."
+      ask:
+        - "What is the same? What is different?"
+        - "Is there a name that fits both?"
+        - "Which difference matters most?"
+      try_it_with:
+        - "<b>2D</b>: a square and a rectangle. A square is a special rectangle. (MA1-2DS-01)"
+        - "<b>2D</b>: a regular and an irregular hexagon (MA1-2DS-01)"
+        - "<b>3D</b>: a cube and a rectangular prism (faces, edges, vertices) (MA1-3DS-01)"
+        - "<b>Numbers</b>: 47 and 74 (MA1-RWN-01)"
+        - "<b>Arrays</b>: 2 rows of 3 and 3 rows of 2 (MA1-FG-01)"
+      look_for:
+        - "Uses side, vertex, face, edge correctly"
+        - "Recognises shapes in different orientations"
+
+  - number: 6
+    template: always-sometimes-never
+    file: AlwaysSometimesNever.dc.html
+    title: Always, sometimes, never
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    options:
+      rows: 3
+    notes:
+      codes: "Any focus area"
+      purpose: "Students test a general statement and find examples and counterexamples, leading to early generalising."
+      how:
+        - "Write up to three statements, or one per lesson."
+        - "Students predict, test with numbers or materials, then record examples."
+        - "Accept ‘sometimes’ only with an example of each."
+      ask:
+        - "Can you find an example where it is not true?"
+        - "Will it work for every number? How do you know?"
+        - "What would you change to make it always true?"
+      try_it_with:
+        - "“When you add two numbers, the answer is bigger than both.” <b>Sometimes</b> (adding 0) (MA1-CSQ-01)"
+        - "“Changing the order you add numbers changes the total.” <b>Never</b> (MA1-CSQ-01)"
+        - "“Odd + odd is even.” <b>Always</b> (MA1-RWN-01)"
+        - "“A bigger unit needs more units to measure the same desk.” <b>Never</b> (MA1-GM-02)"
+        - "“At half past, the hour hand points straight at a number.” <b>Never</b> (MA1-NSM-02)"
+      look_for:
+        - "Tests more than one example"
+        - "Uses a counterexample to explain ‘sometimes’"
+
+  - number: 7
+    template: open-it-up
+    file: OpenItUp.dc.html
+    title: Open it up
+    footer: "Any focus area · MAO-WM-01 Working mathematically (problem solving, reasoning)"
+    options:
+      ways: 6
+    notes:
+      codes: "Any focus area"
+      purpose: "Open questions with many answers. Students find several solutions and work systematically."
+      how:
+        - "Write an open challenge in the box."
+        - "Students record one way per box with a drawing and a number sentence."
+        - "Order the class’s answers to see whether all have been found."
+      ask:
+        - "Is there another way?"
+        - "How can you be sure you have them all?"
+        - "What pattern do you notice?"
+      try_it_with:
+        - "“Two different numbers add to 11. What could they be?” (MA1-CSQ-01)"
+        - "“The difference between two numbers is 3. What could they be?” (MA1-CSQ-01)"
+        - "“Show 326 in different ways.” (MA1-RWN-02)"
+        - "“Make 24 counters into arrays.” (MA1-FG-01)"
+        - "“Build prisms from 12 cubes.” (MA1-3DS-02)"
+      look_for:
+        - "Works systematically and spots turnarounds"
+        - "Notices constant difference (4 and 7, 5 and 8)"
+
+  - number: 8
+    template: convince-me
+    file: ConvinceMe.dc.html
+    title: Convince me
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    options:
+      strategies: ["counted on", "used a number bond", "made a ten", "used doubles", "split tens and ones", "used a number line"]
+    notes:
+      codes: "Any focus area"
+      purpose: "Students prove a claim to a sceptical listener and name the strategy they used."
+      how:
+        - "Write the claim. It can be false: “I can’t, because…” is a strong answer."
+        - "Students prove it, show it, circle their strategy and write their reasoning."
+        - "Share proofs that use different strategies."
+      ask:
+        - "How can you be sure?"
+        - "Can you prove it a different way?"
+        - "Would it work with other numbers?"
+      try_it_with:
+        - "“8 + 7 = 15.” Use near doubles or make a ten. (MA1-CSQ-01)"
+        - "“5 + 2 = 3 + 4 is true.” (MA1-CSQ-01, equality)"
+        - "“2 rows of 3 is the same as 3 rows of 2.” (MA1-FG-01)"
+        - "“The mug holds more than the jar.” (MA1-3DS-02)"
+        - "“At half past 3, the hour hand is between 3 and 4.” (MA1-NSM-02)"
+      look_for:
+        - "Uses known facts and number bonds as evidence"
+        - "Says “is the same as” when explaining ="
+
+overview:
+  file: TeacherOverview.dc.html
+  intro: "These eight blackline masters are <b>open templates</b>, not one-off worksheets. They give Year 1 and 2 students a place to <b>show and explain</b> their thinking through models, drawings, number sentences and words, and can be reused across any Stage 1 focus area. Write, draw or glue the task into the box, or let students choose. Every master targets <b>MAO-WM-01</b>, especially communicating and reasoning."
+  moves:
+    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Any number to 1000; any whole to 20 with related facts; any task", masters: "1, 2, 3"}
+    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "Common errors: split strategy for subtraction, 1010 for 110, gaps when measuring", masters: "4"}
+    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Square vs rectangle, cube vs prism, 47 vs 74, two arrays", masters: "5"}
+    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Show me.”", try: "Claims about adding, odd and even, units, clocks", masters: "6"}
+    - {move: "Open it up", stem: "“Find lots of ways. Have you found them all?”", try: "Numbers that add to 11, ways to show 326, arrays of 24", masters: "7"}
+    - {move: "Convince me", stem: "“Convince me (or a friend) that…”", try: "8 + 7 = 15, 5 + 2 = 3 + 4, half-past times", masters: "8"}
+  phases:
+    - title: Before
+      text:
+        - "Start with materials such as bundled sticks, base 10, bead strings and arrays. The teaching advice says recording supports mental strategies by reducing the load on working memory."
+        - "Model one example and the vocabulary you expect."
+    - title: During
+      text:
+        - "Students record their own thinking: drawings, number sentences, empty number lines and words. Scribe for students who need it."
+        - "Prompt for a second strategy: “Can you show it another way?”"
+    - title: After
+      text:
+        - "Run a short <b>number talk</b> comparing strategies. Think-pair-share and home-language buddies help everyone take part."
+        - "Discuss which strategy was most efficient and why."
+  tips:
+    - "Fill the task box by hand, glue in a picture, or let students choose. Copies can also be edited on the canvas before printing."
+    - "Stage 1 uses +, − and =. Read = as “is the same as”, and vary sentences (8 = 5 + 3). × and ÷ are not introduced until Stage 2, so use “groups of”, not “lots of”."
+    - "Model the split (tens and ones) strategy for addition only. The teaching advice warns of the ‘smaller from larger’ error in subtraction."
+    - "Print on A4; enlarge to A3 for groups, or use plastic sleeves with whiteboard markers."
+
+notes_pages:
+  - {file: TeacherNotes1.dc.html, masters: [1, 2]}
+  - {file: TeacherNotes2.dc.html, masters: [3, 4]}
+  - {file: TeacherNotes3.dc.html, masters: [5, 6]}
+  - {file: TeacherNotes4.dc.html, masters: [7, 8]}

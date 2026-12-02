@@ -1,27 +1,60 @@
 {% extends "base_student.html.j2" %}
+{#- Panels available for the 2×2 grid. A stage picks four with options.panels:
+      draw, tenframes, fingers, write      (Early Stage 1 default)
+      base10, partition, numberline        (place value, Stage 1 onwards) -#}
 {% block body %}{% import "macros.html.j2" as m %}{% set o = master.options or {} %}
   <div style="display: flex; align-items: center; gap: 20px; border: 3px solid #1a1a1a; border-radius: 18px; padding: 14px 20px">
     <h1 style="margin: 0; font-size: 38px; line-height: 1.1; flex: 1">{{ master.heading or "My number thinkboard" }}</h1>
     <div style="display: flex; flex-direction: column; align-items: center; gap: 4px">
       <span style="font-size: 16px">My number is</span>
-      {{ m.number_box(120, 84) }}
+      {{ m.number_box(140 if (o.panels and "base10" in o.panels) else 120, 84) }}
     </div>
   </div>
 
   <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 14px">
+  {%- for p in (o.panels or ["draw", "tenframes", "fingers", "write"]) %}
+    {%- if p == "draw" %}
     {{ m.panel("pencil", "Draw it", "Draw that many things.") }}
+    {%- elif p == "tenframes" %}
     {% call m.panel("tenframe", "Ten frames" if (o.ten_frames or 2) > 1 else "Ten frame", "Draw a dot in each box.", gap=10) %}
       {%- for i in range(o.ten_frames or 2) %}
       {{ m.tenframe(46) }}
       {%- endfor %}
     {% endcall %}
+    {%- elif p == "fingers" %}
     {{ m.panel("dice", "Fingers or dots", "Show it on fingers, or as a dice or domino pattern.") }}
+    {%- elif p == "write" %}
     {% call m.panel("write", "Write it", "", gap=8) %}
       <span style="font-size: 16px">Numeral</span>
       {{ m.handwriting() }}
       <span style="font-size: 16px; margin-top: 6px">Word</span>
       {{ m.handwriting() }}
     {% endcall %}
+    {%- elif p == "base10" %}
+    {% call m.panel("blocks", "Hundreds, tens and ones", "Draw it with base 10 blocks or bundles.", gap=8) %}
+      <div style="display: flex; align-items: center; gap: 16px; font-size: 14px; color: #444444">
+        <span style="display: flex; align-items: center; gap: 6px"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="19" fill="none" stroke="#1a1a1a" stroke-width="2"></rect></svg>hundred</span>
+        <span style="display: flex; align-items: center; gap: 6px"><svg width="8" height="22" viewBox="0 0 8 22" aria-hidden="true"><rect x="1.5" y="1.5" width="5" height="19" fill="none" stroke="#1a1a1a" stroke-width="2"></rect></svg>ten</span>
+        <span style="display: flex; align-items: center; gap: 6px"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="#1a1a1a"></rect></svg>one</span>
+      </div>
+    {% endcall %}
+    {%- elif p == "partition" %}
+    {% call m.panel("numerals", "Split it", "Split your number two ways. e.g. 326 = 300 + 20 + 6, or 32 tens and 6 ones.", gap=10) %}
+      {%- for way in [1, 2] %}
+      <div style="display: flex; align-items: center; gap: 6px; font-size: 22px; font-weight: 700">
+        <span>=</span>{{ m.number_box(66, 50) }}<span>+</span>{{ m.number_box(66, 50) }}<span>+</span>{{ m.number_box(66, 50) }}
+      </div>
+      {%- endfor %}
+    {% endcall %}
+    {%- elif p == "numberline" %}
+    {% call m.panel("scale", "Number line", "Mark your number. Write the tens (or hundreds) on each side.", gap=12) %}
+      <svg width="300" height="44" viewBox="0 0 300 44" aria-hidden="true" style="margin-top: 18px"><path d="M6 20H294M14 12l-8 8 8 8M286 12l8 8-8 8M30 10v20M270 10v20" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      <div style="display: flex; justify-content: space-between; padding: 0 2px">
+        {{ m.number_box(64, 46) }}{{ m.number_box(64, 46) }}
+      </div>
+    {% endcall %}
+    {%- endif %}
+  {%- endfor %}
   </div>
 {% if o.show_neighbours is not defined or o.show_neighbours %}
   <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
