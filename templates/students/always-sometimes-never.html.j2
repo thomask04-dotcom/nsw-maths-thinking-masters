@@ -1,0 +1,20 @@
+{% extends "base_student.html.j2" %}
+{% block body %}{% import "macros.html.j2" as m %}{% set o = master.options or {} %}
+  {{ m.title_row("scale", master.heading or "Always, sometimes, never?") }}
+  <p style="margin: 0; font-size: 20px">Listen to the idea. Circle <b>always</b>, <b>sometimes</b> or <b>never</b>. Then show me why.</p>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-rows: repeat({{ o.rows or 3 }}, minmax(0, 1fr)); gap: 14px">
+    {%- for i in range(o.rows or 3) %}
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; gap: 16px">
+      <div style="width: 250px; flex: none; border: 2.5px solid #1a1a1a; border-radius: 12px; padding: 8px 12px; background: #f6f6f6; display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 18px; font-weight: 700">The idea</span>
+        <span style="font-size: 12px; color: #555555">Write, draw or glue it here.</span>
+      </div>
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 10px">
+        {{ m.chips(["Always", "Sometimes", "Never"], 18) }}
+        <div style="flex: 1; border: 2px dashed #8a8a8a; border-radius: 12px; padding: 6px 10px; font-size: 14px; color: #555555">Show me</div>
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+{% endblock %}

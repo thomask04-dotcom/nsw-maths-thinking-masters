@@ -1,0 +1,90 @@
+# NSW Maths Thinking Masters
+
+Printable blackline masters that help students **show their mathematical thinking**, with teacher notes. They are built from the NSW Mathematics K–10 Syllabus (2022).
+
+Each stage gets the same set of open templates:
+
+| # | Master | What it is |
+|---|--------|-----------|
+| 1 | Number thinkboard | One number shown many ways |
+| 2 | Part–part–whole thinkboard | A whole split into two parts |
+| 3 | Blank thinkboard | Made it / drew it / said it / numbers and words, for any task |
+| 4 | Who is correct? | Two friends’ answers, then decide and justify |
+| 5 | Same and different | Compare any two things |
+| 6 | Always, sometimes, never | Test an idea |
+| 7 | Open it up | Find lots of ways |
+| 8 | Convince me | Prove a claim |
+
+Plus a teacher overview page and teacher notes (purpose, how to use it, questions to ask, ideas for each focus area, what to look for).
+
+Stages so far: **Early Stage 1**.
+
+---
+
+## How it fits together
+
+```
+templates/         the LAYOUT, shared by every stage
+  macros.html.j2     building blocks: ten frame, panels, task box, scribe box, icons…
+  base_student.html.j2   Name/Date line, page size, footer on every student sheet
+  students/          one file per master
+  teacher/           overview page and notes pages
+stages/            the CONTENT, one file per stage
+  early-stage-1.yaml   outcome codes, wording, options, teacher notes
+  _new-stage-template.yaml   copy this to start a new stage
+build.py           combines the two
+output/            what the build makes (don’t edit by hand)
+  early-stage-1/early-stage-1-print.html   every page, ready to print
+  early-stage-1/canvas/project/…           files for the Claude design canvas
+```
+
+- **To change something on every sheet for every stage** (e.g. a bigger Name line, a new “I know because I…” option, a different font), edit `templates/`.
+- **To change one stage** (outcome codes, prompts, teacher notes, how many ten frames), edit that stage’s file in `stages/`.
+
+## Editing on github.com (no software needed)
+
+1. Open the file (e.g. `stages/early-stage-1.yaml`), click the pencil icon, edit and **Commit changes**.
+2. The **Build** action runs automatically and updates everything in `output/` within a minute or two. Watch it under the **Actions** tab.
+3. Download `output/<stage>/<stage>-print.html`, open it in Chrome or Edge, and choose **Print → Save as PDF** (paper: A4, margins: none, background graphics: on).
+
+YAML tips: keep the indentation as it is (spaces, not tabs), and wrap text in `"double quotes"`. You can use `<b>bold</b>` and `<i>italic</i>` in the text.
+
+## Building on your own computer
+
+```
+pip install -r requirements.txt
+python build.py                  # every stage
+python build.py early-stage-1    # one stage
+```
+
+## Adding a new stage
+
+1. Copy `stages/_new-stage-template.yaml` to e.g. `stages/stage-1.yaml`.
+2. Fill in the outcome codes, prompts and teacher notes from the syllabus and teaching advice for that stage.
+3. Commit. The build makes `output/stage-1/`.
+
+## Options each master understands
+
+Set these under `options:` for a master in a stage file. Leave one out to use the default.
+
+| Master | Option | Default | Example |
+|---|---|---|---|
+| number-thinkboard | `ten_frames` | 2 | `1` for numbers to 10 |
+| | `show_neighbours` | true | `false` hides the One less / One more row |
+| | `neighbour_labels` | One less, My number, One more | `["10 less", "My number", "10 more"]` |
+| part-whole | `ten_frames` | 1 | `2` for wholes to 20 |
+| | `sentence` | `["and", "makes"]` | `["+", "="]` from Stage 1 |
+| | `prompt` | Make the whole… | any sentence |
+| always-sometimes-never | `rows` | 3 | `2` for more room |
+| open-it-up | `ways` | 6 | `4` or `8` |
+| convince-me | `strategies` | counted, matched, moved them… | any list |
+
+Every master also accepts `heading:` to change its big title.
+
+## The Claude design canvas
+
+`output/<stage>/canvas/` holds the same pages in the format used by Claude’s design canvas, where they can be viewed, edited and exported. These files only display inside the canvas. Opened straight from GitHub they won’t look right, so use the print file to view or print. To update a canvas after changes here, ask Claude to “publish output/early-stage-1/canvas to the canvas”. The canvas link for each stage is in its stage file. If you edit a page directly on the canvas, ask Claude to copy that change back into the templates, so the repository stays the source of truth.
+
+## Source
+
+NESA, *Mathematics K–10 Syllabus (2022)*: outcomes, content and teaching advice. Outcome codes and teaching advice references are noted on each page.

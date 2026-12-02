@@ -1,0 +1,28 @@
+{% extends "base_student.html.j2" %}
+{% block body %}{% import "macros.html.j2" as m %}
+  {{ m.title_row("question", master.heading or "Who is correct?") }}
+
+  {{ m.task_box("The problem", "Teacher: write, draw or glue the question here.", 170) }}
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+    {%- for face in ["long", "spiky"] %}
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        {%- if face == "long" %}
+        <svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="26" r="15"></circle><path d="M10 22c2-10 26-12 28 0M9 22c-3 6-1 14 3 16M39 22c3 6 1 14-3 16"></path><circle cx="19" cy="25" r="1.5" fill="#1a1a1a"></circle><circle cx="29" cy="25" r="1.5" fill="#1a1a1a"></circle><path d="M19 32c3 2.5 7 2.5 10 0"></path></svg>
+        {%- else %}
+        <svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="26" r="15"></circle><path d="M12 18c4-7 20-8 24 0M16 13l2 4M24 11v5M32 13l-2 4"></path><circle cx="19" cy="25" r="1.5" fill="#1a1a1a"></circle><circle cx="29" cy="25" r="1.5" fill="#1a1a1a"></circle><path d="M19 32c3 2.5 7 2.5 10 0"></path></svg>
+        {%- endif %}
+        <span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 30px"></span>
+        <span style="font-size: 20px; font-weight: 700">says</span>
+      </div>
+      <div style="height: 120px; border: 2.5px solid #1a1a1a; border-radius: 22px"></div>
+      <div style="display: flex; align-items: center; gap: 10px; font-size: 16px"><div style="width: 38px; height: 38px; border: 3px solid #1a1a1a; border-radius: 8px"></div><span>Tick if correct</span></div>
+    </div>
+    {%- endfor %}
+  </div>
+
+  {{ m.panel("pencil", "Show how you know", "Draw, match, count or build. Could both friends be correct?", grow=true) }}
+
+  {{ m.scribe_box("What would you tell your friend?", "Teacher scribes the student’s words.", 120) }}
+{% endblock %}

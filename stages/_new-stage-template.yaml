@@ -1,0 +1,209 @@
+# NEW STAGE TEMPLATE
+# 1. Copy this file to e.g. stages/stage-1.yaml (files starting with _ are not built).
+# 2. Replace every [BRACKETED] placeholder using the syllabus and teaching advice for the stage.
+# 3. Commit. The build creates output/<id>/.
+# See stages/early-stage-1.yaml for a finished example.
+
+id: stage-1                     # lower case, hyphens, no spaces
+name: "Stage 1"
+syllabus: NSW Mathematics K–10 (2022)
+sources: "Sources: NESA Mathematics K–10 Syllabus (2022), [Stage 1] outcomes, content and teaching advice"
+
+canvas:
+  title: "Stage 1 Maths Thinking Masters"
+  url:                        # filled in once a canvas exists
+  created:
+
+masters:
+  - number: 1
+    template: number-thinkboard
+    file: Main.dc.html
+    title: Number thinkboard
+    footer: "Representing numbers · [CODES] · MAO-WM-01"
+    options:
+      ten_frames: 2
+      show_neighbours: true
+    notes:
+      codes: "[CODES or Any focus area]"
+      purpose: "[One sentence: what this master helps students show.]"
+      how:
+        - "[Step 1]"
+        - "[Step 2]"
+      ask:
+        - "[Question]"
+        - "[Question]"
+      try_it_with:
+        - "[Prompt idea] ([OUTCOME CODE])"
+        - "[Prompt idea] ([OUTCOME CODE])"
+      look_for:
+        - "[What to notice, e.g. a misconception from the teaching advice]"
+
+  - number: 2
+    template: part-whole
+    file: PartWhole.dc.html
+    title: Part–part–whole thinkboard
+    footer: "[FOCUS AREA] · [CODES] · MAO-WM-01"
+    options:
+      ten_frames: 1
+      sentence: ["and", "makes"]
+    notes:
+      codes: "[CODES or Any focus area]"
+      purpose: "[One sentence: what this master helps students show.]"
+      how:
+        - "[Step 1]"
+        - "[Step 2]"
+      ask:
+        - "[Question]"
+        - "[Question]"
+      try_it_with:
+        - "[Prompt idea] ([OUTCOME CODE])"
+        - "[Prompt idea] ([OUTCOME CODE])"
+      look_for:
+        - "[What to notice, e.g. a misconception from the teaching advice]"
+
+  - number: 3
+    template: blank-thinkboard
+    file: Thinkboard.dc.html
+    title: Blank thinkboard
+    footer: "Any focus area · MAO-WM-01 Working mathematically (communicating, reasoning)"
+    notes:
+      codes: "[CODES or Any focus area]"
+      purpose: "[One sentence: what this master helps students show.]"
+      how:
+        - "[Step 1]"
+        - "[Step 2]"
+      ask:
+        - "[Question]"
+        - "[Question]"
+      try_it_with:
+        - "[Prompt idea] ([OUTCOME CODE])"
+        - "[Prompt idea] ([OUTCOME CODE])"
+      look_for:
+        - "[What to notice, e.g. a misconception from the teaching advice]"
+
+  - number: 4
+    template: who-is-correct
+    file: WhoIsCorrect.dc.html
+    title: Who is correct?
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "[CODES or Any focus area]"
+      purpose: "[One sentence: what this master helps students show.]"
+      how:
+        - "[Step 1]"
+        - "[Step 2]"
+      ask:
+        - "[Question]"
+        - "[Question]"
+      try_it_with:
+        - "[Prompt idea] ([OUTCOME CODE])"
+        - "[Prompt idea] ([OUTCOME CODE])"
+      look_for:
+        - "[What to notice, e.g. a misconception from the teaching advice]"
+
+  - number: 5
+    template: same-and-different
+    file: SameDifferent.dc.html
+    title: Same and different
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "[CODES or Any focus area]"
+      purpose: "[One sentence: what this master helps students show.]"
+      how:
+        - "[Step 1]"
+        - "[Step 2]"
+      ask:
+        - "[Question]"
+        - "[Question]"
+      try_it_with:
+        - "[Prompt idea] ([OUTCOME CODE])"
+        - "[Prompt idea] ([OUTCOME CODE])"
+      look_for:
+        - "[What to notice, e.g. a misconception from the teaching advice]"
+
+  - number: 6
+    template: always-sometimes-never
+    file: AlwaysSometimesNever.dc.html
+    title: Always, sometimes, never
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    options:
+      rows: 3
+    notes:
+      codes: "[CODES or Any focus area]"
+      purpose: "[One sentence: what this master helps students show.]"
+      how:
+        - "[Step 1]"
+        - "[Step 2]"
+      ask:
+        - "[Question]"
+        - "[Question]"
+      try_it_with:
+        - "[Prompt idea] ([OUTCOME CODE])"
+        - "[Prompt idea] ([OUTCOME CODE])"
+      look_for:
+        - "[What to notice, e.g. a misconception from the teaching advice]"
+
+  - number: 7
+    template: open-it-up
+    file: OpenItUp.dc.html
+    title: Open it up
+    footer: "Any focus area · MAO-WM-01 Working mathematically (problem solving, reasoning)"
+    options:
+      ways: 6
+    notes:
+      codes: "[CODES or Any focus area]"
+      purpose: "[One sentence: what this master helps students show.]"
+      how:
+        - "[Step 1]"
+        - "[Step 2]"
+      ask:
+        - "[Question]"
+        - "[Question]"
+      try_it_with:
+        - "[Prompt idea] ([OUTCOME CODE])"
+        - "[Prompt idea] ([OUTCOME CODE])"
+      look_for:
+        - "[What to notice, e.g. a misconception from the teaching advice]"
+
+  - number: 8
+    template: convince-me
+    file: ConvinceMe.dc.html
+    title: Convince me
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "[CODES or Any focus area]"
+      purpose: "[One sentence: what this master helps students show.]"
+      how:
+        - "[Step 1]"
+        - "[Step 2]"
+      ask:
+        - "[Question]"
+        - "[Question]"
+      try_it_with:
+        - "[Prompt idea] ([OUTCOME CODE])"
+        - "[Prompt idea] ([OUTCOME CODE])"
+      look_for:
+        - "[What to notice, e.g. a misconception from the teaching advice]"
+
+overview:
+  file: TeacherOverview.dc.html
+  intro: "[Introduction paragraph for this stage.]"
+  moves:
+    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "[ideas]", masters: "1, 2, 3"}
+    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "[ideas]", masters: "4"}
+    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "[ideas]", masters: "5"}
+    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Show me.”", try: "[ideas]", masters: "6"}
+    - {move: "Open it up", stem: "“Find lots of ways. Have you found them all?”", try: "[ideas]", masters: "7"}
+    - {move: "Convince me", stem: "“Convince me (or a friend) that…”", try: "[ideas]", masters: "8"}
+  phases:
+    - {title: Before, text: ["[Before the task]"]}
+    - {title: During, text: ["[During the task]"]}
+    - {title: After, text: ["[After the task]"]}
+  tips:
+    - "[Tip]"
+
+notes_pages:
+  - {file: TeacherNotes1.dc.html, masters: [1, 2]}
+  - {file: TeacherNotes2.dc.html, masters: [3, 4]}
+  - {file: TeacherNotes3.dc.html, masters: [5, 6]}
+  - {file: TeacherNotes4.dc.html, masters: [7, 8]}

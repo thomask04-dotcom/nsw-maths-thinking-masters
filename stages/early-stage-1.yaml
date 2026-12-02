@@ -1,0 +1,281 @@
+# Early Stage 1 (Kindergarten)
+# Everything stage-specific lives here: outcome codes, wording, options and teacher notes.
+# Layouts live in /templates and are shared by every stage.
+
+id: early-stage-1
+name: Early Stage 1
+syllabus: NSW Mathematics K–10 (2022)
+sources: "Sources: NESA Mathematics K–10 Syllabus (2022), Early Stage 1 outcomes, content and teaching advice"
+
+# The design canvas this stage publishes to (leave blank for a new stage).
+canvas:
+  title: Early Stage 1 Maths Thinking Masters
+  url: https://claude.ai/artifact/CGnNiqghwg9xZHPPTRTn9E
+  created: "2026-12-02T02:32:27Z"
+
+# ---------------------------------------------------------------------------
+# Student masters, in print order.
+#   template: file in templates/students (without .html.j2)
+#   file:     artboard name on the canvas
+#   footer:   small print at the bottom of the sheet (after the stage name)
+#   options:  switches the template understands (see README)
+# ---------------------------------------------------------------------------
+masters:
+  - number: 1
+    template: number-thinkboard
+    file: Main.dc.html
+    title: Number thinkboard
+    footer: "Representing whole numbers · MAE-RWN-01, MAE-RWN-02 · MAO-WM-01"
+    options:
+      ten_frames: 2            # 2 frames = numbers to 20
+      show_neighbours: true    # the One less / My number / One more row
+    notes:
+      codes: "MAE-RWN-01 · MAE-RWN-02"
+      purpose: "Students show one number many ways (collection, ten frames, fingers or dots, numeral and word) and connect them."
+      how:
+        - "Write a number (0–20) in <b>My number is</b>, or let students roll a dice or draw a number card."
+        - "Build it with counters first, then record. Panels can be done in any order."
+        - "Finish with <b>one less / one more</b>, without counting from one."
+      ask:
+        - "How many? How do you know?"
+        - "Can you see it without counting?"
+        - "How is your ten frame like your fingers?"
+      try_it_with:
+        - "<b>Number of the day</b> as a whole-class routine (A3 copy)"
+        - "<b>0–5</b>: dice and domino patterns, subitising"
+        - "<b>11–20</b>: use both ten frames; teen vs ‘ty’ (13 and 30)"
+        - "<b>Data</b>: record how many votes one group got"
+        - "<b>Collections</b> from home or items collected on-Country"
+      look_for:
+        - "Cardinality: the last number said tells how many"
+        - "Uses five as a reference on ten frames and fingers"
+        - "Writes 31 for thirteen, or counts from one to find one more"
+
+  - number: 2
+    template: part-whole
+    file: PartWhole.dc.html
+    title: Part–part–whole thinkboard
+    footer: "Combining and separating quantities · MAE-CSQ-01, MAE-CSQ-02 · MAO-WM-01"
+    options:
+      ten_frames: 1
+      sentence: ["and", "makes"]   # +, − and = are introduced in Stage 1
+    notes:
+      codes: "MAE-CSQ-01 · MAE-CSQ-02"
+      purpose: "Shows how a whole is made of two parts: the base for addition and subtraction as ‘opposite’ actions."
+      how:
+        - "Start with a story; the teaching advice recommends maths as storytelling."
+        - "Build the whole, split it into two parts, record. Also run it backwards: give the parts, find the whole."
+        - "Use “and … makes”. Symbols +, − and = are introduced in Stage 1."
+      ask:
+        - "What is the whole? What are the parts?"
+        - "If you push the parts together, how many?"
+        - "Is 4 and 3 the same as 3 and 4? Why?"
+      try_it_with:
+        - "<b>Combinations</b> for any number to 10"
+        - "<b>Take-away stories</b>: know the whole and one part"
+        - "<b>Data</b>: children who do / don’t have a pet"
+        - "<b>Doubles</b>: two equal parts (links to Forming groups)"
+      look_for:
+        - "Knows the whole is unchanged after splitting and joining"
+        - "Uses five as a reference for 6–10"
+        - "Confused when a story uses two tenses (“had… took away”)"
+
+  - number: 3
+    template: blank-thinkboard
+    file: Thinkboard.dc.html
+    title: Blank thinkboard
+    footer: "Any focus area · MAO-WM-01 Working mathematically (communicating, reasoning)"
+    notes:
+      codes: "Any focus area"
+      purpose: "A recording sheet for any task: students move between making, drawing, saying and writing."
+      how:
+        - "Write, draw or glue the task (or a photo) into <b>The problem</b>."
+        - "Younger students can use just two panels. Glue photos of builds into <b>I made it</b>."
+        - "Scribe students’ words exactly in <b>I said it</b>."
+      ask:
+        - "Show me what you did."
+        - "How does your drawing match what you made?"
+        - "Where are the numbers in your picture?"
+      try_it_with:
+        - "“Make 5 towers with 3 blocks in each. How many altogether?” (MAE-FG-02)"
+        - "“I had 6 beans and my brother took away 4 to give to our cousins.” (MAE-CSQ-01)"
+        - "“Make a repeating pattern. What comes next?” (MAE-FG-01)"
+        - "“Is your shoe longer than the pencil? Show how you checked.” (MAE-GM-02)"
+        - "“What is our favourite fruit? Make a display with blocks.” (MAE-DATA-01)"
+      look_for:
+        - "Which representations students choose on their own"
+        - "Whether they can explain the links between panels"
+
+  - number: 4
+    template: who-is-correct
+    file: WhoIsCorrect.dc.html
+    title: Who is correct?
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "Any focus area"
+      purpose: "Students judge two answers and justify their choice. It is ideal for surfacing misconceptions named in the teaching advice."
+      how:
+        - "Write the problem. Write each friend’s answer in a speech bubble: one correct and one a common error, or sometimes both correct."
+        - "Act it out with materials before recording."
+        - "Use class names, toys or puppets as the friends."
+      ask:
+        - "What did each friend do? Why might they think that?"
+        - "How could you check?"
+        - "Could both be correct?"
+      try_it_with:
+        - "<b>How many more?</b> 6 vs 4 apples: “6 more” vs “2 more”. Students may state the higher number. (MAE-CSQ-01)"
+        - "<b>Triangle?</b> A right-angled triangle: “It’s tipped over, so it isn’t one” vs “3 sides, so it is”. (MAE-2DS-01)"
+        - "<b>Length</b>: the same string straight and curved: “Straight is longer” vs “Same”. (MAE-GM-02)"
+        - "<b>Teens</b>: one friend writes 31 for thirteen. (MAE-RWN-02)"
+      look_for:
+        - "Checks by matching, aligning ends or pouring, not by guessing"
+        - "Uses “because” and explains the other friend’s thinking"
+
+  - number: 5
+    template: same-and-different
+    file: SameDifferent.dc.html
+    title: Same and different
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "Any focus area"
+      purpose: "Students compare two things and notice their features. This builds describing, sorting, and examples vs non-examples."
+      how:
+        - "You choose two things to target a feature, or students choose their own (shape tub, classroom, playground)."
+        - "Students draw, trace around or glue in each thing, then name it on the line."
+        - "Talk through ‘same’ first, then ‘different’."
+      ask:
+        - "What is the same? What is different?"
+        - "Find a third thing that is the same as Thing 1."
+        - "Which feature matters most?"
+      try_it_with:
+        - "<b>2D</b>: a right-angled triangle and a kite. The equilateral triangle is a common prototype. (MAE-2DS-01)"
+        - "<b>3D</b>: a ball and a can: both roll, but only one stacks (MAE-3DS-01)"
+        - "<b>Numbers</b>: 5 as a dice pattern vs 5 on a ten frame; 13 vs 30 (MAE-RWN)"
+        - "<b>Patterns</b>: AB vs ABB repeating patterns (MAE-FG-01)"
+        - "<b>Containers</b> or two <b>data displays</b>"
+      look_for:
+        - "Names features (sides, corners, curved, flat), not only looks"
+        - "Relies on orientation (“it’s upside down”)"
+
+  - number: 6
+    template: always-sometimes-never
+    file: AlwaysSometimesNever.dc.html
+    title: Always, sometimes, never
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    options:
+      rows: 3
+    notes:
+      codes: "Any focus area"
+      purpose: "Students test a general idea, looking for examples and counterexamples."
+      how:
+        - "Write up to three ideas (one per row), or use one row per lesson."
+        - "Students circle a prediction in pencil, test it with materials, then show."
+        - "Accept ‘sometimes’ only with an example of each."
+      ask:
+        - "Can you find an example?"
+        - "Can you find a time it isn’t true?"
+        - "How could we test it?"
+      try_it_with:
+        - "“A tall container holds more than a short one.” <b>Sometimes</b> (MAE-3DS-02)"
+        - "“Big things are heavy.” <b>Sometimes</b>. Compare objects quite different in mass. (MAE-NSM-01)"
+        - "“If I count in a different order, I get a different number.” <b>Never</b> (MAE-RWN-01)"
+        - "“A shape with 3 straight sides is a triangle.” <b>Always</b> (MAE-2DS-01)"
+        - "“Tomorrow comes after today.” <b>Always</b> (MAE-NSM-02)"
+      look_for:
+        - "Predicts from appearance, then changes mind after testing"
+        - "‘Weight’ is an acceptable word for mass at this stage"
+
+  - number: 7
+    template: open-it-up
+    file: OpenItUp.dc.html
+    title: Open it up
+    footer: "Any focus area · MAO-WM-01 Working mathematically (problem solving, reasoning)"
+    options:
+      ways: 6
+    notes:
+      codes: "Any focus area"
+      purpose: "Open questions with many answers. Students find several solutions and begin to work systematically."
+      how:
+        - "Write an open challenge in the box."
+        - "Students record one way per box, using drawings or numbers."
+        - "As a class, order everyone’s ways to discuss: have we found them all?"
+      ask:
+        - "Is there another way?"
+        - "How is this way different?"
+        - "What pattern do you notice?"
+      try_it_with:
+        - "“7 bugs, some red and some blue. How many of each?” There are 8 ways, including 0 and 7. (MAE-CSQ-02)"
+        - "“Share 12 blocks into equal groups.” 3 groups of 4, 4 of 3… (MAE-FG-02)"
+        - "“Make a repeating pattern with 2 colours.” (MAE-FG-01)"
+        - "“Make a picture from 2 rectangles and a circle.” (MAE-2DS-01)"
+        - "“Find things longer than your pencil.” (MAE-GM-02)"
+      look_for:
+        - "Random vs systematic (1 and 6, 2 and 5…)"
+        - "Notices turnaround pairs; whether they recount"
+
+  - number: 8
+    template: convince-me
+    file: ConvinceMe.dc.html
+    title: Convince me
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    options:
+      strategies: ["counted", "matched", "moved them", "lined them up", "drew it", "just knew"]
+    notes:
+      codes: "Any focus area"
+      purpose: "Students prove a claim to a sceptical listener and name the strategy they used."
+      how:
+        - "Write the claim. It can be false: “I can’t, because…” is a great answer."
+        - "Students prove it with materials, draw it, then circle their strategy."
+        - "Scribe their words in <b>My words</b>."
+      ask:
+        - "How can you be sure?"
+        - "Would it still be true if I moved them?"
+        - "Show me another way to prove it."
+      try_it_with:
+        - "“Sam’s share is fair”: 3 plates of 3, arranged differently (MAE-FG-02)"
+        - "“These ribbons are the same length”: one is curved (MAE-GM-02)"
+        - "“There are 8 here.” (MAE-RWN-01)"
+        - "“This container holds more.” (MAE-3DS-02)"
+        - "“This shape is a rectangle.” (MAE-2DS-01)"
+      look_for:
+        - "Picks a fitting check: count, match, align ends, pour, heft"
+        - "Knows that moving objects doesn’t change how many"
+
+# ---------------------------------------------------------------------------
+# Teacher overview page (T0)
+# ---------------------------------------------------------------------------
+overview:
+  file: TeacherOverview.dc.html
+  intro: "These eight blackline masters are <b>open templates</b>, not one-off worksheets. Each gives Kindergarten students a place to <b>show</b> their thinking by drawing, building, talking and writing, and can be reused across any Early Stage 1 focus area. You (or your students) write, draw or glue the task into the box. Every master targets the Working mathematically outcome (<b>MAO-WM-01</b>), especially communicating and reasoning."
+  moves:
+    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Any number to 20; any whole to 10; any task", masters: "1, 2, 3"}
+    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "Two answers to a “how many more?”, a shape name, or which is longer", masters: "4"}
+    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Two shapes, objects, numbers, patterns or collections, chosen by you or the student", masters: "5"}
+    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Show me.”", try: "Claims about counting, shapes, volume, mass or time", masters: "6"}
+    - {move: "Open it up", stem: "“Find lots of ways. Have you found them all?”", try: "Ways to make a number, sort a collection or build a pattern", masters: "7"}
+    - {move: "Convince me", stem: "“Convince me (or a friend) that…”", try: "A fair share, “this is longer”, or “there are 8 here”", masters: "8"}
+  phases:
+    - title: Before
+      text:
+        - "Do the task with <b>concrete materials first</b>. The teaching advice stresses manipulating real objects, especially for forming groups. The sheet records thinking; it doesn’t replace hands-on work."
+        - "Read every prompt aloud. Model one example on an enlarged (A3) copy."
+    - title: During
+      text:
+        - "Accept drawing, pointing, gesture and talk as evidence. Boxes marked with a <b>speech bubble</b> or <b>dashed line</b> are for you to <b>scribe the student’s exact words</b>. Their language shows you their reasoning."
+        - "Use the key questions on each notes page."
+    - title: After
+      text:
+        - "Share two or three contrasting responses. Ask: <i>“How is Jai’s way the same as Ava’s?”</i> This rehearses the same-and-different move."
+        - "Annotate the sheet with what you heard. It becomes evidence for the “look for” points."
+  tips:
+    - "Fill the “task” box by hand, glue in a picture or photo of materials, or let students choose their own (e.g. “Pick two shapes from the tub” for Same and different). Copies can also be edited on the canvas before printing."
+    - "Masters print on A4; enlarge to A3 for small-group work, or slip into a plastic sleeve for whiteboard markers."
+    - "The sheets use “and … makes” rather than +, − and =. The teaching advice notes that formal number sentences are introduced in Stage 1."
+    - "Use everyday and culturally familiar contexts. The teaching advice highlights storytelling and items collected on-Country, and notes that “familiar” objects differ between students."
+
+# Teacher notes pages: two masters per page. The file names are the canvas artboards.
+notes_pages:
+  - {file: TeacherNotes1.dc.html, masters: [1, 2]}
+  - {file: TeacherNotes2.dc.html, masters: [3, 4]}
+  - {file: TeacherNotes3.dc.html, masters: [5, 6]}
+  - {file: TeacherNotes4.dc.html, masters: [7, 8]}

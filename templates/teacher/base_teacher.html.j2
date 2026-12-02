@@ -1,0 +1,8 @@
+{#- Frame shared by every teacher page. -#}
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: {% block padding %}44px 52px 36px{% endblock %}; display: flex; flex-direction: column; gap: {% block gap %}14px{% endblock %}; background: #ffffff; color: #1a1a1a; font-family: 'Inter', system-ui, sans-serif; font-size: {% block fontsize %}12.5px{% endblock %}; line-height: 1.42">
+{% block body %}{% endblock %}
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>{{ stage.sources }}</span>
+    <span>Teacher page {{ page_tag }}</span>
+  </div>
+</div>

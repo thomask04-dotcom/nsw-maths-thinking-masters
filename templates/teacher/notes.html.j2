@@ -1,0 +1,30 @@
+{% extends "teacher/base_teacher.html.j2" %}
+{% block body %}
+{%- set ul = 'style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"' -%}
+{%- macro field(label) -%}
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">{{ label }}</span>{{ caller() }}</div>
+{%- endmacro -%}
+  <div style="display: flex; align-items: baseline; gap: 12px; border-bottom: 3px solid #1a1a1a; padding-bottom: 8px">
+    <h1 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 26px">Teacher notes</h1>
+    <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">{{ stage.name }} · open thinking templates</span>
+  </div>
+{%- for s in sections %}
+  <div style="flex: 1; min-height: 0; border: 2px solid #1a1a1a; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+    <div style="background: #1a1a1a; color: #ffffff; padding: 8px 16px; display: flex; align-items: baseline; gap: 12px">
+      <span style="font-family: 'Andika', sans-serif; font-size: 20px; font-weight: 700">Master {{ s.number }} · {{ s.title }}</span>
+      <span style="margin-left: auto; font-size: 12px">{{ s.notes.codes }} · MAO-WM-01</span>
+    </div>
+    <div style="padding: 12px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        {% call field("Purpose") %}<p style="margin: 0">{{ s.notes.purpose }}</p>{% endcall %}
+        {% call field("How to use it") %}<ul {{ ul }}>{% for x in s.notes.how %}<li>{{ x }}</li>{% endfor %}</ul>{% endcall %}
+        {% call field("Ask") %}<ul {{ ul }}>{% for x in s.notes.ask %}<li>{{ x }}</li>{% endfor %}</ul>{% endcall %}
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        {% call field("Try it with") %}<ul {{ ul }}>{% for x in s.notes.try_it_with %}<li>{{ x }}</li>{% endfor %}</ul>{% endcall %}
+        {% call field("Look for") %}<ul {{ ul }}>{% for x in s.notes.look_for %}<li>{{ x }}</li>{% endfor %}</ul>{% endcall %}
+      </div>
+    </div>
+  </div>
+{%- endfor %}
+{% endblock %}

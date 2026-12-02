@@ -1,0 +1,51 @@
+{% extends "teacher/base_teacher.html.j2" %}
+{% block padding %}48px 52px 36px{% endblock %}
+{% block gap %}16px{% endblock %}
+{% block fontsize %}13px{% endblock %}
+{% block body %}{% set ov = stage.overview %}
+  <div style="display: flex; flex-direction: column; gap: 6px; border-bottom: 3px solid #1a1a1a; padding-bottom: 12px">
+    <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Teacher guide · {{ stage.name }} · {{ stage.syllabus }}</span>
+    <h1 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 34px; line-height: 1.1">Thinking masters: making student thinking visible</h1>
+  </div>
+
+  <p style="margin: 0; font-size: 14px">{{ ov.intro }}</p>
+
+  <div style="display: flex; flex-direction: column; gap: 6px">
+    <h2 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 20px">The thinking moves</h2>
+    <table style="border-collapse: collapse; width: 100%; font-size: 12.5px">
+      <thead>
+        <tr style="background: #1a1a1a; color: #ffffff; text-align: left">
+          <th style="padding: 7px 10px; width: 140px">Move</th>
+          <th style="padding: 7px 10px">Prompt stem</th>
+          <th style="padding: 7px 10px">Try it with (see notes pages)</th>
+          <th style="padding: 7px 10px; width: 50px">Master</th>
+        </tr>
+      </thead>
+      <tbody>
+        {%- for r in ov.moves %}
+        <tr style="border-bottom: 1px solid #999999{% if loop.index is even %}; background: #f3f3f3{% endif %}"><td style="padding: 7px 10px; font-weight: 700">{{ r.move }}</td><td style="padding: 7px 10px">{{ r.stem }}</td><td style="padding: 7px 10px">{{ r.try }}</td><td style="padding: 7px 10px">{{ r.masters }}</td></tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
+    {%- for phase in ov.phases %}
+    <div style="border: 2px solid #1a1a1a; border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px">
+      <h3 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 17px">{{ phase.title }}</h3>
+      {%- for para in phase.text %}
+      <p style="margin: 0">{{ para }}</p>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </div>
+
+  <div style="flex: 1; min-height: 0; border: 2px dashed #1a1a1a; border-radius: 12px; padding: 12px 16px; display: flex; flex-direction: column; gap: 6px">
+    <h3 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 17px">Making them yours</h3>
+    <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 3px">
+      {%- for t in ov.tips %}
+      <li>{{ t }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+{% endblock %}
