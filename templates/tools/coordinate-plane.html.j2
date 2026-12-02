@@ -1,0 +1,15 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set four = (o.quadrants or 1) == 4 %}{% set lo = -(o.max or 6) if four else 0 %}{% set hi = o.max or (6 if four else 10) %}{% set n = hi - lo %}{% set s = 600 // n %}
+  <div style="flex: 1; min-height: 0; display: flex; justify-content: center; align-items: center">
+    <svg width="{{ n * s + 70 }}" height="{{ n * s + 60 }}" viewBox="0 0 {{ n * s + 70 }} {{ n * s + 60 }}" aria-hidden="true" font-family="Andika, sans-serif" font-size="15" font-weight="700">
+      {%- set ox = 40 + (0 - lo) * s %}{% set oy = 20 + (hi - 0) * s %}
+      {%- for i in range(n + 1) %}<path d="M{{ 40 + i * s }} 20V{{ 20 + n * s }}M40 {{ 20 + i * s }}H{{ 40 + n * s }}" stroke="#8a8a8a" stroke-width="1"></path>{% endfor %}
+      <path d="M40 {{ oy }}H{{ 40 + n * s + 16 }}M{{ ox }} {{ 20 + n * s }}V4" stroke="#1a1a1a" stroke-width="3"></path>
+      {%- for v in range(lo, hi + 1) %}{% if v != 0 or not four %}<text x="{{ ox + v * s }}" y="{{ oy + 22 }}" text-anchor="middle">{{ v }}</text>{% endif %}{% if v != 0 %}<text x="{{ ox - 10 }}" y="{{ oy - v * s + 5 }}" text-anchor="end">{{ v }}</text>{% endif %}{% endfor %}
+      <text x="{{ 40 + n * s + 22 }}" y="{{ oy + 5 }}">x</text><text x="{{ ox + 8 }}" y="14">y</text>
+    </svg>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 18px; font-size: 18px; font-weight: 700">
+    {%- for p in "ABCDEF" %}<div style="display: flex; align-items: flex-end; gap: 6px"><span>{{ p }} (</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span><span>,</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span><span>)</span></div>{% endfor %}
+  </div>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}
+  {%- for k in range(2) %}
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 60px 1fr; align-items: stretch; gap: 10px">
+    {%- for lab in ["First", "Then"] %}
+    <div style="border: 3.5px solid #1a1a1a; border-radius: 20px; display: flex; flex-direction: column; overflow: hidden">
+      <div style="background: #1a1a1a; color: #ffffff; text-align: center; font-size: 30px; font-weight: 700; padding: 8px">{{ lab }}</div>
+    </div>
+    {%- if loop.first %}<svg width="60" height="60" viewBox="0 0 60 60" aria-hidden="true" style="align-self: center"><path d="M6 30H50M36 14l16 16-16 16" fill="none" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path></svg>{% endif %}
+    {%- endfor %}
+  </div>
+  {%- endfor %}
+{% endblock %}

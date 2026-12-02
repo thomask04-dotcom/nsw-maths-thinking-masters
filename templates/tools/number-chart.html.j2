@@ -1,0 +1,15 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}
+  {%- set start = o.start if (o.start is defined and o.start is not none) else 1 %}
+  {%- set rows = o.rows or 10 %}{%- set cols = o.cols or 10 %}
+  {%- set cell_h = [72, (860 // rows)] | min %}
+  {%- set row_list = range(rows) | list %}
+  {%- if o.bottom_up %}{% set row_list = row_list | reverse | list %}{% endif %}
+  <div style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center">
+    <div style="display: grid; grid-template-columns: repeat({{ cols }}, 68px); grid-auto-rows: {{ cell_h }}px; border-top: 2.5px solid #1a1a1a; border-left: 2.5px solid #1a1a1a">
+      {%- for r in row_list %}{% for c in range(cols) %}{% set n = start + r * cols + c %}
+      <div style="border-right: 2.5px solid #1a1a1a; border-bottom: 2.5px solid #1a1a1a; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700{% if c == 4 %}; border-right-width: 4px{% endif %}">{{ "" if o.blank else n }}</div>
+      {%- endfor %}{% endfor %}
+    </div>
+  </div>
+{% endblock %}

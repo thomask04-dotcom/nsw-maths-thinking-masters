@@ -15,6 +15,10 @@
    "name": "Student masters"
   },
   {
+   "id": "tools",
+   "name": "Tools"
+  },
+  {
    "id": "teacher",
    "name": "Teacher notes"
   }
@@ -92,6 +96,168 @@
    "page": "student",
    "paper": "a4"
   },
+  "Tool-frayer.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 1 · Frayer model",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-examples-nonexamples.dc.html": {
+   "x": 874,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 2 · Examples and non-examples",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-number-talk.dc.html": {
+   "x": 1748,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 3 · Number talk recording sheet",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-number-chart-120.dc.html": {
+   "x": 2622,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 4 · Number chart 1–120",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-number-chart-120-blank.dc.html": {
+   "x": 0,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 5 · Blank number chart (120)",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-track-and-line.dc.html": {
+   "x": 874,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 6 · Numeral track and number line",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-bead-string.dc.html": {
+   "x": 1748,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 7 · Bead string and empty number line",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-jump-split.dc.html": {
+   "x": 2622,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 8 · Jump and split strategies",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-array-grid.dc.html": {
+   "x": 0,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 9 · Array dot paper",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-unit-strip.dc.html": {
+   "x": 874,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 10 · Make, mark and move unit strip",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-square-grid.dc.html": {
+   "x": 1748,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 11 · Square grid paper (2 cm)",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-clock-faces.dc.html": {
+   "x": 2622,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 12 · Clock faces",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-calendar.dc.html": {
+   "x": 0,
+   "y": 3729,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 13 · Calendar",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-balance.dc.html": {
+   "x": 874,
+   "y": 3729,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 14 · Equal-arm balance recording",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-tally.dc.html": {
+   "x": 1748,
+   "y": 3729,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 15 · Tally and data collection",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-graph.dc.html": {
+   "x": 2622,
+   "y": 3729,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 16 · Picture graph",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-first-then.dc.html": {
+   "x": 0,
+   "y": 4972,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 17 · First–then board",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-visual-schedule.dc.html": {
+   "x": 874,
+   "y": 4972,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 18 · Visual schedule",
+   "page": "tools",
+   "paper": "a4"
+  },
   "TeacherOverview.dc.html": {
    "x": 0,
    "y": 0,
@@ -136,6 +302,24 @@
    "title": "T4 · Notes: Open it up + Convince me",
    "page": "teacher",
    "paper": "a4"
+  },
+  "TeacherTools1.dc.html": {
+   "x": 4370,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "G1 · Tools guide (1)",
+   "page": "teacher",
+   "paper": "a4"
+  },
+  "TeacherTools2.dc.html": {
+   "x": 5244,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "G2 · Tools guide (2)",
+   "page": "teacher",
+   "paper": "a4"
   }
  },
  "order": [
@@ -147,11 +331,31 @@
   "AlwaysSometimesNever.dc.html",
   "OpenItUp.dc.html",
   "ConvinceMe.dc.html",
+  "Tool-frayer.dc.html",
+  "Tool-examples-nonexamples.dc.html",
+  "Tool-number-talk.dc.html",
+  "Tool-number-chart-120.dc.html",
+  "Tool-number-chart-120-blank.dc.html",
+  "Tool-track-and-line.dc.html",
+  "Tool-bead-string.dc.html",
+  "Tool-jump-split.dc.html",
+  "Tool-array-grid.dc.html",
+  "Tool-unit-strip.dc.html",
+  "Tool-square-grid.dc.html",
+  "Tool-clock-faces.dc.html",
+  "Tool-calendar.dc.html",
+  "Tool-balance.dc.html",
+  "Tool-tally.dc.html",
+  "Tool-graph.dc.html",
+  "Tool-first-then.dc.html",
+  "Tool-visual-schedule.dc.html",
   "TeacherOverview.dc.html",
   "TeacherNotes1.dc.html",
   "TeacherNotes2.dc.html",
   "TeacherNotes3.dc.html",
-  "TeacherNotes4.dc.html"
+  "TeacherNotes4.dc.html",
+  "TeacherTools1.dc.html",
+  "TeacherTools2.dc.html"
  ],
  "notes": {
   "studentTitle": {
@@ -162,12 +366,20 @@
    "maxW": 3416,
    "page": "student"
   },
+  "toolsTitle": {
+   "x": 0,
+   "y": -320,
+   "text": "Stage 1 · Tools (A4)",
+   "kind": "title1",
+   "maxW": 3416,
+   "page": "tools"
+  },
   "teacherTitle": {
    "x": 0,
    "y": -320,
    "text": "Stage 1 · Teacher notes (A4)",
    "kind": "title1",
-   "maxW": 4290,
+   "maxW": 6038,
    "page": "teacher"
   }
  },

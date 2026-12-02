@@ -1,0 +1,15 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set top = o.max or 10 %}
+  {%- for pair in [1, 2] %}
+  <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 18px; display: flex; flex-direction: column; gap: 14px">
+    <span style="font-size: 20px; font-weight: 700">Numeral track</span>
+    <div style="display: grid; grid-template-columns: repeat({{ top + 1 }}, minmax(0, 1fr)); border-top: 2.5px solid #1a1a1a; border-left: 2.5px solid #1a1a1a">
+      {%- for n in range(top + 1) %}<div style="height: 52px; border-right: 2.5px solid #1a1a1a; border-bottom: 2.5px solid #1a1a1a; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700">{{ n if pair == 1 else "" }}</div>{% endfor %}
+    </div>
+    <span style="font-size: 20px; font-weight: 700">Number line</span>
+    {%- set step = 620 / top %}
+    <svg width="640" height="62" viewBox="0 0 660 64" aria-hidden="true"><path d="M2 22H658" stroke="#1a1a1a" stroke-width="3"></path>{% for n in range(top + 1) %}<path d="M{{ 20 + n * step }} 10V34" stroke="#1a1a1a" stroke-width="3"></path>{% if pair == 1 or n == 0 or n == top %}<text x="{{ 20 + n * step }}" y="58" text-anchor="middle" font-size="18" font-weight="700" font-family="Andika, sans-serif">{{ n }}</text>{% endif %}{% endfor %}</svg>
+  </div>
+  {%- endfor %}
+  {{ m.scribe_box("How are the track and the line different?", stage.voice.scribe or "Teacher scribes the student’s words.", 130, with_icon=false) }}
+{% endblock %}

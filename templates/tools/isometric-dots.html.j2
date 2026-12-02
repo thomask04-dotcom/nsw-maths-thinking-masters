@@ -1,0 +1,9 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set s = 37.8 %}{% set h = 32.74 %}
+  <div style="flex: 1; min-height: 0; display: flex; justify-content: center">
+    <svg width="680" height="840" viewBox="0 0 680 840" aria-hidden="true">
+      {%- for r in range((840 // h) | int) %}{% for c in range(18) %}<circle cx="{{ 14 + c * s + (s / 2 if r % 2 else 0) }}" cy="{{ 12 + r * h }}" r="3" fill="#1a1a1a"></circle>{% endfor %}{% endfor %}
+    </svg>
+  </div>
+  <p style="margin: 0; font-size: 13px; color: #444444">Isometric dot paper, 1 cm spacing. Keep the page this way up: one set of lines runs straight down.</p>
+{% endblock %}

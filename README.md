@@ -17,6 +17,28 @@ Each stage gets the same set of open templates:
 
 Plus a teacher overview page and teacher notes (purpose, how to use it, questions to ask, ideas for each focus area, what to look for).
 
+### Tools
+
+Each stage also has a set of **tools**: the models and representations named in the NESA teaching advice, ready to print. Each stage includes the ones that suit it, and a **Tools guide** teacher page explains what each is for and what the teaching advice says about it.
+
+| Group | Tools |
+|---|---|
+| Thinking and vocabulary | Frayer model · Examples and non-examples · Number talk recording sheet |
+| Number | Number charts (filled and blank) · Numeral track and number line · Bead string and empty number line · Rekenrek · Jump and split strategies · Array dot paper · Area model · Fraction strips · Fraction number lines |
+| Measurement and space | Make, mark and move unit strip · Square grid paper · Isometric dot paper · Grid map · Coordinate plane · Clock faces · Calendar · Equal-arm balance |
+| Statistics and probability | Tally sheet · Picture / column / line graph · Dot plot · Two-way table · Spinners |
+| Visual supports | First–then board · Visual schedule |
+
+The tool library is `stages/_tools.yaml` (one entry per tool: title, template, “use it for”, teaching-advice note, default options). A stage picks tools under `tools:` and can override anything:
+
+```yaml
+tools:
+  - frayer
+  - {id: number-chart-120, from: number-chart, title: "Number chart 1–120", codes: "MA1-RWN-01", options: {rows: 12}}
+```
+
+Tool options: `number-chart` start, rows, blank, bottom_up · `track-and-line` max · `bead-string` beads · `jump-split` show_split · `array-grid` dots, sentence · `fraction-strips` / `fraction-lines` denominators, labels · `unit-strip` units, unit_px, strips, numbered · `square-grid` cm · `grid-map` size · `coordinate-plane` quadrants (1 or 4), max · `clock-faces` numbers, minute_marks, digital · `calendar` days · `balance` sentences · `tally` rows · `graph` kind (picture, column, line), categories, levels · `dot-plot` max, start, step, labels · `spinners` parts · `visual-schedule` rows · `frayer` labels.
+
 Stages: **Early Stage 1**, **Stage 1**, **Stage 2** and **Stage 3** (K–6).
 
 ---
@@ -28,10 +50,12 @@ templates/         the LAYOUT, shared by every stage
   macros.html.j2     building blocks: ten frame, panels, task box, scribe box, icons…
   base_student.html.j2   Name/Date line, page size, footer on every student sheet
   students/          one file per master
+  tools/             one file per tool
   teacher/           overview page and notes pages
 stages/            the CONTENT, one file per stage
   early-stage-1.yaml   outcome codes, wording, options, teacher notes
   _new-stage-template.yaml   copy this to start a new stage
+  _tools.yaml          the shared tool library
 build.py           combines the two
 output/            what the build makes (don’t edit by hand)
   early-stage-1/early-stage-1-print.html   every page, ready to print

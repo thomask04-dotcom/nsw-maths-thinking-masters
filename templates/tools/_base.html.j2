@@ -1,0 +1,10 @@
+{#- Frame shared by every tool: the student frame plus a title row and an optional prompt line.
+    A tool template extends this and fills {% block tool %}. -#}
+{% extends "base_student.html.j2" %}
+{% block body %}{% import "macros.html.j2" as m %}{% set o = master.options or {} %}
+  {{ m.title_row(master.icon or "pencil", master.heading or master.title) }}
+{%- if o.prompt %}
+  <p style="margin: 0; font-size: 19px">{{ o.prompt }}</p>
+{%- endif %}
+{% block tool scoped %}{% endblock %}
+{% endblock %}

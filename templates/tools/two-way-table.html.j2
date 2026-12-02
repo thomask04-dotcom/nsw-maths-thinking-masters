@@ -1,0 +1,12 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}
+  {%- for k in range(2) %}
+  <div style="flex: 1; min-height: 0; border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 10px">
+    <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 18px; font-weight: 700"><span>Question</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="flex: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); border-top: 2.5px solid #1a1a1a; border-left: 2.5px solid #1a1a1a">
+      {%- for r in range(4) %}{% for c in range(4) %}<div style="border-right: 2.5px solid #1a1a1a; border-bottom: 2.5px solid #1a1a1a; {% if r == 0 or c == 0 %}background: #f1f1f1; {% endif %}display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">{{ "Total" if (r == 3 and c == 0) or (c == 3 and r == 0) else "" }}</div>{% endfor %}{% endfor %}
+    </div>
+    <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 16px"><span>I notice</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+  </div>
+  {%- endfor %}
+{% endblock %}

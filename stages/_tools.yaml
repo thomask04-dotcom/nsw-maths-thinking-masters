@@ -1,0 +1,217 @@
+# Shared tool library: the models and representations named in the NESA teaching advice.
+# A stage file lists the tools it wants under `tools:` and can override any field or option, e.g.
+#   tools:
+#     - frayer
+#     - {id: number-chart-120, from: number-chart, title: "Number chart 1–120", options: {rows: 12}}
+#
+#   template: file in templates/tools (without .html.j2)
+#   use:      “Use it for” column of the Tools guide
+#   advice:   “From the teaching advice” column of the Tools guide
+#   options:  defaults; each template lists what it understands at the top of README.md
+
+tools:
+  frayer:
+    template: frayer
+    title: Frayer model
+    icon: compare
+    use: "Build the meaning of a maths word: definition, characteristics, examples and non-examples."
+    advice: "Recommended for vocabulary (Early Stage 1 Geometric measure). Examples and non-examples focus attention on critical attributes."
+
+  examples-nonexamples:
+    template: examples-nonexamples
+    title: Examples and non-examples
+    icon: question
+    use: "Draw or sort examples and close non-examples of a concept, then write the rule."
+    advice: "Non-examples should look similar but lack the defining feature, e.g. a kite or chevron beside triangles (Early Stage 1 2D)."
+
+  number-talk:
+    template: number-talk
+    title: Number talk recording sheet
+    icon: speech
+    use: "Record a mental strategy and a classmate’s strategy, then compare efficiency."
+    advice: "Number talks build reasoning. Use think-pair-share, home-language buddies, journals or a yarning circle (Stage 1)."
+
+  number-chart:
+    template: number-chart
+    title: Number chart
+    icon: grid
+    use: "Counting patterns, one/ten more and less, crossing a hundred, multiples."
+    advice: "Charts that continue past 100 show the pattern beyond 100; some build from the bottom up (Stage 1). Multiples patterns (Stage 2)."
+    options: {start: 1, rows: 10}
+
+  track-and-line:
+    template: track-and-line
+    title: Numeral track and number line
+    icon: ruler
+    use: "Compare a numeral track (counting) with a number line (length), and locate numbers on both."
+    advice: "A numeral track is a counting model; a number line is a length model, so students count units, not numerals (Stage 1)."
+    options: {max: 10}
+
+  bead-string:
+    template: bead-string
+    title: Bead string and empty number line
+    icon: beads
+    use: "Show a calculation on a bead string grouped in fives, then record the jumps on the line."
+    advice: "Bead strings linked to an empty number line help students record mental strategies (Stage 1 Combining and separating B)."
+    options: {beads: 20}
+
+  rekenrek:
+    template: rekenrek
+    title: Rekenrek
+    icon: beads
+    use: "Show numbers to 20 using the five and ten structure; circle what you moved."
+    advice: "Named as a structured model for additive relations (Stage 2 Additive relations B)."
+
+  jump-split:
+    template: jump-split
+    title: Jump and split strategies
+    icon: scale
+    use: "Record a jump strategy on an empty number line, and a split (tens and ones) strategy for addition."
+    advice: "Use the split strategy for addition only: subtraction invites the smaller-from-larger error (Stage 1). Jump strategy recurs in Stage 3."
+
+  array-grid:
+    template: array-grid
+    title: Array dot paper
+    icon: grid
+    use: "Draw and partition arrays; record rows, columns and the total."
+    advice: "Arrays need groups in two directions, so start with ‘groups of’ (Stage 1 Forming groups). Arrays model commutativity."
+    options: {dots: 10, sentence: ["rows of", "="]}
+
+  area-model:
+    template: area-model
+    title: Area model for multiplication
+    icon: grid
+    use: "Partition both factors and record the partial products (e.g. 24 × 15)."
+    advice: "The area model represents multiplication and fractions (Stage 3 Multiplicative relations, Representing quantity fractions)."
+
+  fraction-strips:
+    template: fraction-strips
+    title: Fraction strips
+    icon: tenframe
+    use: "Compare fractions and find equivalence; cut out strips to fold or measure."
+    advice: "Use length models: in collections the unit whole is hard to see (Stage 2 Partitioned fractions A)."
+    options: {denominators: [1, 2, 4, 8, 3, 6, 5, 10], labels: true}
+
+  fraction-lines:
+    template: fraction-lines
+    title: Fraction number lines
+    icon: ruler
+    use: "Locate and compare fractions as numbers between 0 and 1."
+    advice: "Many students see a fraction as two unrelated whole numbers; placing it on a line treats it as one number (Stages 2–3)."
+    options: {denominators: [2, 4, 8, 3, 6, 5, 10], labels: false}
+
+  unit-strip:
+    template: unit-strip
+    title: Make, mark and move unit strip
+    icon: ruler
+    use: "Make an informal measuring tape from uniform units before using a ruler."
+    advice: "‘Make, mark and move’ shows that the unit is the space between marks, not the marks (Stage 1 Geometric measure)."
+
+  square-grid:
+    template: square-grid
+    title: Square grid paper
+    icon: grid
+    use: "Area by counting squares, drawing rectangles and arrays, and drawing shapes."
+    advice: "Rows and columns of square units show the array structure of area (Stages 1–3 2D spatial structure)."
+    options: {cm: 1}
+
+  isometric-dots:
+    template: isometric-dots
+    title: Isometric dot paper
+    icon: grid
+    use: "Draw 3D objects and cube models."
+    advice: "Representing perspective on isometric grids can be challenging: build the model first, then draw (Stage 2 3D spatial structure B)."
+
+  grid-map:
+    template: grid-map
+    title: Grid map
+    icon: grid
+    use: "Locate positions and describe routes using grid references (e.g. C4) and compass directions."
+    advice: "Grid maps label the spaces. Compare with the coordinate plane in Stage 3, where the lines are numbered."
+    options: {size: 10}
+
+  coordinate-plane:
+    template: coordinate-plane
+    title: Coordinate plane
+    icon: chart
+    use: "Plot, label and record points; draw shapes from coordinates."
+    advice: "In the coordinate system the lines are numbered, not the spaces; the origin is (0, 0) (Stage 3 content)."
+    options: {quadrants: 1}
+
+  clock-faces:
+    template: clock-faces
+    title: Clock faces
+    icon: clock
+    use: "Show and read times on analog and digital clocks."
+    advice: "Use strong contrast between the hands. Link quarter and half turns to the minute hand (Early Stage 1 to Stage 2)."
+    options: {numbers: true, minute_marks: true, digital: true}
+
+  calendar:
+    template: calendar
+    title: Calendar
+    icon: calendar
+    use: "Days, weeks and months; count the days until an event."
+    advice: "Calendars support monthly and annual cycles and counting durations (Stage 1 Non-spatial measure)."
+
+  balance:
+    template: balance
+    title: Equal-arm balance recording
+    icon: scale
+    use: "Record mass comparisons and informal-unit measurements."
+    advice: "The equal-arm balance compares two masses or measures one with identical units (Stage 1 Non-spatial measure)."
+
+  tally:
+    template: tally
+    title: Tally and data collection
+    icon: chart
+    use: "Collect and organise data with tallies and totals, then interpret it."
+    advice: "Tally marks: the first four vertical, the fifth drawn across them (Stages 1–2 Data)."
+    options: {rows: 8}
+
+  graph:
+    template: graph
+    title: Picture graph
+    icon: chart
+    use: "Display data with a baseline, equal spacing and same-sized symbols."
+    advice: "Picture graphs use a baseline, equal spacing and same-sized symbols (Stage 1 Data)."
+    options: {kind: picture, categories: 6, levels: 10}
+
+  dot-plot:
+    template: dot-plot
+    title: Dot plot
+    icon: chart
+    use: "Display discrete data with one dot per value; compare two sets."
+    advice: "Dot plots and column graphs are constructed and interpreted in Stage 2 Data."
+    options: {max: 10, start: 0, step: 1}
+
+  two-way-table:
+    template: two-way-table
+    title: Two-way table
+    icon: grid
+    use: "Organise data by two categories and find totals."
+    advice: "Two-way tables are named in Stage 3 Data B."
+
+  spinners:
+    template: spinners
+    title: Spinners
+    icon: spinner
+    use: "Make spinners for chance experiments; predict, then compare results."
+    advice: "Use outcomes that are well defined. Beware the ‘law of averages’ belief (Stage 2–3 Chance)."
+    options: {parts: [2, 3, 4, 5, 6, 8]}
+
+  first-then:
+    template: first-then
+    title: First–then board
+    icon: box
+    hide_name: true
+    use: "Show a two-step routine with pictures or words."
+    advice: "First-and-then boards support students with routines and the language of time (Early Stage 1 Non-spatial measure)."
+
+  visual-schedule:
+    template: visual-schedule
+    title: Visual schedule
+    icon: calendar
+    hide_name: true
+    use: "Sequence the day’s events; tick each one off."
+    advice: "Visual schedules of familiar routines build sequencing and time language (Early Stage 1 Non-spatial measure)."
+    options: {rows: 7}

@@ -1,0 +1,17 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set units = o.units or 10 %}{% set w = o.unit_px or 60 %}
+  <div style="border: 2.5px dashed #1a1a1a; border-radius: 14px; padding: 10px 16px; font-size: 16px; display: flex; gap: 22px; flex-wrap: wrap">
+    <span><b>Make</b> a strip of units.</span><span><b>Mark</b> where each unit ends.</span><span><b>Move</b> it along and keep counting.</span>
+  </div>
+  <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 19px; font-weight: 700"><span>My unit is</span><span style="width: 260px; border-bottom: 2px solid #1a1a1a; height: 26px"></span></div>
+  <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-around; align-items: center">
+    {%- for s in range(o.strips or 5) %}
+    <div style="display: flex; flex-direction: column; gap: 2px">
+      <div style="display: flex; border: 2.5px solid #1a1a1a; outline: 2px dashed #8a8a8a; outline-offset: 8px">
+        {%- for u in range(units) %}<div style="width: {{ w }}px; height: 54px; box-sizing: border-box; {% if not loop.last %}border-right: 2.5px solid #1a1a1a; {% endif %}display: flex; align-items: flex-end; justify-content: flex-end; padding: 0 4px 2px 0; font-size: 15px; font-weight: 700">{{ u + 1 if s == 0 and o.numbered is not false else "" }}</div>{% endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+  <p style="margin: 0; font-size: 14px; color: #444444">Cut along the dashed lines. The top strip is numbered at the <b>end</b> of each unit: we count the spaces, not the marks.</p>
+{% endblock %}

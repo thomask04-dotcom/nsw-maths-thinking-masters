@@ -15,6 +15,10 @@
    "name": "Student masters"
   },
   {
+   "id": "tools",
+   "name": "Tools"
+  },
+  {
    "id": "teacher",
    "name": "Teacher notes"
   }
@@ -92,6 +96,159 @@
    "page": "student",
    "paper": "a4"
   },
+  "Tool-frayer.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 1 · Frayer model",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-examples-nonexamples.dc.html": {
+   "x": 874,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 2 · Examples and non-examples",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-number-talk.dc.html": {
+   "x": 1748,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 3 · Number talk recording sheet",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-jump-split.dc.html": {
+   "x": 2622,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 4 · Jump and split strategies",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-area-model.dc.html": {
+   "x": 0,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 5 · Area model for multiplication",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-fraction-strips.dc.html": {
+   "x": 874,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 6 · Fraction strips",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-fraction-lines.dc.html": {
+   "x": 1748,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 7 · Fraction number lines",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-fraction-lines-labelled.dc.html": {
+   "x": 2622,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 8 · Fraction number lines (labelled)",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-square-grid.dc.html": {
+   "x": 0,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 9 · Square grid paper",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-isometric-dots.dc.html": {
+   "x": 874,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 10 · Isometric dot paper",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-coordinate-plane.dc.html": {
+   "x": 1748,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 11 · Coordinate plane (first quadrant)",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-coordinate-plane-4.dc.html": {
+   "x": 2622,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 12 · Coordinate plane (four quadrants)",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-tally.dc.html": {
+   "x": 0,
+   "y": 3729,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 13 · Tally and data collection",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-graph-column.dc.html": {
+   "x": 874,
+   "y": 3729,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 14 · Column graph",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-graph-line.dc.html": {
+   "x": 1748,
+   "y": 3729,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 15 · Line graph",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-two-way-table.dc.html": {
+   "x": 2622,
+   "y": 3729,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 16 · Two-way table",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-spinners.dc.html": {
+   "x": 0,
+   "y": 4972,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 17 · Spinners",
+   "page": "tools",
+   "paper": "a4"
+  },
   "TeacherOverview.dc.html": {
    "x": 0,
    "y": 0,
@@ -136,6 +293,24 @@
    "title": "T4 · Notes: Open it up + Convince me",
    "page": "teacher",
    "paper": "a4"
+  },
+  "TeacherTools1.dc.html": {
+   "x": 4370,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "G1 · Tools guide (1)",
+   "page": "teacher",
+   "paper": "a4"
+  },
+  "TeacherTools2.dc.html": {
+   "x": 5244,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "G2 · Tools guide (2)",
+   "page": "teacher",
+   "paper": "a4"
   }
  },
  "order": [
@@ -147,11 +322,30 @@
   "AlwaysSometimesNever.dc.html",
   "OpenItUp.dc.html",
   "ConvinceMe.dc.html",
+  "Tool-frayer.dc.html",
+  "Tool-examples-nonexamples.dc.html",
+  "Tool-number-talk.dc.html",
+  "Tool-jump-split.dc.html",
+  "Tool-area-model.dc.html",
+  "Tool-fraction-strips.dc.html",
+  "Tool-fraction-lines.dc.html",
+  "Tool-fraction-lines-labelled.dc.html",
+  "Tool-square-grid.dc.html",
+  "Tool-isometric-dots.dc.html",
+  "Tool-coordinate-plane.dc.html",
+  "Tool-coordinate-plane-4.dc.html",
+  "Tool-tally.dc.html",
+  "Tool-graph-column.dc.html",
+  "Tool-graph-line.dc.html",
+  "Tool-two-way-table.dc.html",
+  "Tool-spinners.dc.html",
   "TeacherOverview.dc.html",
   "TeacherNotes1.dc.html",
   "TeacherNotes2.dc.html",
   "TeacherNotes3.dc.html",
-  "TeacherNotes4.dc.html"
+  "TeacherNotes4.dc.html",
+  "TeacherTools1.dc.html",
+  "TeacherTools2.dc.html"
  ],
  "notes": {
   "studentTitle": {
@@ -162,12 +356,20 @@
    "maxW": 3416,
    "page": "student"
   },
+  "toolsTitle": {
+   "x": 0,
+   "y": -320,
+   "text": "Stage 3 · Tools (A4)",
+   "kind": "title1",
+   "maxW": 3416,
+   "page": "tools"
+  },
   "teacherTitle": {
    "x": 0,
    "y": -320,
    "text": "Stage 3 · Teacher notes (A4)",
    "kind": "title1",
-   "maxW": 4290,
+   "maxW": 6038,
    "page": "teacher"
   }
  },

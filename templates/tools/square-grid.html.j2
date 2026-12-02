@@ -1,0 +1,11 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set s = (o.cm or 1) * 37.8 %}
+  <div style="flex: 1; min-height: 0; display: flex; justify-content: center; align-items: flex-start">
+    {%- set cols = (680 // s) | int %}{% set rows = (850 // s) | int %}
+    <svg width="{{ cols * s + 2 }}" height="{{ rows * s + 2 }}" viewBox="0 0 {{ cols * s + 2 }} {{ rows * s + 2 }}" aria-hidden="true">
+      {%- for c in range(cols + 1) %}<path d="M{{ 1 + c * s }} 1V{{ 1 + rows * s }}" stroke="#555555" stroke-width="{{ 1.5 if (c % 5 == 0 and (o.cm or 1) == 1) else 1 }}"></path>{% endfor %}
+      {%- for r in range(rows + 1) %}<path d="M1 {{ 1 + r * s }}H{{ 1 + cols * s }}" stroke="#555555" stroke-width="{{ 1.5 if (r % 5 == 0 and (o.cm or 1) == 1) else 1 }}"></path>{% endfor %}
+    </svg>
+  </div>
+  <p style="margin: 0; font-size: 13px; color: #444444">{{ o.cm or 1 }} cm squares when printed at 100% (actual size).</p>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set n = o.dots or 10 %}{% set words = o.sentence or ["rows of", "="] %}
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 14px">
+    {%- for k in range(4) %}
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px; display: flex; flex-direction: column; align-items: center; justify-content: space-between">
+      <svg width="{{ n * 24 }}" height="{{ n * 24 }}" viewBox="0 0 {{ n * 24 }} {{ n * 24 }}" aria-hidden="true">{% for r in range(n) %}{% for c in range(n) %}<circle cx="{{ 12 + c * 24 }}" cy="{{ 12 + r * 24 }}" r="3.2" fill="#1a1a1a"></circle>{% endfor %}{% endfor %}</svg>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 700">
+        {{ m.number_box(50, 40) }}<span>{{ words[0] }}</span>{{ m.number_box(50, 40) }}<span>{{ words[1] }}</span>{{ m.number_box(60, 40, shaded=true) }}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+{% endblock %}

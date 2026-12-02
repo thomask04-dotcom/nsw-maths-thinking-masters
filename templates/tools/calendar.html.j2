@@ -1,0 +1,12 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set days = o.days or ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] %}
+  <div style="display: flex; gap: 24px; font-size: 20px; font-weight: 700">
+    <div style="flex: 1; display: flex; align-items: flex-end; gap: 8px"><span>Month</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 26px"></span></div>
+    <div style="width: 200px; display: flex; align-items: flex-end; gap: 8px"><span>Year</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 26px"></span></div>
+  </div>
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); grid-template-rows: 40px repeat(6, minmax(0, 1fr)); border-top: 2.5px solid #1a1a1a; border-left: 2.5px solid #1a1a1a">
+    {%- for d in days %}<div style="border-right: 2.5px solid #1a1a1a; border-bottom: 2.5px solid #1a1a1a; background: #f1f1f1; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">{{ d }}</div>{% endfor %}
+    {%- for c in range(42) %}<div style="border-right: 2.5px solid #1a1a1a; border-bottom: 2.5px solid #1a1a1a"></div>{% endfor %}
+  </div>
+  <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 18px"><span style="font-weight: 700">Question</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+{% endblock %}

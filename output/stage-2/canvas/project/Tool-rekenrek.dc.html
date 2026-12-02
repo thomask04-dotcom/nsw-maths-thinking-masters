@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rekenrek</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+
+  <div style="display: flex; align-items: center; gap: 16px">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" aria-hidden="true"><path d="M1 12h22"></path><circle cx="5" cy="12" r="3" fill="#1a1a1a"></circle><circle cx="11" cy="12" r="3" fill="#1a1a1a"></circle><circle cx="17" cy="12" r="3" fill="#ffffff"></circle></svg>
+    <h1 style="margin: 0; font-size: 40px; line-height: 1.1">Rekenrek</h1>
+  </div>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; gap: 18px; align-items: center">
+      <svg width="390" height="150" viewBox="0 0 390 150" aria-hidden="true"><rect x="4" y="4" width="382" height="142" rx="8" fill="none" stroke="#1a1a1a" stroke-width="3"></rect><path d="M4 50H386" stroke="#1a1a1a" stroke-width="2"></path><circle cx="30" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="52" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="74" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="96" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="118" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="152" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="174" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="196" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="218" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="240" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><path d="M4 100H386" stroke="#1a1a1a" stroke-width="2"></path><circle cx="30" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="52" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="74" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="96" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="118" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="152" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="174" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="196" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="218" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="240" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle></svg>
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 14px; font-size: 18px">
+        <div style="display: flex; gap: 8px; align-items: flex-end"><span style="font-weight: 700">Show</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+        <span>Circle the beads you moved.</span>
+        <div style="display: flex; gap: 8px; align-items: flex-end"><span>I saw it as</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; gap: 18px; align-items: center">
+      <svg width="390" height="150" viewBox="0 0 390 150" aria-hidden="true"><rect x="4" y="4" width="382" height="142" rx="8" fill="none" stroke="#1a1a1a" stroke-width="3"></rect><path d="M4 50H386" stroke="#1a1a1a" stroke-width="2"></path><circle cx="30" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="52" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="74" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="96" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="118" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="152" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="174" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="196" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="218" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="240" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><path d="M4 100H386" stroke="#1a1a1a" stroke-width="2"></path><circle cx="30" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="52" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="74" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="96" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="118" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="152" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="174" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="196" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="218" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="240" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle></svg>
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 14px; font-size: 18px">
+        <div style="display: flex; gap: 8px; align-items: flex-end"><span style="font-weight: 700">Show</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+        <span>Circle the beads you moved.</span>
+        <div style="display: flex; gap: 8px; align-items: flex-end"><span>I saw it as</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; gap: 18px; align-items: center">
+      <svg width="390" height="150" viewBox="0 0 390 150" aria-hidden="true"><rect x="4" y="4" width="382" height="142" rx="8" fill="none" stroke="#1a1a1a" stroke-width="3"></rect><path d="M4 50H386" stroke="#1a1a1a" stroke-width="2"></path><circle cx="30" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="52" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="74" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="96" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="118" cy="50" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="152" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="174" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="196" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="218" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="240" cy="50" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><path d="M4 100H386" stroke="#1a1a1a" stroke-width="2"></path><circle cx="30" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="52" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="74" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="96" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="118" cy="100" r="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="152" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="174" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="196" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="218" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle><circle cx="240" cy="100" r="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle></svg>
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 14px; font-size: 18px">
+        <div style="display: flex; gap: 8px; align-items: flex-end"><span style="font-weight: 700">Show</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+        <span>Circle the beads you moved.</span>
+        <div style="display: flex; gap: 8px; align-items: flex-end"><span>I saw it as</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+      </div>
+    </div>
+  </div>
+
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 2 · Rekenrek · MA2-AR-01</span>
+    <span>Tool 7</span>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

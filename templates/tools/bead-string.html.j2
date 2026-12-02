@@ -1,0 +1,12 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set beads = o.beads or 20 %}{% set gap = 640 / beads %}
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 14px">
+    {%- for k in range(3) %}
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; gap: 8px; align-items: flex-end; font-size: 18px; font-weight: 700"><span>Problem</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+      <svg width="640" height="39" viewBox="0 0 664 40" aria-hidden="true"><path d="M4 20H660" stroke="#1a1a1a" stroke-width="2"></path>{% for b in range(beads) %}<circle cx="{{ 12 + gap / 2 + b * gap }}" cy="20" r="{{ [gap / 2 - 2, 14] | min }}" fill="{{ '#1a1a1a' if (b // 5) % 2 == 0 else '#ffffff' }}" stroke="#1a1a1a" stroke-width="2"></circle>{% endfor %}</svg>
+      <svg width="640" height="39" viewBox="0 0 664 40" aria-hidden="true" style="margin-top: auto"><path d="M6 20H658M14 12l-8 8 8 8M650 12l8 8-8 8" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </div>
+    {%- endfor %}
+  </div>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set dens = o.denominators or [1, 2, 3, 4, 5, 6, 8, 10] %}
+  <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px">
+    {%- for d in dens %}
+    <div style="display: grid; grid-template-columns: repeat({{ d }}, minmax(0, 1fr)); height: {{ [84, (820 // (dens | length)) - 8] | min }}px; border: 3px solid #1a1a1a">
+      {%- for i in range(d) %}
+      <div style="{% if not loop.last %}border-right: 2.5px solid #1a1a1a; {% endif %}display: flex; align-items: center; justify-content: center">
+        {%- if o.labels is not defined or o.labels %}
+        {%- if d == 1 %}<span style="font-size: 22px; font-weight: 700">1</span>{% else %}
+        <span style="display: inline-flex; flex-direction: column; align-items: center; font-size: {{ 18 if d <= 6 else 15 }}px; font-weight: 700; line-height: 1.05"><span>1</span><span style="border-top: 2px solid #1a1a1a; padding: 0 3px">{{ d }}</span></span>
+        {%- endif %}{% endif %}
+      </div>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </div>
+{% endblock %}

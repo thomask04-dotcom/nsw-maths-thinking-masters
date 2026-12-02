@@ -23,6 +23,11 @@ html, body { margin: 0; background: #e9e9e9; }
 {{ p.html }}
 </section>
 {% endfor %}
+{% if tool_pages %}<p class="group">{{ stage.name }} · Tools</p>
+{% for p in tool_pages %}<section class="sheet" aria-label="{{ p.title }}">
+{{ p.html }}
+</section>
+{% endfor %}{% endif %}
 <p class="group">{{ stage.name }} · Teacher notes</p>
 {% for p in teacher_pages %}<section class="sheet" aria-label="{{ p.title }}">
 {{ p.html }}

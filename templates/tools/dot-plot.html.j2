@@ -1,0 +1,10 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set top = o.max or 10 %}{% set s = 620 / top %}
+  {%- for k in range(2) %}
+  <div style="flex: 1; min-height: 0; border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 6px">
+    <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 18px; font-weight: 700"><span>Title</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <svg width="640" height="68" viewBox="0 0 662 70" aria-hidden="true" style="margin-top: auto" font-family="Andika, sans-serif" font-size="16" font-weight="700"><path d="M10 20H652" stroke="#1a1a1a" stroke-width="3"></path>{% for i in range(top + 1) %}<path d="M{{ 21 + i * s }} 12V28" stroke="#1a1a1a" stroke-width="2.5"></path>{% if o.labels is not false %}<text x="{{ 21 + i * s }}" y="50" text-anchor="middle">{{ (o.start or 0) + i * (o.step or 1) }}</text>{% endif %}{% endfor %}</svg>
+    <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 16px"><span>Label</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+  </div>
+  {%- endfor %}
+{% endblock %}

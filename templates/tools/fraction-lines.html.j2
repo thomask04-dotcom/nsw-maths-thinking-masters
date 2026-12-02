@@ -1,0 +1,8 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set dens = o.denominators or [2, 3, 4, 5, 6, 8, 10] %}
+  <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-around">
+    {%- for d in dens %}
+    <svg width="698" height="70" viewBox="0 0 698 70" aria-hidden="true"><path d="M30 26H668" stroke="#1a1a1a" stroke-width="3"></path>{% for i in range(d + 1) %}<path d="M{{ 30 + i * 638 / d }} {{ 12 if i == 0 or i == d else 16 }}V{{ 40 if i == 0 or i == d else 36 }}" stroke="#1a1a1a" stroke-width="3"></path>{% endfor %}<text x="30" y="64" text-anchor="middle" font-size="18" font-weight="700" font-family="Andika, sans-serif">0</text><text x="668" y="64" text-anchor="middle" font-size="18" font-weight="700" font-family="Andika, sans-serif">1</text>{% if o.labels %}{% for i in range(1, d) %}<text x="{{ 30 + i * 638 / d }}" y="62" text-anchor="middle" font-size="14" font-family="Andika, sans-serif">{{ i }}/{{ d }}</text>{% endfor %}{% endif %}</svg>
+    {%- endfor %}
+  </div>
+{% endblock %}

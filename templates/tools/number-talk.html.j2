@@ -1,0 +1,11 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}
+  {{ m.task_box("The problem", "Teacher: write the number talk problem here.", 120) }}
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+    {{ m.panel("pencil", "My strategy", "Show how you worked it out in your head.") }}
+    {% call m.panel("speech", "Another strategy", "", gap=6) %}
+      <div style="display: flex; gap: 8px; align-items: flex-end; font-size: 16px"><span>Whose?</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+    {% endcall %}
+  </div>
+  {{ m.scribe_box("Which strategy was most efficient? Why?", stage.voice.scribe or "Teacher scribes the student’s words.", 150, with_icon=false) }}
+{% endblock %}

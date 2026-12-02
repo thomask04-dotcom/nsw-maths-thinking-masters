@@ -1,0 +1,16 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set parts = o.parts or [2, 3, 4, 5, 6, 8] %}{% set r = 118 %}
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat({{ ((parts | length) / 2) | round(0, 'ceil') | int }}, minmax(0, 1fr)); gap: 10px">
+    {%- for n in parts %}
+    <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px">
+      <svg width="{{ 2 * r + 8 }}" height="{{ 2 * r + 8 }}" viewBox="{{ -r - 4 }} {{ -r - 4 }} {{ 2 * r + 8 }} {{ 2 * r + 8 }}" aria-hidden="true">
+        <circle cx="0" cy="0" r="{{ r }}" fill="none" stroke="#1a1a1a" stroke-width="4"></circle>
+        {%- for i in range(n) %}{% set a = i * 360 / n * 0.0174533 %}<path d="M0 0L{{ r * a | sin }} {{ -r * a | cos }}" stroke="#1a1a1a" stroke-width="3"></path>{% endfor %}
+        <circle cx="0" cy="0" r="6" fill="#1a1a1a"></circle>
+      </svg>
+      <span style="font-size: 15px; color: #444444">{{ n }} equal parts</span>
+    </div>
+    {%- endfor %}
+  </div>
+  <p style="margin: 0; font-size: 14px; color: #444444">Spin a paperclip around a pencil point in the centre. Colour or label the parts first.</p>
+{% endblock %}

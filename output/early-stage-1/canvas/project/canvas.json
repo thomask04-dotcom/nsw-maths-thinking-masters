@@ -15,6 +15,10 @@
    "name": "Student masters"
   },
   {
+   "id": "tools",
+   "name": "Tools"
+  },
+  {
    "id": "teacher",
    "name": "Teacher notes"
   }
@@ -92,6 +96,105 @@
    "page": "student",
    "paper": "a4"
   },
+  "Tool-frayer.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 1 · Frayer model",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-examples-nonexamples.dc.html": {
+   "x": 874,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 2 · Examples and non-examples",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-number-chart-30.dc.html": {
+   "x": 1748,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 3 · Number chart 1–30",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-number-chart-30-blank.dc.html": {
+   "x": 2622,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 4 · Blank number chart (30)",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-track-and-line.dc.html": {
+   "x": 0,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 5 · Numeral track and number line",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-tally.dc.html": {
+   "x": 874,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 6 · Tally and data collection",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-graph.dc.html": {
+   "x": 1748,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 7 · Picture graph",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-clock-faces.dc.html": {
+   "x": 2622,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 8 · Clock faces",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-calendar.dc.html": {
+   "x": 0,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 9 · Calendar",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-first-then.dc.html": {
+   "x": 874,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 10 · First–then board",
+   "page": "tools",
+   "paper": "a4"
+  },
+  "Tool-visual-schedule.dc.html": {
+   "x": 1748,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 11 · Visual schedule",
+   "page": "tools",
+   "paper": "a4"
+  },
   "TeacherOverview.dc.html": {
    "x": 0,
    "y": 0,
@@ -136,6 +239,15 @@
    "title": "T4 · Notes: Open it up + Convince me",
    "page": "teacher",
    "paper": "a4"
+  },
+  "TeacherTools1.dc.html": {
+   "x": 4370,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "G1 · Tools guide",
+   "page": "teacher",
+   "paper": "a4"
   }
  },
  "order": [
@@ -147,11 +259,23 @@
   "AlwaysSometimesNever.dc.html",
   "OpenItUp.dc.html",
   "ConvinceMe.dc.html",
+  "Tool-frayer.dc.html",
+  "Tool-examples-nonexamples.dc.html",
+  "Tool-number-chart-30.dc.html",
+  "Tool-number-chart-30-blank.dc.html",
+  "Tool-track-and-line.dc.html",
+  "Tool-tally.dc.html",
+  "Tool-graph.dc.html",
+  "Tool-clock-faces.dc.html",
+  "Tool-calendar.dc.html",
+  "Tool-first-then.dc.html",
+  "Tool-visual-schedule.dc.html",
   "TeacherOverview.dc.html",
   "TeacherNotes1.dc.html",
   "TeacherNotes2.dc.html",
   "TeacherNotes3.dc.html",
-  "TeacherNotes4.dc.html"
+  "TeacherNotes4.dc.html",
+  "TeacherTools1.dc.html"
  ],
  "notes": {
   "studentTitle": {
@@ -162,12 +286,20 @@
    "maxW": 3416,
    "page": "student"
   },
+  "toolsTitle": {
+   "x": 0,
+   "y": -320,
+   "text": "Early Stage 1 · Tools (A4)",
+   "kind": "title1",
+   "maxW": 3416,
+   "page": "tools"
+  },
   "teacherTitle": {
    "x": 0,
    "y": -320,
    "text": "Early Stage 1 · Teacher notes (A4)",
    "kind": "title1",
-   "maxW": 4290,
+   "maxW": 5164,
    "page": "teacher"
   }
  },

@@ -1,0 +1,9 @@
+{% extends "tools/_base.html.j2" %}
+{% block tool %}{% set rows = o.rows or 8 %}
+  <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 19px; font-weight: 700"><span>Our question</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 26px"></span></div>
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: 2fr 3fr 1fr; grid-template-rows: 44px repeat({{ rows }}, minmax(0, 1fr)); border-top: 2.5px solid #1a1a1a; border-left: 2.5px solid #1a1a1a">
+    {%- for h in ["Category", "Tally", "Total"] %}<div style="border-right: 2.5px solid #1a1a1a; border-bottom: 2.5px solid #1a1a1a; background: #f1f1f1; display: flex; align-items: center; padding-left: 10px; font-size: 18px; font-weight: 700">{{ h }}</div>{% endfor %}
+    {%- for c in range(rows * 3) %}<div style="border-right: 2.5px solid #1a1a1a; border-bottom: 2.5px solid #1a1a1a"></div>{% endfor %}
+  </div>
+  {{ m.scribe_box("What does the data tell us?", stage.voice.scribe or "Teacher scribes the student’s words.", 120, with_icon=false) }}
+{% endblock %}

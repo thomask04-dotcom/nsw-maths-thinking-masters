@@ -276,3 +276,26 @@ notes_pages:
   - {file: TeacherNotes2.dc.html, masters: [3, 4]}
   - {file: TeacherNotes3.dc.html, masters: [5, 6]}
   - {file: TeacherNotes4.dc.html, masters: [7, 8]}
+
+# ---------------------------------------------------------------------------
+# Tools: models and representations from the teaching advice (see stages/_tools.yaml).
+# ---------------------------------------------------------------------------
+tools:
+  - {id: frayer, codes: "MAO-WM-01"}
+  - {id: examples-nonexamples, codes: "MA1-2DS-01"}
+  - {id: number-talk, codes: "MA1-RWN-02, MA1-CSQ-01"}
+  - {id: number-chart-120, from: number-chart, title: "Number chart 1–120", codes: "MA1-RWN-01", options: {start: 1, rows: 12}}
+  - {id: number-chart-120-blank, from: number-chart, title: "Blank number chart (120)", codes: "MA1-RWN-01", options: {start: 1, rows: 12, blank: true}}
+  - {id: track-and-line, codes: "MA1-RWN-01"}
+  - {id: bead-string, codes: "MA1-CSQ-01"}
+  - {id: jump-split, codes: "MA1-CSQ-01"}
+  - {id: array-grid, codes: "MA1-FG-01"}
+  - {id: unit-strip, codes: "MA1-GM-02"}
+  - {id: square-grid, title: "Square grid paper (2 cm)", codes: "MA1-2DS-02", use: "Cover areas with square units in rows and columns.", options: {cm: 2}}
+  - {id: clock-faces, codes: "MA1-NSM-02", use: "Show and read half-past and quarter times on analog and digital clocks."}
+  - {id: calendar, codes: "MA1-NSM-02"}
+  - {id: balance, codes: "MA1-NSM-01"}
+  - {id: tally, codes: "MA1-DATA-01"}
+  - {id: graph, title: "Picture graph", codes: "MA1-DATA-01, MA1-DATA-02"}
+  - {id: first-then, codes: "MA1-NSM-02"}
+  - {id: visual-schedule, codes: "MA1-NSM-02"}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jump and split strategies</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+
+  <div style="display: flex; align-items: center; gap: 16px">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16"></path><circle cx="4" cy="12" r="2" fill="#1a1a1a"></circle><circle cx="12" cy="12" r="2" fill="#ffffff"></circle><circle cx="20" cy="12" r="2" fill="#1a1a1a"></circle></svg>
+    <h1 style="margin: 0; font-size: 40px; line-height: 1.1">Jump and split strategies</h1>
+  </div>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; gap: 8px; align-items: flex-end; font-size: 18px; font-weight: 700"><span>Problem</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+      <div style="flex: 1; display: grid; grid-template-columns: 3fr 2fr; gap: 16px">
+        <div style="display: flex; flex-direction: column; gap: 4px">
+          <span style="font-size: 16px; font-weight: 700">Jump strategy</span>
+          <svg width="100%" height="40" viewBox="0 0 380 40" preserveAspectRatio="none" aria-hidden="true" style="margin-top: auto"><path d="M4 24H376" fill="none" stroke="#1a1a1a" stroke-width="3"></path></svg>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px; border-left: 2px dashed #8a8a8a; padding-left: 14px">
+          <span style="font-size: 16px; font-weight: 700">Split strategy <span style="font-weight: 400; font-size: 13px; color: #555555">(addition only)</span></span>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 15px"><span style="width: 44px">Tens</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 15px"><span style="width: 44px">Ones</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 15px"><span style="width: 44px">Total</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+        </div>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; gap: 8px; align-items: flex-end; font-size: 18px; font-weight: 700"><span>Problem</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+      <div style="flex: 1; display: grid; grid-template-columns: 3fr 2fr; gap: 16px">
+        <div style="display: flex; flex-direction: column; gap: 4px">
+          <span style="font-size: 16px; font-weight: 700">Jump strategy</span>
+          <svg width="100%" height="40" viewBox="0 0 380 40" preserveAspectRatio="none" aria-hidden="true" style="margin-top: auto"><path d="M4 24H376" fill="none" stroke="#1a1a1a" stroke-width="3"></path></svg>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px; border-left: 2px dashed #8a8a8a; padding-left: 14px">
+          <span style="font-size: 16px; font-weight: 700">Split strategy <span style="font-weight: 400; font-size: 13px; color: #555555">(addition only)</span></span>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 15px"><span style="width: 44px">Tens</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 15px"><span style="width: 44px">Ones</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 15px"><span style="width: 44px">Total</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+        </div>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; gap: 8px; align-items: flex-end; font-size: 18px; font-weight: 700"><span>Problem</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+      <div style="flex: 1; display: grid; grid-template-columns: 3fr 2fr; gap: 16px">
+        <div style="display: flex; flex-direction: column; gap: 4px">
+          <span style="font-size: 16px; font-weight: 700">Jump strategy</span>
+          <svg width="100%" height="40" viewBox="0 0 380 40" preserveAspectRatio="none" aria-hidden="true" style="margin-top: auto"><path d="M4 24H376" fill="none" stroke="#1a1a1a" stroke-width="3"></path></svg>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px; border-left: 2px dashed #8a8a8a; padding-left: 14px">
+          <span style="font-size: 16px; font-weight: 700">Split strategy <span style="font-weight: 400; font-size: 13px; color: #555555">(addition only)</span></span>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 15px"><span style="width: 44px">Tens</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 15px"><span style="width: 44px">Ones</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 15px"><span style="width: 44px">Total</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 2 · Jump and split strategies · MA2-AR-01</span>
+    <span>Tool 8</span>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

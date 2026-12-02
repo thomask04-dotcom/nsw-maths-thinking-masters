@@ -283,3 +283,28 @@ notes_pages:
   - {file: TeacherNotes2.dc.html, masters: [3, 4]}
   - {file: TeacherNotes3.dc.html, masters: [5, 6]}
   - {file: TeacherNotes4.dc.html, masters: [7, 8]}
+
+# ---------------------------------------------------------------------------
+# Tools: models and representations from the teaching advice (see stages/_tools.yaml).
+# ---------------------------------------------------------------------------
+tools:
+  - {id: frayer, codes: "MAO-WM-01"}
+  - {id: examples-nonexamples, codes: "MA2-2DS-01"}
+  - {id: number-talk, codes: "MA2-AR-01, MA2-MR-01"}
+  - {id: number-chart-100, from: number-chart, title: "Number chart 1–100", codes: "MA2-MR-01", use: "Shade multiples and look for patterns; 10 more and 10 less.", options: {start: 1, rows: 10}}
+  - {id: number-chart-100-blank, from: number-chart, title: "Blank number chart (100)", codes: "MA2-MR-01", use: "Build skip-counting patterns; start the chart at any number.", options: {start: 1, rows: 10, blank: true}}
+  - {id: bead-string, codes: "MA2-AR-01"}
+  - {id: rekenrek, codes: "MA2-AR-01"}
+  - {id: jump-split, codes: "MA2-AR-01"}
+  - {id: array-grid, codes: "MA2-MR-01", options: {sentence: ["×", "="]}}
+  - {id: fraction-strips, codes: "MA2-PF-01"}
+  - {id: fraction-strips-blank, from: fraction-strips, title: "Fraction strips (blank)", codes: "MA2-PF-01", use: "Students label the parts themselves, or cut and fold to find equivalents.", options: {labels: false}}
+  - {id: fraction-lines, codes: "MA2-PF-01"}
+  - {id: square-grid, codes: "MA2-2DS-03"}
+  - {id: isometric-dots, codes: "MA2-3DS-01"}
+  - {id: grid-map, codes: "MA2-GM-01"}
+  - {id: clock-faces, codes: "MA2-NSM-02", use: "Read and record time to the minute on analog and digital clocks."}
+  - {id: tally, codes: "MA2-DATA-01"}
+  - {id: graph-column, from: graph, title: "Column graph", codes: "MA2-DATA-01, MA2-DATA-02", use: "Construct column graphs with a given scale; write the scale in the boxes.", advice: "Column graphs with scale intervals of 1, then many-to-one scales (Stage 2 Data).", options: {kind: column}}
+  - {id: dot-plot, codes: "MA2-DATA-01, MA2-DATA-02"}
+  - {id: spinners, codes: "MA2-CHAN-01"}

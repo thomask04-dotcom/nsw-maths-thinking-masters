@@ -1,0 +1,31 @@
+{% extends "teacher/base_teacher.html.j2" %}
+{% block body %}
+  <div style="display: flex; align-items: baseline; gap: 12px; border-bottom: 3px solid #1a1a1a; padding-bottom: 8px">
+    <h1 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 26px">Tools guide</h1>
+    <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">{{ stage.name }} · models and representations from the teaching advice</span>
+  </div>
+{%- if first %}
+  <p style="margin: 0; font-size: 13px">These tools are the models and representations named in the NESA teaching advice. Use them with any task, on their own or alongside the thinking masters. For example, glue a fraction strip into a thinkboard, or answer a “Convince me” on grid paper.</p>
+{%- endif %}
+  <table style="border-collapse: collapse; width: 100%; font-size: 12px; line-height: 1.38">
+    <thead>
+      <tr style="background: #1a1a1a; color: #ffffff; text-align: left">
+        <th style="padding: 6px 8px; width: 34px">#</th>
+        <th style="padding: 6px 8px; width: 150px">Tool</th>
+        <th style="padding: 6px 8px">Use it for</th>
+        <th style="padding: 6px 8px; width: 230px">From the teaching advice</th>
+      </tr>
+    </thead>
+    <tbody>
+      {%- for t in rows %}
+      <tr style="border-bottom: 1px solid #999999{% if loop.index is even %}; background: #f3f3f3{% endif %}; vertical-align: top">
+        <td style="padding: 6px 8px; font-weight: 700">{{ t.number }}</td>
+        <td style="padding: 6px 8px; font-weight: 700">{{ t.title }}</td>
+        <td style="padding: 6px 8px">{{ t.use }}</td>
+        <td style="padding: 6px 8px">{{ t.advice }}</td>
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+  <div style="flex: 1"></div>
+{% endblock %}

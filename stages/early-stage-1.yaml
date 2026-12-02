@@ -279,3 +279,20 @@ notes_pages:
   - {file: TeacherNotes2.dc.html, masters: [3, 4]}
   - {file: TeacherNotes3.dc.html, masters: [5, 6]}
   - {file: TeacherNotes4.dc.html, masters: [7, 8]}
+
+# ---------------------------------------------------------------------------
+# Tools: models and representations from the teaching advice (see stages/_tools.yaml).
+# List a tool by name, or override its title, codes, use, advice or options.
+# ---------------------------------------------------------------------------
+tools:
+  - {id: frayer, codes: "MAO-WM-01", options: {labels: ["What it means", "What it looks like", "Examples", "Non-examples"]}}
+  - {id: examples-nonexamples, codes: "MAE-2DS-01"}
+  - {id: number-chart-30, from: number-chart, title: "Number chart 1–30", codes: "MAE-RWN-01", use: "Count forwards and backwards to 30; number before and after; teen vs ‘ty’ (13 and 30).", options: {start: 1, rows: 3}}
+  - {id: number-chart-30-blank, from: number-chart, title: "Blank number chart (30)", codes: "MAE-RWN-02", use: "Fill in numerals to 30; fill gaps; build the chart together.", options: {start: 1, rows: 3, blank: true}}
+  - {id: track-and-line, codes: "MAE-RWN-02", use: "Order numerals to 10 on a track; begin to compare with a line."}
+  - {id: tally, codes: "MAE-DATA-01", options: {rows: 5}, use: "Record class answers to a question with the teacher’s help."}
+  - {id: graph, title: "Picture graph", codes: "MAE-DATA-01", use: "Draw a picture of each object to make a one-to-one display, then compare groups.", options: {kind: picture, categories: 4, levels: 8}}
+  - {id: clock-faces, codes: "MAE-NSM-02", use: "Read and show o’clock times on analog and digital clocks.", options: {minute_marks: false}}
+  - {id: calendar, codes: "MAE-NSM-02", use: "Name and order the days of the week; link events to days."}
+  - {id: first-then, codes: "MAE-NSM-02"}
+  - {id: visual-schedule, codes: "MAE-NSM-02"}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Examples and non-examples</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+
+  <div style="display: flex; align-items: center; gap: 16px">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M16 16l5 5"></path><path d="M9 9.5a2 2 0 1 1 2.5 2V13M11.5 15.5v.01"></path></svg>
+    <h1 style="margin: 0; font-size: 40px; line-height: 1.1">Examples and non-examples</h1>
+  </div>
+
+  <div style="display: flex; align-items: flex-end; gap: 10px; font-size: 26px; font-weight: 700">
+    <span>Is it a</span><span style="flex: 1; border-bottom: 2.5px solid #1a1a1a; height: 34px"></span><span>?</span>
+  </div>
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <span style="width: 40px; height: 40px; border: 3px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700">✓</span>
+        <h2 style="margin: 0; font-size: 26px">Examples</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">It IS one. Draw or glue it here.</p>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <span style="width: 40px; height: 40px; border: 3px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700">✗</span>
+        <h2 style="margin: 0; font-size: 26px">Non-examples</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">It is NOT one, but it might trick you.</p>
+    </div>
+  </div>
+  <div style="border: 2.5px dashed #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px">
+    <span style="font-size: 20px; font-weight: 700">My rule: it is one if…</span>
+    <div style="height: 44px; border-top: 2px solid #1a1a1a; border-bottom: 2px solid #1a1a1a; position: relative"><div style="position: absolute; left: 0; right: 0; top: 50%; border-top: 2px dashed #8a8a8a"></div></div>
+    <div style="height: 44px; border-top: 2px solid #1a1a1a; border-bottom: 2px solid #1a1a1a; position: relative"><div style="position: absolute; left: 0; right: 0; top: 50%; border-top: 2px dashed #8a8a8a"></div></div>
+  </div>
+
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Examples and non-examples · MA3-2DS-01</span>
+    <span>Tool 2</span>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
