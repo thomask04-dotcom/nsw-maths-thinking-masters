@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stage 3 · Maths thinking masters</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+html, body { margin: 0; background: #e9e9e9; }
+.sheet { width: 794px; height: 1123px; margin: 24px auto; box-shadow: 0 2px 10px rgba(0,0,0,.15); overflow: hidden; }
+.group { font: 700 20px 'Inter', sans-serif; text-align: center; margin: 40px 0 0; color: #333; }
+@media print {
+  html, body { background: #fff; }
+  .group { display: none; }
+  .sheet { margin: 0; box-shadow: none; break-after: page; page-break-after: always; }
+}
+</style>
+</head>
+<body>
+<p class="group">Stage 3 · Student masters</p>
+<section class="sheet" aria-label="Number thinkboard">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 20px; border: 3px solid #1a1a1a; border-radius: 18px; padding: 14px 20px">
+    <h1 style="margin: 0; font-size: 38px; line-height: 1.1; flex: 1">My number thinkboard</h1>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 4px">
+      <span style="font-size: 16px">My number is</span>
+      <div style="width: 170px; height: 84px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+    </div>
+  </div>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 18V6l-2 2M10 8a2.5 2.5 0 1 1 4 2l-4 8h5M18 6h3l-2 4a2.5 2.5 0 1 1-2 4"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">Place value chart</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Write each digit in its place.</p>
+      <div style="display: flex; border: 2.5px solid #1a1a1a; border-radius: 8px; overflow: hidden; width: max-content; max-width: 100%">
+        <div style="display: flex; flex-direction: column; border-right: 2px solid #1a1a1a; width: 40px">
+          <span style="height: 26px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; border-bottom: 2px solid #1a1a1a; background: #f1f1f1">Th</span>
+          <span style="height: 64px; display: flex; align-items: flex-end; justify-content: center; font-size: 30px; font-weight: 700; padding-bottom: 6px; box-sizing: border-box"></span>
+        </div>
+        <div style="display: flex; flex-direction: column; border-right: 2px solid #1a1a1a; width: 40px">
+          <span style="height: 26px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; border-bottom: 2px solid #1a1a1a; background: #f1f1f1">H</span>
+          <span style="height: 64px; display: flex; align-items: flex-end; justify-content: center; font-size: 30px; font-weight: 700; padding-bottom: 6px; box-sizing: border-box"></span>
+        </div>
+        <div style="display: flex; flex-direction: column; border-right: 2px solid #1a1a1a; width: 40px">
+          <span style="height: 26px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; border-bottom: 2px solid #1a1a1a; background: #f1f1f1">T</span>
+          <span style="height: 64px; display: flex; align-items: flex-end; justify-content: center; font-size: 30px; font-weight: 700; padding-bottom: 6px; box-sizing: border-box"></span>
+        </div>
+        <div style="display: flex; flex-direction: column; border-right: 2px solid #1a1a1a; width: 40px">
+          <span style="height: 26px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; border-bottom: 2px solid #1a1a1a; background: #f1f1f1">O</span>
+          <span style="height: 64px; display: flex; align-items: flex-end; justify-content: center; font-size: 30px; font-weight: 700; padding-bottom: 6px; box-sizing: border-box"></span>
+        </div>
+        <div style="display: flex; flex-direction: column; border-right: 2px solid #1a1a1a; width: 16px">
+          <span style="height: 26px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; border-bottom: 2px solid #1a1a1a; background: #f1f1f1"></span>
+          <span style="height: 64px; display: flex; align-items: flex-end; justify-content: center; font-size: 30px; font-weight: 700; padding-bottom: 6px; box-sizing: border-box">•</span>
+        </div>
+        <div style="display: flex; flex-direction: column; border-right: 2px solid #1a1a1a; width: 40px">
+          <span style="height: 26px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; border-bottom: 2px solid #1a1a1a; background: #f1f1f1">t</span>
+          <span style="height: 64px; display: flex; align-items: flex-end; justify-content: center; font-size: 30px; font-weight: 700; padding-bottom: 6px; box-sizing: border-box"></span>
+        </div>
+        <div style="display: flex; flex-direction: column; border-right: 2px solid #1a1a1a; width: 40px">
+          <span style="height: 26px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; border-bottom: 2px solid #1a1a1a; background: #f1f1f1">h</span>
+          <span style="height: 64px; display: flex; align-items: flex-end; justify-content: center; font-size: 30px; font-weight: 700; padding-bottom: 6px; box-sizing: border-box"></span>
+        </div>
+        <div style="display: flex; flex-direction: column; width: 40px">
+          <span style="height: 26px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; border-bottom: 2px solid #1a1a1a; background: #f1f1f1">th</span>
+          <span style="height: 64px; display: flex; align-items: flex-end; justify-content: center; font-size: 30px; font-weight: 700; padding-bottom: 6px; box-sizing: border-box"></span>
+        </div>
+      </div>
+      <span style="font-size: 14px; color: #444444"></span>
+    
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M16 16l5 5"></path><path d="M9 9.5a2 2 0 1 1 2.5 2V13M11.5 15.5v.01"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">Properties</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Circle all that are true.</p>
+      <div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 15px; font-weight: 700">
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">odd</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">even</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">prime</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">composite</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">square</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">negative</span>
+    </div>
+      <span style="font-size: 16px">Factors</span>
+      <div style="height: 44px; border-top: 2px solid #1a1a1a; border-bottom: 2px solid #1a1a1a; position: relative"><div style="position: absolute; left: 0; right: 0; top: 50%; border-top: 2px dashed #8a8a8a"></div></div>
+    
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 12px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16"></path><circle cx="4" cy="12" r="2" fill="#1a1a1a"></circle><circle cx="12" cy="12" r="2" fill="#ffffff"></circle><circle cx="20" cy="12" r="2" fill="#1a1a1a"></circle></svg>
+        <h2 style="margin: 0; font-size: 26px">Number line</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Mark it between two benchmarks. Negative numbers too.</p>
+      <svg width="300" height="44" viewBox="0 0 300 44" aria-hidden="true" style="margin-top: 18px"><path d="M6 20H294M14 12l-8 8 8 8M286 12l8 8-8 8M30 10v20M270 10v20" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      <div style="display: flex; justify-content: space-between; padding: 0 2px">
+        <div style="width: 64px; height: 46px; border: 3px solid #1a1a1a; border-radius: 12px"></div><div style="width: 64px; height: 46px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+      </div>
+    
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="12" r="6"></circle><rect x="11" y="6" width="11" height="12" rx="1"></rect></svg>
+        <h2 style="margin: 0; font-size: 26px">Fraction, decimal, percentage</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Write it each way, if you can.</p>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 14px; font-weight: 700"><span>Fraction</span><div style="width: 88px; height: 70px; border: 3px solid #1a1a1a; border-radius: 12px"></div></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 14px; font-weight: 700"><span>Decimal</span><div style="width: 88px; height: 70px; border: 3px solid #1a1a1a; border-radius: 12px"></div></div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 14px; font-weight: 700"><span>%</span><div style="width: 88px; height: 70px; border: 3px solid #1a1a1a; border-radius: 12px"></div></div>
+      </div>
+    
+    </div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 6px">
+      <span style="font-size: 20px; font-weight: 700">÷ 10</span>
+      <div style="width: 130px; height: 80px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 6px">
+      <span style="font-size: 20px; font-weight: 700">My number</span>
+      <div style="width: 130px; height: 80px; border: 3px solid #1a1a1a; border-radius: 12px; background: #f1f1f1"></div>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 6px">
+      <span style="font-size: 20px; font-weight: 700">× 10</span>
+      <div style="width: 130px; height: 80px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+    </div>
+  </div>
+
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Represents numbers · MA3-RN-01, MA3-RN-02, MA3-RN-03 · MAO-WM-01</span>
+    <span>Master 1</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Bar model (fractions and multiplication)">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+  <div style="border: 3px solid #1a1a1a; border-radius: 18px; padding: 14px 20px; display: flex; flex-direction: column; gap: 4px">
+    <h1 style="margin: 0; font-size: 38px; line-height: 1.1">Bar model</h1>
+    <p style="margin: 0; font-size: 18px">Label the whole, the parts and the unknown (?). Write the related facts.</p>
+  </div>
+  <div style="height: 300px; display: flex; flex-direction: column; justify-content: center; gap: 22px">
+    <div style="height: 110px; border: 3.5px solid #1a1a1a; border-radius: 10px; display: flex; justify-content: center; padding-top: 10px; box-sizing: border-box; font-size: 20px; font-weight: 700">Whole</div>
+    <div style="height: 110px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr))">
+      <div style="border: 3.5px solid #1a1a1a; border-radius: 10px 0 0 10px; display: flex; justify-content: center; padding-top: 10px; box-sizing: border-box; font-size: 20px; font-weight: 700">Part</div>
+      <div style="border: 3.5px solid #1a1a1a; border-left: none; display: flex; justify-content: center; padding-top: 10px; box-sizing: border-box; font-size: 20px; font-weight: 700">Part</div>
+      <div style="border: 3.5px solid #1a1a1a; border-left: none; display: flex; justify-content: center; padding-top: 10px; box-sizing: border-box; font-size: 20px; font-weight: 700">Part</div>
+      <div style="border: 3.5px solid #1a1a1a; border-left: none; border-radius: 0 10px 10px 0; display: flex; justify-content: center; padding-top: 10px; box-sizing: border-box; font-size: 20px; font-weight: 700">Part</div>
+    </div>
+  </div>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 12px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16"></path><circle cx="4" cy="12" r="2" fill="#1a1a1a"></circle><circle cx="12" cy="12" r="2" fill="#ffffff"></circle><circle cx="20" cy="12" r="2" fill="#1a1a1a"></circle></svg>
+        <h2 style="margin: 0; font-size: 26px">Number line</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Show the scaling or the jumps on a number line.</p>
+      <svg width="300" height="44" viewBox="0 0 300 44" aria-hidden="true" style="margin-top: 40px"><path d="M6 20H294M14 12l-8 8 8 8M286 12l8 8-8 8" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H10l-5 4v-4H4z"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">Write a word problem</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Write a problem this bar model could solve.</p>
+    </div>
+  </div>
+
+  <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 18px; display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: 26px; font-weight: 700">
+    <div style="display: flex; align-items: center; gap: 14px">
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+      <span>×</span>
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+      <span>=</span>
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px; background: #f1f1f1"></div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 14px">
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+      <span>÷</span>
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+      <span>=</span>
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px; background: #f1f1f1"></div>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Fractions and multiplication · MA3-RQF-02, MA3-MR-01, MA3-RN-03 · MAO-WM-01</span>
+    <span>Master 2</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Blank thinkboard">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+  <h1 style="margin: 0; font-size: 38px; line-height: 1.1">My thinkboard</h1>
+
+  <div style="border: 3px solid #1a1a1a; border-radius: 18px; padding: 12px 18px; height: 150px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; background: #f6f6f6">
+    <span style="font-size: 18px; font-weight: 700">The problem</span>
+    <span style="font-size: 13px; color: #555555">Teacher: write, draw or glue the task here.</span>
+  </div>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"></path><path d="M14 7l3 3"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">I drew it</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Draw a picture of the problem.</p>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="8" height="8"></rect><rect x="13" y="13" width="8" height="8"></rect><rect x="8" y="4" width="8" height="8"></rect></svg>
+        <h2 style="margin: 0; font-size: 26px">I made it</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Draw what you made with blocks, counters or other things.</p>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H10l-5 4v-4H4z"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">I justified it</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Explain why your strategy works. Use “because” and “so”.</p>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 18V6l-2 2M10 8a2.5 2.5 0 1 1 4 2l-4 8h5M18 6h3l-2 4a2.5 2.5 0 1 1-2 4"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">Numbers and words</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Write the numbers or words you used.</p>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Any focus area · MAO-WM-01 Working mathematically (communicating, reasoning)</span>
+    <span>Master 3</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Who is correct?">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 16px">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M16 16l5 5"></path><path d="M9 9.5a2 2 0 1 1 2.5 2V13M11.5 15.5v.01"></path></svg>
+    <h1 style="margin: 0; font-size: 40px; line-height: 1.1">Who is correct?</h1>
+  </div>
+
+  <div style="border: 3px solid #1a1a1a; border-radius: 18px; padding: 12px 18px; height: 170px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; background: #f6f6f6">
+    <span style="font-size: 20px; font-weight: 700">The problem</span>
+    <span style="font-size: 13px; color: #555555">Teacher: write, draw or glue the question here.</span>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="26" r="15"></circle><path d="M10 22c2-10 26-12 28 0M9 22c-3 6-1 14 3 16M39 22c3 6 1 14-3 16"></path><circle cx="19" cy="25" r="1.5" fill="#1a1a1a"></circle><circle cx="29" cy="25" r="1.5" fill="#1a1a1a"></circle><path d="M19 32c3 2.5 7 2.5 10 0"></path></svg>
+        <span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 30px"></span>
+        <span style="font-size: 20px; font-weight: 700">says</span>
+      </div>
+      <div style="height: 120px; border: 2.5px solid #1a1a1a; border-radius: 22px"></div>
+      <div style="display: flex; align-items: center; gap: 10px; font-size: 16px"><div style="width: 38px; height: 38px; border: 3px solid #1a1a1a; border-radius: 8px"></div><span>Tick if correct</span></div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="26" r="15"></circle><path d="M12 18c4-7 20-8 24 0M16 13l2 4M24 11v5M32 13l-2 4"></path><circle cx="19" cy="25" r="1.5" fill="#1a1a1a"></circle><circle cx="29" cy="25" r="1.5" fill="#1a1a1a"></circle><path d="M19 32c3 2.5 7 2.5 10 0"></path></svg>
+        <span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 30px"></span>
+        <span style="font-size: 20px; font-weight: 700">says</span>
+      </div>
+      <div style="height: 120px; border: 2.5px solid #1a1a1a; border-radius: 22px"></div>
+      <div style="display: flex; align-items: center; gap: 10px; font-size: 16px"><div style="width: 38px; height: 38px; border: 3px solid #1a1a1a; border-radius: 8px"></div><span>Tick if correct</span></div>
+    </div>
+  </div>
+
+  <div style="flex: 1; min-height: 0; border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"></path><path d="M14 7l3 3"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">Show how you know</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Draw, match, count or build. Could both friends be correct?</p>
+    </div>
+
+  <div style="height: 120px; box-sizing: border-box; border: 2.5px dashed #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 4px">
+    <div style="display: flex; align-items: center; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H10l-5 4v-4H4z"></path></svg>
+      <span style="font-size: 20px; font-weight: 700">What would you tell your friend?</span>
+    </div>
+    <span style="font-size: 13px; color: #555555">Justify your thinking. Use maths words.</span>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)</span>
+    <span>Master 4</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Same and different">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 16px">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="12" r="6"></circle><rect x="11" y="6" width="11" height="12" rx="1"></rect></svg>
+    <h1 style="margin: 0; font-size: 40px; line-height: 1.1">Same and different</h1>
+  </div>
+  <p style="margin: 0; font-size: 22px; font-weight: 700">Choose two things. Draw, trace or glue them in. How are they the same? How are they different?</p>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 3px solid #1a1a1a; border-radius: 18px; padding: 12px 16px; height: 300px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px">
+      <span style="font-size: 22px; font-weight: 700">Thing 1</span>
+      <div style="flex: 1"></div>
+      <div style="display: flex; gap: 8px; align-items: flex-end; font-size: 18px"><span>It is</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    </div>
+    <div style="border: 3px solid #1a1a1a; border-radius: 18px; padding: 12px 16px; height: 300px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px">
+      <span style="font-size: 22px; font-weight: 700">Thing 2</span>
+      <div style="flex: 1"></div>
+      <div style="display: flex; gap: 8px; align-items: flex-end; font-size: 18px"><span>It is</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    </div>
+  </div>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 12px">
+        <div style="width: 44px; height: 44px; border: 3px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700; line-height: 1">=</div>
+        <h2 style="margin: 0; font-size: 28px">Same</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Use properties and maths words.</p>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 12px">
+        <div style="width: 44px; height: 44px; border: 3px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700; line-height: 1">≠</div>
+        <h2 style="margin: 0; font-size: 28px">Different</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Use properties and maths words.</p>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)</span>
+    <span>Master 5</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Always, sometimes, never">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 16px">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16"></path><circle cx="4" cy="12" r="2" fill="#1a1a1a"></circle><circle cx="12" cy="12" r="2" fill="#ffffff"></circle><circle cx="20" cy="12" r="2" fill="#1a1a1a"></circle></svg>
+    <h1 style="margin: 0; font-size: 40px; line-height: 1.1">Always, sometimes, never?</h1>
+  </div>
+  <p style="margin: 0; font-size: 20px">Listen to the idea. Circle <b>always</b>, <b>sometimes</b> or <b>never</b>. Then show me why.</p>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; gap: 16px">
+      <div style="width: 250px; flex: none; border: 2.5px solid #1a1a1a; border-radius: 12px; padding: 8px 12px; background: #f6f6f6; display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 18px; font-weight: 700">The idea</span>
+        <span style="font-size: 12px; color: #555555">Write, draw or glue it here.</span>
+      </div>
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 18px; font-weight: 700">
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">Always</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">Sometimes</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">Never</span>
+    </div>
+        <div style="flex: 1; border: 2px dashed #8a8a8a; border-radius: 12px; padding: 6px 10px; font-size: 14px; color: #555555">Show me</div>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; gap: 16px">
+      <div style="width: 250px; flex: none; border: 2.5px solid #1a1a1a; border-radius: 12px; padding: 8px 12px; background: #f6f6f6; display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 18px; font-weight: 700">The idea</span>
+        <span style="font-size: 12px; color: #555555">Write, draw or glue it here.</span>
+      </div>
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 18px; font-weight: 700">
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">Always</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">Sometimes</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">Never</span>
+    </div>
+        <div style="flex: 1; border: 2px dashed #8a8a8a; border-radius: 12px; padding: 6px 10px; font-size: 14px; color: #555555">Show me</div>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; gap: 16px">
+      <div style="width: 250px; flex: none; border: 2.5px solid #1a1a1a; border-radius: 12px; padding: 8px 12px; background: #f6f6f6; display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 18px; font-weight: 700">The idea</span>
+        <span style="font-size: 12px; color: #555555">Write, draw or glue it here.</span>
+      </div>
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 18px; font-weight: 700">
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">Always</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">Sometimes</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">Never</span>
+    </div>
+        <div style="flex: 1; border: 2px dashed #8a8a8a; border-radius: 12px; padding: 6px 10px; font-size: 14px; color: #555555">Show me</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)</span>
+    <span>Master 6</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Open it up">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 16px">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"></path><path d="M3 8l9 5 9-5M12 13v8"></path></svg>
+    <h1 style="margin: 0; font-size: 40px; line-height: 1.1">Open it up</h1>
+    <span style="font-size: 20px; margin-left: auto">Find lots of ways!</span>
+  </div>
+
+  <div style="border: 3px solid #1a1a1a; border-radius: 18px; padding: 12px 18px; height: 150px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; background: #f6f6f6">
+    <span style="font-size: 20px; font-weight: 700">The challenge</span>
+    <span style="font-size: 13px; color: #555555">Teacher: write, draw or glue an open question here.</span>
+  </div>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column">
+      <div style="display: flex; align-items: center; gap: 8px">
+        <span style="width: 34px; height: 34px; border: 2.5px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700">1</span>
+        <span style="font-size: 16px; color: #444444">My way</span>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column">
+      <div style="display: flex; align-items: center; gap: 8px">
+        <span style="width: 34px; height: 34px; border: 2.5px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700">2</span>
+        <span style="font-size: 16px; color: #444444">My way</span>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column">
+      <div style="display: flex; align-items: center; gap: 8px">
+        <span style="width: 34px; height: 34px; border: 2.5px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700">3</span>
+        <span style="font-size: 16px; color: #444444">My way</span>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column">
+      <div style="display: flex; align-items: center; gap: 8px">
+        <span style="width: 34px; height: 34px; border: 2.5px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700">4</span>
+        <span style="font-size: 16px; color: #444444">My way</span>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column">
+      <div style="display: flex; align-items: center; gap: 8px">
+        <span style="width: 34px; height: 34px; border: 2.5px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700">5</span>
+        <span style="font-size: 16px; color: #444444">My way</span>
+      </div>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column">
+      <div style="display: flex; align-items: center; gap: 8px">
+        <span style="width: 34px; height: 34px; border: 2.5px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700">6</span>
+        <span style="font-size: 16px; color: #444444">My way</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="height: 96px; box-sizing: border-box; border: 2.5px dashed #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 4px">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <span style="font-size: 20px; font-weight: 700">Have you found them all? How do you know?</span>
+    </div>
+    <span style="font-size: 13px; color: #555555">Justify your thinking. Use maths words.</span>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Any focus area · MAO-WM-01 Working mathematically (problem solving, reasoning)</span>
+    <span>Master 7</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Convince me">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 16px">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h12v8H8l-4 3v-3H3z"></path><path d="M17 9h4v8h-1v3l-4-3h-5v-2"></path></svg>
+    <h1 style="margin: 0; font-size: 40px; line-height: 1.1">Convince me!</h1>
+  </div>
+
+  <div style="border: 3px solid #1a1a1a; border-radius: 18px; padding: 12px 18px; height: 170px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; background: #f6f6f6">
+    <span style="font-size: 22px; font-weight: 700">Convince me that…</span>
+    <span style="font-size: 13px; color: #555555">Teacher: write, draw or glue the claim here.</span>
+  </div>
+
+  <div style="flex: 1; min-height: 0; border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"></path><path d="M14 7l3 3"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">Show me</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Draw what you did, or draw what you made.</p>
+    </div>
+
+  <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 10px">
+    <span style="font-size: 20px; font-weight: 700">I know because I… <span style="font-weight: 400; font-size: 16px; color: #444444">(circle)</span></span>
+    <div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 18px; font-weight: 700">
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">used place value</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">used a known fact</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">used the inverse</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">estimated first</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">found a counterexample</span>
+      <span style="border: 3px solid #1a1a1a; border-radius: 999px; padding: 4px 14px">drew a diagram</span>
+    </div>
+  </div>
+
+  <div style="height: 130px; box-sizing: border-box; border: 2.5px dashed #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 4px">
+    <div style="display: flex; align-items: center; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H10l-5 4v-4H4z"></path></svg>
+      <span style="font-size: 20px; font-weight: 700">My words</span>
+    </div>
+    <span style="font-size: 13px; color: #555555">Write your argument. Use “because”, “so” and “therefore”.</span>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)</span>
+    <span>Master 8</span>
+  </div>
+</div>
+
+</section>
+
+<p class="group">Stage 3 · Teacher notes</p>
+<section class="sheet" aria-label="How to use these masters">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 48px 52px 36px; display: flex; flex-direction: column; gap: 16px; background: #ffffff; color: #1a1a1a; font-family: 'Inter', system-ui, sans-serif; font-size: 13px; line-height: 1.42">
+
+  <div style="display: flex; flex-direction: column; gap: 6px; border-bottom: 3px solid #1a1a1a; padding-bottom: 12px">
+    <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Teacher guide · Stage 3 · NSW Mathematics K–10 (2022)</span>
+    <h1 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 34px; line-height: 1.1">Thinking masters: making student thinking visible</h1>
+  </div>
+
+  <p style="margin: 0; font-size: 14px">These eight blackline masters are <b>open templates</b>, not one-off worksheets. They give Year 5 and 6 students a place to <b>show, justify and generalise</b> their thinking through models, diagrams, symbols and written arguments, and can be reused across any Stage 3 focus area. Write, draw or glue the task into the box, or let students choose. Every master targets <b>MAO-WM-01</b>, especially reasoning and communicating.</p>
+
+  <div style="display: flex; flex-direction: column; gap: 6px">
+    <h2 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 20px">The thinking moves</h2>
+    <table style="border-collapse: collapse; width: 100%; font-size: 12.5px">
+      <thead>
+        <tr style="background: #1a1a1a; color: #ffffff; text-align: left">
+          <th style="padding: 7px 10px; width: 140px">Move</th>
+          <th style="padding: 7px 10px">Prompt stem</th>
+          <th style="padding: 7px 10px">Try it with (see notes pages)</th>
+          <th style="padding: 7px 10px; width: 50px">Master</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom: 1px solid #999999"><td style="padding: 7px 10px; font-weight: 700">Thinkboards</td><td style="padding: 7px 10px">“Show me your number / your thinking in different ways.”</td><td style="padding: 7px 10px">Properties, decimals to thousandths, percentages; bar models; any task</td><td style="padding: 7px 10px">1, 2, 3</td></tr>
+        <tr style="border-bottom: 1px solid #999999; background: #f3f3f3"><td style="padding: 7px 10px; font-weight: 700">Who is correct?</td><td style="padding: 7px 10px">“A says…, B says… Who is correct? How do you know?”</td><td style="padding: 7px 10px">0.5 vs 0.50, protractor scales, doubling sides, order of operations</td><td style="padding: 7px 10px">4</td></tr>
+        <tr style="border-bottom: 1px solid #999999"><td style="padding: 7px 10px; font-weight: 700">Same and different</td><td style="padding: 7px 10px">“What is the same? What is different?”</td><td style="padding: 7px 10px">Parallelogram vs rhombus, ⅗ vs 60%, perimeter vs area</td><td style="padding: 7px 10px">5</td></tr>
+        <tr style="border-bottom: 1px solid #999999; background: #f3f3f3"><td style="padding: 7px 10px; font-weight: 700">Always, sometimes, never</td><td style="padding: 7px 10px">“Is this always, sometimes or never true? Justify.”</td><td style="padding: 7px 10px">Primes are odd; multiplying makes bigger; area and perimeter</td><td style="padding: 7px 10px">6</td></tr>
+        <tr style="border-bottom: 1px solid #999999"><td style="padding: 7px 10px; font-weight: 700">Open it up</td><td style="padding: 7px 10px">“Find lots of ways. What is the rule?”</td><td style="padding: 7px 10px">Rectangles with perimeter 24 cm, numbers with 3 factors</td><td style="padding: 7px 10px">7</td></tr>
+        <tr style="border-bottom: 1px solid #999999; background: #f3f3f3"><td style="padding: 7px 10px; font-weight: 700">Convince me</td><td style="padding: 7px 10px">“Convince me (or a sceptic) that…”</td><td style="padding: 7px 10px">⅝ > ½, angles at a point, probability claims</td><td style="padding: 7px 10px">8</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2px solid #1a1a1a; border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px">
+      <h3 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 17px">Before</h3>
+      <p style="margin: 0">Pose the task with a model available: place value charts, fraction strips, grids, protractors.</p>
+      <p style="margin: 0">Agree what a convincing justification looks like.</p>
+    </div>
+    <div style="border: 2px solid #1a1a1a; border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px">
+      <h3 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 17px">During</h3>
+      <p style="margin: 0">Students record independently and justify. Prompt for a counterexample or a second strategy.</p>
+      <p style="margin: 0">Use the key questions on each notes page.</p>
+    </div>
+    <div style="border: 2px solid #1a1a1a; border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px">
+      <h3 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 17px">After</h3>
+      <p style="margin: 0">Compare arguments: which is most convincing, and why?</p>
+      <p style="margin: 0">Use the “look for” points to plan next steps.</p>
+    </div>
+  </div>
+
+  <div style="flex: 1; min-height: 0; border: 2px dashed #1a1a1a; border-radius: 12px; padding: 12px 16px; display: flex; flex-direction: column; gap: 6px">
+    <h3 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 17px">Making them yours</h3>
+    <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 3px">
+      <li>Fill the task box by hand, glue in a picture, or let students choose. Copies can also be edited on the canvas before printing.</li>
+      <li>Avoid key-word approaches to word problems. Use bar models to show structure.</li>
+      <li>When measuring angles, read from the zero on the arm. The teaching advice names reading the wrong scale (140° for 40°) as common.</li>
+      <li>Address misconceptions by asking students to correct a flawed response, as the Stage 3 teaching advice suggests.</li>
+    </ul>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Sources: NESA Mathematics K–10 Syllabus (2022), Stage 3 outcomes, content and teaching advice</span>
+    <span>Teacher page T0</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Notes: Number thinkboard + Bar model (fractions and multiplication)">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 52px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Inter', system-ui, sans-serif; font-size: 12.5px; line-height: 1.42">
+<div style="display: flex; align-items: baseline; gap: 12px; border-bottom: 3px solid #1a1a1a; padding-bottom: 8px">
+    <h1 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 26px">Teacher notes</h1>
+    <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Stage 3 · open thinking templates</span>
+  </div>
+  <div style="flex: 1; min-height: 0; border: 2px solid #1a1a1a; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+    <div style="background: #1a1a1a; color: #ffffff; padding: 8px 16px; display: flex; align-items: baseline; gap: 12px">
+      <span style="font-family: 'Andika', sans-serif; font-size: 20px; font-weight: 700">Master 1 · Number thinkboard</span>
+      <span style="margin-left: auto; font-size: 12px">MA3-RN-01 · MA3-RN-02 · MA3-RN-03 · MAO-WM-01</span>
+    </div>
+    <div style="padding: 12px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Purpose</span><p style="margin: 0">Students connect place value, number properties, position on a number line and fraction–decimal–percentage equivalents for one number.</p></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">How to use it</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Choose a whole number (36, 97), a decimal (0.75, 2.405) or a negative number. Not every panel suits every number.</li><li>Use <b>Properties</b> for whole numbers and <b>Fraction, decimal, percentage</b> for benchmark values.</li><li>The bottom row shows the number ÷ 10 and × 10.</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Ask</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Is it prime? How do you know?</li><li>Which is larger, 0.7 or 0.65? Where are they on the line?</li><li>What happens to each digit when you multiply by 10?</li></ul></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Try it with</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li><b>Primes and composites</b>: 51, 57, 97 (MA3-RN-01)</li><li><b>Squares and factors</b>: 36, 64 (MA3-RN-01)</li><li><b>Thousandths</b>: 0.125, 0.5, 0.505 (MA3-RN-02)</li><li><b>Benchmarks</b>: 0.25 = ¼ = 25% (MA3-RN-03)</li><li><b>Negative numbers</b>: temperatures below zero (MA3-RN-01)</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Look for</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Thinks adding a zero to a decimal makes it bigger (0.50 > 0.5)</li><li>Treats the decimal point as a space between two whole numbers</li><li>Confuses negative numbers, decimals and fractions</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <div style="flex: 1; min-height: 0; border: 2px solid #1a1a1a; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+    <div style="background: #1a1a1a; color: #ffffff; padding: 8px 16px; display: flex; align-items: baseline; gap: 12px">
+      <span style="font-family: 'Andika', sans-serif; font-size: 20px; font-weight: 700">Master 2 · Bar model (fractions and multiplication)</span>
+      <span style="margin-left: auto; font-size: 12px">MA3-RQF-02 · MA3-MR-01 · MA3-RN-03 · MAO-WM-01</span>
+    </div>
+    <div style="padding: 12px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Purpose</span><p style="margin: 0">A bar model shows equal parts of a whole, so students can find fractions and percentages of quantities and solve multiplicative problems.</p></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">How to use it</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>The bar has 4 parts (quarters). For fifths or tenths, change <b>bar_parts</b> in the stage file, or redraw.</li><li>Label the known value and a ? for the unknown. Solve, then write the × and ÷ facts.</li><li>Use the number line for scaling (double, half, ×10).</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Ask</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>What is one part worth? How do you know?</li><li>If ¾ is 60, what is the whole?</li><li>Which operation do you need, and why?</li></ul></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Try it with</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>“Find ¼ of 2 m.” (MA3-RQF-02)</li><li>“What is 25% of $80?” (MA3-RN-03)</li><li>“¾ of the class is 21 students. How many in the class?” (MA3-RQF-02)</li><li>“3 packs of 24 shared among 8 tables.” (MA3-MR-01)</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Look for</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Can’t identify the unit whole</li><li>Treats a fraction as two separate whole numbers</li><li>Chooses an operation from key words, not the structure</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Sources: NESA Mathematics K–10 Syllabus (2022), Stage 3 outcomes, content and teaching advice</span>
+    <span>Teacher page T1</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Notes: Blank thinkboard + Who is correct?">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 52px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Inter', system-ui, sans-serif; font-size: 12.5px; line-height: 1.42">
+<div style="display: flex; align-items: baseline; gap: 12px; border-bottom: 3px solid #1a1a1a; padding-bottom: 8px">
+    <h1 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 26px">Teacher notes</h1>
+    <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Stage 3 · open thinking templates</span>
+  </div>
+  <div style="flex: 1; min-height: 0; border: 2px solid #1a1a1a; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+    <div style="background: #1a1a1a; color: #ffffff; padding: 8px 16px; display: flex; align-items: baseline; gap: 12px">
+      <span style="font-family: 'Andika', sans-serif; font-size: 20px; font-weight: 700">Master 3 · Blank thinkboard</span>
+      <span style="margin-left: auto; font-size: 12px">Any focus area · MAO-WM-01</span>
+    </div>
+    <div style="padding: 12px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Purpose</span><p style="margin: 0">A recording sheet for any task: students move between models, diagrams, justification and symbolic recording.</p></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">How to use it</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Write, draw or glue the task into <b>The problem</b>.</li><li>Expect a justification in <b>I justified it</b>, not just a description.</li><li>Compare boards to discuss efficiency and generality.</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Ask</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Why does your strategy work?</li><li>Would it work for any numbers?</li><li>Which representation is most convincing?</li></ul></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Try it with</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>“Calculate 24 × 15 two ways.” (MA3-MR-01)</li><li>“Plot the vertices of a square on the coordinate plane.” (MA3-GM-01)</li><li>“Find the area of this triangle by rearranging.” (MA3-2DS-03)</li><li>“Draw a line graph of temperature over a day.” (MA3-DATA-01)</li><li>“What is the probability of rolling a prime number?” (MA3-CHAN-01)</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Look for</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Justifies, rather than retells steps</li><li>Uses precise notation, units and scales</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <div style="flex: 1; min-height: 0; border: 2px solid #1a1a1a; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+    <div style="background: #1a1a1a; color: #ffffff; padding: 8px 16px; display: flex; align-items: baseline; gap: 12px">
+      <span style="font-family: 'Andika', sans-serif; font-size: 20px; font-weight: 700">Master 4 · Who is correct?</span>
+      <span style="margin-left: auto; font-size: 12px">Any focus area · MAO-WM-01</span>
+    </div>
+    <div style="padding: 12px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Purpose</span><p style="margin: 0">Students judge two answers and justify their choice. The teaching advice suggests addressing misconceptions by having students correct a response.</p></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">How to use it</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Write the problem and each friend’s answer: one correct and one a common error, or both correct.</li><li>Students identify the error, explain its cause, and write a correction.</li><li>Extend: students write their own ‘Who is correct?’ for a partner.</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Ask</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>What was the friend thinking?</li><li>Where does the reasoning break down?</li><li>How would you convince them?</li></ul></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Try it with</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li><b>0.5 or 0.50?</b> “0.50 is bigger, it has more digits” vs “equal” (MA3-RN-02)</li><li><b>Protractor</b>: “140°” vs “40°” (reading the wrong scale) (MA3-GM-03)</li><li><b>Double the sides</b> of a rectangle: “double the area” vs “4 times the area” (MA3-2DS-02)</li><li><b>3 + 4 × 5</b>: “35” vs “23” (MA3-MR-02)</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Look for</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Diagnoses the misconception precisely</li><li>Uses a counterexample or diagram to persuade</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Sources: NESA Mathematics K–10 Syllabus (2022), Stage 3 outcomes, content and teaching advice</span>
+    <span>Teacher page T2</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Notes: Same and different + Always, sometimes, never">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 52px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Inter', system-ui, sans-serif; font-size: 12.5px; line-height: 1.42">
+<div style="display: flex; align-items: baseline; gap: 12px; border-bottom: 3px solid #1a1a1a; padding-bottom: 8px">
+    <h1 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 26px">Teacher notes</h1>
+    <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Stage 3 · open thinking templates</span>
+  </div>
+  <div style="flex: 1; min-height: 0; border: 2px solid #1a1a1a; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+    <div style="background: #1a1a1a; color: #ffffff; padding: 8px 16px; display: flex; align-items: baseline; gap: 12px">
+      <span style="font-family: 'Andika', sans-serif; font-size: 20px; font-weight: 700">Master 5 · Same and different</span>
+      <span style="margin-left: auto; font-size: 12px">Any focus area · MAO-WM-01</span>
+    </div>
+    <div style="padding: 12px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Purpose</span><p style="margin: 0">Students compare two things by their properties. This builds classification, definitions and links between representations.</p></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">How to use it</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>You choose two things to target a property, or students choose their own.</li><li>Students draw or glue each thing, name it, then compare properties.</li><li>Ask for a definition that includes one and excludes the other.</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Ask</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Which properties are shared?</li><li>Is one a special case of the other?</li><li>What is the most important difference?</li></ul></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Try it with</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li><b>2D</b>: a parallelogram and a rhombus (MA3-2DS-01)</li><li><b>3D</b>: a square pyramid and a triangular prism, and their nets (MA3-3DS-01)</li><li><b>Equivalence</b>: ⅗, 0.6 and 60% (MA3-RN-03)</li><li><b>Perimeter and area</b> of the same rectangle (MA3-GM-02, MA3-2DS-02)</li><li><b>Data</b>: a line graph and a column graph (MA3-DATA-02)</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Look for</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Uses properties to justify classification</li><li>Recognises inclusive relationships (a square is a rhombus)</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <div style="flex: 1; min-height: 0; border: 2px solid #1a1a1a; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+    <div style="background: #1a1a1a; color: #ffffff; padding: 8px 16px; display: flex; align-items: baseline; gap: 12px">
+      <span style="font-family: 'Andika', sans-serif; font-size: 20px; font-weight: 700">Master 6 · Always, sometimes, never</span>
+      <span style="margin-left: auto; font-size: 12px">Any focus area · MAO-WM-01</span>
+    </div>
+    <div style="padding: 12px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Purpose</span><p style="margin: 0">Students test general statements, use counterexamples and give general reasons.</p></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">How to use it</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Write up to three statements, or one per lesson.</li><li>Students predict, test, then justify. ‘Always’ needs a reason that covers every case.</li><li>Ask students to rewrite ‘sometimes’ statements to make them always true.</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Ask</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Can you find a counterexample?</li><li>Why must it always be true?</li><li>Under what conditions is it true?</li></ul></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Try it with</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>“Multiplying makes bigger, dividing makes smaller.” <b>Sometimes</b> (MA3-MR-01)</li><li>“Doubling the sides of a rectangle doubles its area.” <b>Never</b> (MA3-2DS-02)</li><li>“Prime numbers are odd.” <b>Sometimes</b> (2) (MA3-RN-01)</li><li>“Angles on a straight line add to 180°.” <b>Always</b> (MA3-GM-03)</li><li>“A bigger perimeter means a bigger area.” <b>Sometimes</b> (MA3-GM-02)</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Look for</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Uses counterexamples deliberately</li><li>Gives general reasons, not just more examples</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Sources: NESA Mathematics K–10 Syllabus (2022), Stage 3 outcomes, content and teaching advice</span>
+    <span>Teacher page T3</span>
+  </div>
+</div>
+
+</section>
+<section class="sheet" aria-label="Notes: Open it up + Convince me">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 52px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Inter', system-ui, sans-serif; font-size: 12.5px; line-height: 1.42">
+<div style="display: flex; align-items: baseline; gap: 12px; border-bottom: 3px solid #1a1a1a; padding-bottom: 8px">
+    <h1 style="margin: 0; font-family: 'Andika', sans-serif; font-size: 26px">Teacher notes</h1>
+    <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Stage 3 · open thinking templates</span>
+  </div>
+  <div style="flex: 1; min-height: 0; border: 2px solid #1a1a1a; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+    <div style="background: #1a1a1a; color: #ffffff; padding: 8px 16px; display: flex; align-items: baseline; gap: 12px">
+      <span style="font-family: 'Andika', sans-serif; font-size: 20px; font-weight: 700">Master 7 · Open it up</span>
+      <span style="margin-left: auto; font-size: 12px">Any focus area · MAO-WM-01</span>
+    </div>
+    <div style="padding: 12px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Purpose</span><p style="margin: 0">Open questions with many answers. Students find several solutions, work systematically and generalise.</p></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">How to use it</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Write an open challenge in the box.</li><li>Students record one solution per box, with working.</li><li>Organise solutions as a class and look for a rule.</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Ask</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Is there another solution?</li><li>How do you know you have them all?</li><li>What rule describes your solutions?</li></ul></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Try it with</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>“A rectangle has a perimeter of 24 cm. What could its area be?” (MA3-GM-02, MA3-2DS-02)</li><li>“Find numbers with exactly 3 factors.” (MA3-RN-01)</li><li>“Use 4, 5, 6 and 7 with any operations to make 100.” (MA3-MR-02)</li><li>“Write decimals between 0.4 and 0.5.” (MA3-RN-02)</li><li>“Design a spinner where red has a probability of ½.” (MA3-CHAN-01)</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Look for</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Works systematically and notices structure</li><li>Generalises (e.g. squares give the largest area)</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <div style="flex: 1; min-height: 0; border: 2px solid #1a1a1a; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+    <div style="background: #1a1a1a; color: #ffffff; padding: 8px 16px; display: flex; align-items: baseline; gap: 12px">
+      <span style="font-family: 'Andika', sans-serif; font-size: 20px; font-weight: 700">Master 8 · Convince me</span>
+      <span style="margin-left: auto; font-size: 12px">Any focus area · MAO-WM-01</span>
+    </div>
+    <div style="padding: 12px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Purpose</span><p style="margin: 0">Students build a convincing argument for a claim and name the strategy they used.</p></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">How to use it</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Write the claim. It can be false: a counterexample is a strong answer.</li><li>Students prove it, circle their strategy and write their argument.</li><li>Peer review: does the argument convince a sceptic?</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Ask</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Is one example enough?</li><li>Can you prove it a different way?</li><li>What would convince someone who disagrees?</li></ul></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 9px">
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Try it with</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>“0.7 is bigger than 0.65.” (MA3-RN-02)</li><li>“⅝ is bigger than ½.” (MA3-RQF-01)</li><li>“Angles at a point add to 360°.” (MA3-GM-03)</li><li>“The probability of rolling an even number is ½.” (MA3-CHAN-01)</li><li>“24 × 25 = 600.” Use a known fact. (MA3-MR-01)</li></ul></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #444444">Look for</span><ul style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px"><li>Gives a general argument, not one example</li><li>Uses precise vocabulary (factor, product, equivalent)</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Sources: NESA Mathematics K–10 Syllabus (2022), Stage 3 outcomes, content and teaching advice</span>
+    <span>Teacher page T4</span>
+  </div>
+</div>
+
+</section>
+
+</body>
+</html>

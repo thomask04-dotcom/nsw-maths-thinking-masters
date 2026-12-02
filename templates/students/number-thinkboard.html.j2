@@ -1,13 +1,14 @@
 {% extends "base_student.html.j2" %}
 {#- Panels available for the 2×2 grid. A stage picks four with options.panels:
       draw, tenframes, fingers, write      (Early Stage 1 default)
-      base10, partition, numberline        (place value, Stage 1 onwards) -#}
+      base10, partition, numberline        (place value, Stage 1 onwards)
+      placevalue (columns from options.pv_columns), properties, fdp   (Stages 2–3) -#}
 {% block body %}{% import "macros.html.j2" as m %}{% set o = master.options or {} %}
   <div style="display: flex; align-items: center; gap: 20px; border: 3px solid #1a1a1a; border-radius: 18px; padding: 14px 20px">
     <h1 style="margin: 0; font-size: 38px; line-height: 1.1; flex: 1">{{ master.heading or "My number thinkboard" }}</h1>
     <div style="display: flex; flex-direction: column; align-items: center; gap: 4px">
       <span style="font-size: 16px">My number is</span>
-      {{ m.number_box(140 if (o.panels and "base10" in o.panels) else 120, 84) }}
+      {{ m.number_box(o.number_box_width or (140 if (o.panels and "base10" in o.panels) else 120), 84) }}
     </div>
   </div>
 
@@ -47,10 +48,37 @@
       {%- endfor %}
     {% endcall %}
     {%- elif p == "numberline" %}
-    {% call m.panel("scale", "Number line", "Mark your number. Write the tens (or hundreds) on each side.", gap=12) %}
+    {% call m.panel("scale", "Number line", o.numberline_hint or "Mark your number. Write the tens (or hundreds) on each side.", gap=12) %}
       <svg width="300" height="44" viewBox="0 0 300 44" aria-hidden="true" style="margin-top: 18px"><path d="M6 20H294M14 12l-8 8 8 8M286 12l8 8-8 8M30 10v20M270 10v20" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
       <div style="display: flex; justify-content: space-between; padding: 0 2px">
         {{ m.number_box(64, 46) }}{{ m.number_box(64, 46) }}
+      </div>
+    {% endcall %}
+    {%- elif p == "placevalue" %}
+    {% call m.panel("numerals", "Place value chart", "Write each digit in its place.", gap=10) %}
+      {%- set cols = o.pv_columns or ["Th", "H", "T", "O"] %}
+      <div style="display: flex; border: 2.5px solid #1a1a1a; border-radius: 8px; overflow: hidden; width: max-content; max-width: 100%">
+        {%- for c in cols %}
+        <div style="display: flex; flex-direction: column; {% if not loop.last %}border-right: 2px solid #1a1a1a; {% endif %}width: {{ 16 if c == '.' else (300 - 16 * (cols | select('equalto', '.') | list | length)) // ((cols | length) - (cols | select('equalto', '.') | list | length)) }}px">
+          <span style="height: 26px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; border-bottom: 2px solid #1a1a1a; background: #f1f1f1">{{ "" if c == "." else c }}</span>
+          <span style="height: 64px; display: flex; align-items: flex-end; justify-content: center; font-size: 30px; font-weight: 700; padding-bottom: 6px; box-sizing: border-box">{{ "•" if c == "." else "" }}</span>
+        </div>
+        {%- endfor %}
+      </div>
+      <span style="font-size: 14px; color: #444444">{{ o.pv_note or "" }}</span>
+    {% endcall %}
+    {%- elif p == "properties" %}
+    {% call m.panel("question", "Properties", "Circle all that are true.", gap=10) %}
+      {{ m.chips(o.properties or ["odd", "even", "prime", "composite", "square", "negative"], 15) }}
+      <span style="font-size: 16px">Factors</span>
+      {{ m.handwriting(44) }}
+    {% endcall %}
+    {%- elif p == "fdp" %}
+    {% call m.panel("compare", "Fraction, decimal, percentage", "Write it each way, if you can.", gap=10) %}
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+        {%- for lab in ["Fraction", "Decimal", "%"] %}
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 14px; font-weight: 700"><span>{{ lab }}</span>{{ m.number_box(88, 70) }}</div>
+        {%- endfor %}
       </div>
     {% endcall %}
     {%- endif %}

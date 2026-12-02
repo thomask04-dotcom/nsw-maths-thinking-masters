@@ -1,0 +1,286 @@
+# Stage 3 (Years 5 and 6)
+# Everything stage-specific lives here: outcome codes, wording, options and teacher notes.
+# Layouts live in /templates and are shared by every stage.
+
+id: stage-3
+name: Stage 3
+syllabus: NSW Mathematics K–10 (2022)
+sources: "Sources: NESA Mathematics K–10 Syllabus (2022), Stage 3 outcomes, content and teaching advice"
+
+canvas:
+  title: Stage 3 Maths Thinking Masters
+  url: https://claude.ai/artifact/L8MB8rLSKnXASaipHF9rkK
+  created: "2026-12-02T03:00:00Z"
+
+voice:
+  scribe: "Justify your thinking. Use maths words."
+  scribe_or_write: "Write your argument. Use “because”, “so” and “therefore”."
+  tell: "Use properties and maths words."
+  said_it_heading: "I justified it"
+  said_it: "Explain why your strategy works. Use “because” and “so”."
+
+masters:
+  - number: 1
+    template: number-thinkboard
+    file: Main.dc.html
+    title: Number thinkboard
+    footer: "Represents numbers · MA3-RN-01, MA3-RN-02, MA3-RN-03 · MAO-WM-01"
+    options:
+      panels: [placevalue, properties, numberline, fdp]
+      pv_columns: ["Th", "H", "T", "O", ".", "t", "h", "th"]
+      number_box_width: 170
+      numberline_hint: "Mark it between two benchmarks. Negative numbers too."
+      neighbour_labels: ["÷ 10", "My number", "× 10"]
+    notes:
+      codes: "MA3-RN-01 · MA3-RN-02 · MA3-RN-03"
+      purpose: "Students connect place value, number properties, position on a number line and fraction–decimal–percentage equivalents for one number."
+      how:
+        - "Choose a whole number (36, 97), a decimal (0.75, 2.405) or a negative number. Not every panel suits every number."
+        - "Use <b>Properties</b> for whole numbers and <b>Fraction, decimal, percentage</b> for benchmark values."
+        - "The bottom row shows the number ÷ 10 and × 10."
+      ask:
+        - "Is it prime? How do you know?"
+        - "Which is larger, 0.7 or 0.65? Where are they on the line?"
+        - "What happens to each digit when you multiply by 10?"
+      try_it_with:
+        - "<b>Primes and composites</b>: 51, 57, 97 (MA3-RN-01)"
+        - "<b>Squares and factors</b>: 36, 64 (MA3-RN-01)"
+        - "<b>Thousandths</b>: 0.125, 0.5, 0.505 (MA3-RN-02)"
+        - "<b>Benchmarks</b>: 0.25 = ¼ = 25% (MA3-RN-03)"
+        - "<b>Negative numbers</b>: temperatures below zero (MA3-RN-01)"
+      look_for:
+        - "Thinks adding a zero to a decimal makes it bigger (0.50 > 0.5)"
+        - "Treats the decimal point as a space between two whole numbers"
+        - "Confuses negative numbers, decimals and fractions"
+
+  - number: 2
+    template: part-whole
+    file: PartWhole.dc.html
+    title: Bar model (fractions and multiplication)
+    heading: Bar model
+    footer: "Fractions and multiplication · MA3-RQF-02, MA3-MR-01, MA3-RN-03 · MAO-WM-01"
+    options:
+      model: bar
+      bar_parts: 4
+      left_panel: numberline
+      numberline_hint: "Show the scaling or the jumps on a number line."
+      prompt: "Label the whole, the parts and the unknown (?). Write the related facts."
+      story_heading: "Write a word problem"
+      story_hint: "Write a problem this bar model could solve."
+      sentences: [["×", "="], ["÷", "="]]
+    notes:
+      codes: "MA3-RQF-02 · MA3-MR-01 · MA3-RN-03"
+      purpose: "A bar model shows equal parts of a whole, so students can find fractions and percentages of quantities and solve multiplicative problems."
+      how:
+        - "The bar has 4 parts (quarters). For fifths or tenths, change <b>bar_parts</b> in the stage file, or redraw."
+        - "Label the known value and a ? for the unknown. Solve, then write the × and ÷ facts."
+        - "Use the number line for scaling (double, half, ×10)."
+      ask:
+        - "What is one part worth? How do you know?"
+        - "If ¾ is 60, what is the whole?"
+        - "Which operation do you need, and why?"
+      try_it_with:
+        - "“Find ¼ of 2 m.” (MA3-RQF-02)"
+        - "“What is 25% of $80?” (MA3-RN-03)"
+        - "“¾ of the class is 21 students. How many in the class?” (MA3-RQF-02)"
+        - "“3 packs of 24 shared among 8 tables.” (MA3-MR-01)"
+      look_for:
+        - "Can’t identify the unit whole"
+        - "Treats a fraction as two separate whole numbers"
+        - "Chooses an operation from key words, not the structure"
+
+  - number: 3
+    template: blank-thinkboard
+    file: Thinkboard.dc.html
+    title: Blank thinkboard
+    footer: "Any focus area · MAO-WM-01 Working mathematically (communicating, reasoning)"
+    notes:
+      codes: "Any focus area"
+      purpose: "A recording sheet for any task: students move between models, diagrams, justification and symbolic recording."
+      how:
+        - "Write, draw or glue the task into <b>The problem</b>."
+        - "Expect a justification in <b>I justified it</b>, not just a description."
+        - "Compare boards to discuss efficiency and generality."
+      ask:
+        - "Why does your strategy work?"
+        - "Would it work for any numbers?"
+        - "Which representation is most convincing?"
+      try_it_with:
+        - "“Calculate 24 × 15 two ways.” (MA3-MR-01)"
+        - "“Plot the vertices of a square on the coordinate plane.” (MA3-GM-01)"
+        - "“Find the area of this triangle by rearranging.” (MA3-2DS-03)"
+        - "“Draw a line graph of temperature over a day.” (MA3-DATA-01)"
+        - "“What is the probability of rolling a prime number?” (MA3-CHAN-01)"
+      look_for:
+        - "Justifies, rather than retells steps"
+        - "Uses precise notation, units and scales"
+
+  - number: 4
+    template: who-is-correct
+    file: WhoIsCorrect.dc.html
+    title: Who is correct?
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "Any focus area"
+      purpose: "Students judge two answers and justify their choice. The teaching advice suggests addressing misconceptions by having students correct a response."
+      how:
+        - "Write the problem and each friend’s answer: one correct and one a common error, or both correct."
+        - "Students identify the error, explain its cause, and write a correction."
+        - "Extend: students write their own ‘Who is correct?’ for a partner."
+      ask:
+        - "What was the friend thinking?"
+        - "Where does the reasoning break down?"
+        - "How would you convince them?"
+      try_it_with:
+        - "<b>0.5 or 0.50?</b> “0.50 is bigger, it has more digits” vs “equal” (MA3-RN-02)"
+        - "<b>Protractor</b>: “140°” vs “40°” (reading the wrong scale) (MA3-GM-03)"
+        - "<b>Double the sides</b> of a rectangle: “double the area” vs “4 times the area” (MA3-2DS-02)"
+        - "<b>3 + 4 × 5</b>: “35” vs “23” (MA3-MR-02)"
+      look_for:
+        - "Diagnoses the misconception precisely"
+        - "Uses a counterexample or diagram to persuade"
+
+  - number: 5
+    template: same-and-different
+    file: SameDifferent.dc.html
+    title: Same and different
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "Any focus area"
+      purpose: "Students compare two things by their properties. This builds classification, definitions and links between representations."
+      how:
+        - "You choose two things to target a property, or students choose their own."
+        - "Students draw or glue each thing, name it, then compare properties."
+        - "Ask for a definition that includes one and excludes the other."
+      ask:
+        - "Which properties are shared?"
+        - "Is one a special case of the other?"
+        - "What is the most important difference?"
+      try_it_with:
+        - "<b>2D</b>: a parallelogram and a rhombus (MA3-2DS-01)"
+        - "<b>3D</b>: a square pyramid and a triangular prism, and their nets (MA3-3DS-01)"
+        - "<b>Equivalence</b>: ⅗, 0.6 and 60% (MA3-RN-03)"
+        - "<b>Perimeter and area</b> of the same rectangle (MA3-GM-02, MA3-2DS-02)"
+        - "<b>Data</b>: a line graph and a column graph (MA3-DATA-02)"
+      look_for:
+        - "Uses properties to justify classification"
+        - "Recognises inclusive relationships (a square is a rhombus)"
+
+  - number: 6
+    template: always-sometimes-never
+    file: AlwaysSometimesNever.dc.html
+    title: Always, sometimes, never
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    options:
+      rows: 3
+    notes:
+      codes: "Any focus area"
+      purpose: "Students test general statements, use counterexamples and give general reasons."
+      how:
+        - "Write up to three statements, or one per lesson."
+        - "Students predict, test, then justify. ‘Always’ needs a reason that covers every case."
+        - "Ask students to rewrite ‘sometimes’ statements to make them always true."
+      ask:
+        - "Can you find a counterexample?"
+        - "Why must it always be true?"
+        - "Under what conditions is it true?"
+      try_it_with:
+        - "“Multiplying makes bigger, dividing makes smaller.” <b>Sometimes</b> (MA3-MR-01)"
+        - "“Doubling the sides of a rectangle doubles its area.” <b>Never</b> (MA3-2DS-02)"
+        - "“Prime numbers are odd.” <b>Sometimes</b> (2) (MA3-RN-01)"
+        - "“Angles on a straight line add to 180°.” <b>Always</b> (MA3-GM-03)"
+        - "“A bigger perimeter means a bigger area.” <b>Sometimes</b> (MA3-GM-02)"
+      look_for:
+        - "Uses counterexamples deliberately"
+        - "Gives general reasons, not just more examples"
+
+  - number: 7
+    template: open-it-up
+    file: OpenItUp.dc.html
+    title: Open it up
+    footer: "Any focus area · MAO-WM-01 Working mathematically (problem solving, reasoning)"
+    options:
+      ways: 6
+    notes:
+      codes: "Any focus area"
+      purpose: "Open questions with many answers. Students find several solutions, work systematically and generalise."
+      how:
+        - "Write an open challenge in the box."
+        - "Students record one solution per box, with working."
+        - "Organise solutions as a class and look for a rule."
+      ask:
+        - "Is there another solution?"
+        - "How do you know you have them all?"
+        - "What rule describes your solutions?"
+      try_it_with:
+        - "“A rectangle has a perimeter of 24 cm. What could its area be?” (MA3-GM-02, MA3-2DS-02)"
+        - "“Find numbers with exactly 3 factors.” (MA3-RN-01)"
+        - "“Use 4, 5, 6 and 7 with any operations to make 100.” (MA3-MR-02)"
+        - "“Write decimals between 0.4 and 0.5.” (MA3-RN-02)"
+        - "“Design a spinner where red has a probability of ½.” (MA3-CHAN-01)"
+      look_for:
+        - "Works systematically and notices structure"
+        - "Generalises (e.g. squares give the largest area)"
+
+  - number: 8
+    template: convince-me
+    file: ConvinceMe.dc.html
+    title: Convince me
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    options:
+      strategies: ["used place value", "used a known fact", "used the inverse", "estimated first", "found a counterexample", "drew a diagram"]
+    notes:
+      codes: "Any focus area"
+      purpose: "Students build a convincing argument for a claim and name the strategy they used."
+      how:
+        - "Write the claim. It can be false: a counterexample is a strong answer."
+        - "Students prove it, circle their strategy and write their argument."
+        - "Peer review: does the argument convince a sceptic?"
+      ask:
+        - "Is one example enough?"
+        - "Can you prove it a different way?"
+        - "What would convince someone who disagrees?"
+      try_it_with:
+        - "“0.7 is bigger than 0.65.” (MA3-RN-02)"
+        - "“⅝ is bigger than ½.” (MA3-RQF-01)"
+        - "“Angles at a point add to 360°.” (MA3-GM-03)"
+        - "“The probability of rolling an even number is ½.” (MA3-CHAN-01)"
+        - "“24 × 25 = 600.” Use a known fact. (MA3-MR-01)"
+      look_for:
+        - "Gives a general argument, not one example"
+        - "Uses precise vocabulary (factor, product, equivalent)"
+
+overview:
+  file: TeacherOverview.dc.html
+  intro: "These eight blackline masters are <b>open templates</b>, not one-off worksheets. They give Year 5 and 6 students a place to <b>show, justify and generalise</b> their thinking through models, diagrams, symbols and written arguments, and can be reused across any Stage 3 focus area. Write, draw or glue the task into the box, or let students choose. Every master targets <b>MAO-WM-01</b>, especially reasoning and communicating."
+  moves:
+    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Properties, decimals to thousandths, percentages; bar models; any task", masters: "1, 2, 3"}
+    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "0.5 vs 0.50, protractor scales, doubling sides, order of operations", masters: "4"}
+    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Parallelogram vs rhombus, ⅗ vs 60%, perimeter vs area", masters: "5"}
+    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Justify.”", try: "Primes are odd; multiplying makes bigger; area and perimeter", masters: "6"}
+    - {move: "Open it up", stem: "“Find lots of ways. What is the rule?”", try: "Rectangles with perimeter 24 cm, numbers with 3 factors", masters: "7"}
+    - {move: "Convince me", stem: "“Convince me (or a sceptic) that…”", try: "⅝ > ½, angles at a point, probability claims", masters: "8"}
+  phases:
+    - title: Before
+      text:
+        - "Pose the task with a model available: place value charts, fraction strips, grids, protractors."
+        - "Agree what a convincing justification looks like."
+    - title: During
+      text:
+        - "Students record independently and justify. Prompt for a counterexample or a second strategy."
+        - "Use the key questions on each notes page."
+    - title: After
+      text:
+        - "Compare arguments: which is most convincing, and why?"
+        - "Use the “look for” points to plan next steps."
+  tips:
+    - "Fill the task box by hand, glue in a picture, or let students choose. Copies can also be edited on the canvas before printing."
+    - "Avoid key-word approaches to word problems. Use bar models to show structure."
+    - "When measuring angles, read from the zero on the arm. The teaching advice names reading the wrong scale (140° for 40°) as common."
+    - "Address misconceptions by asking students to correct a flawed response, as the Stage 3 teaching advice suggests."
+
+notes_pages:
+  - {file: TeacherNotes1.dc.html, masters: [1, 2]}
+  - {file: TeacherNotes2.dc.html, masters: [3, 4]}
+  - {file: TeacherNotes3.dc.html, masters: [5, 6]}
+  - {file: TeacherNotes4.dc.html, masters: [7, 8]}

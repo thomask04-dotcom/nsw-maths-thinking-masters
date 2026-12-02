@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bar model (fractions and multiplication)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+  <div style="border: 3px solid #1a1a1a; border-radius: 18px; padding: 14px 20px; display: flex; flex-direction: column; gap: 4px">
+    <h1 style="margin: 0; font-size: 38px; line-height: 1.1">Bar model</h1>
+    <p style="margin: 0; font-size: 18px">Label the whole, the parts and the unknown (?). Write the related facts.</p>
+  </div>
+  <div style="height: 300px; display: flex; flex-direction: column; justify-content: center; gap: 22px">
+    <div style="height: 110px; border: 3.5px solid #1a1a1a; border-radius: 10px; display: flex; justify-content: center; padding-top: 10px; box-sizing: border-box; font-size: 20px; font-weight: 700">Whole</div>
+    <div style="height: 110px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr))">
+      <div style="border: 3.5px solid #1a1a1a; border-radius: 10px 0 0 10px; display: flex; justify-content: center; padding-top: 10px; box-sizing: border-box; font-size: 20px; font-weight: 700">Part</div>
+      <div style="border: 3.5px solid #1a1a1a; border-left: none; display: flex; justify-content: center; padding-top: 10px; box-sizing: border-box; font-size: 20px; font-weight: 700">Part</div>
+      <div style="border: 3.5px solid #1a1a1a; border-left: none; display: flex; justify-content: center; padding-top: 10px; box-sizing: border-box; font-size: 20px; font-weight: 700">Part</div>
+      <div style="border: 3.5px solid #1a1a1a; border-left: none; border-radius: 0 10px 10px 0; display: flex; justify-content: center; padding-top: 10px; box-sizing: border-box; font-size: 20px; font-weight: 700">Part</div>
+    </div>
+  </div>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 12px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16"></path><circle cx="4" cy="12" r="2" fill="#1a1a1a"></circle><circle cx="12" cy="12" r="2" fill="#ffffff"></circle><circle cx="20" cy="12" r="2" fill="#1a1a1a"></circle></svg>
+        <h2 style="margin: 0; font-size: 26px">Number line</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Show the scaling or the jumps on a number line.</p>
+      <svg width="300" height="44" viewBox="0 0 300 44" aria-hidden="true" style="margin-top: 40px"><path d="M6 20H294M14 12l-8 8 8 8M286 12l8 8-8 8" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H10l-5 4v-4H4z"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">Write a word problem</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Write a problem this bar model could solve.</p>
+    </div>
+  </div>
+
+  <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 18px; display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: 26px; font-weight: 700">
+    <div style="display: flex; align-items: center; gap: 14px">
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+      <span>×</span>
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+      <span>=</span>
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px; background: #f1f1f1"></div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 14px">
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+      <span>÷</span>
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px"></div>
+      <span>=</span>
+      <div style="width: 100px; height: 60px; border: 3px solid #1a1a1a; border-radius: 12px; background: #f1f1f1"></div>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Fractions and multiplication · MA3-RQF-02, MA3-MR-01, MA3-RN-03 · MAO-WM-01</span>
+    <span>Master 2</span>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

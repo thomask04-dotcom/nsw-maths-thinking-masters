@@ -17,7 +17,7 @@ Each stage gets the same set of open templates:
 
 Plus a teacher overview page and teacher notes (purpose, how to use it, questions to ask, ideas for each focus area, what to look for).
 
-Stages so far: **Early Stage 1** and **Stage 1**.
+Stages: **Early Stage 1**, **Stage 1**, **Stage 2** and **Stage 3** (K–6).
 
 ---
 
@@ -69,13 +69,20 @@ Set these under `options:` for a master in a stage file. Leave one out to use th
 
 | Master | Option | Default | Example |
 |---|---|---|---|
-| number-thinkboard | `panels` | draw, tenframes, fingers, write | `[base10, partition, numberline, write]` (Stage 1) |
+| number-thinkboard | `panels` | draw, tenframes, fingers, write | any four of: draw, tenframes, fingers, write, base10, partition, numberline, placevalue, properties, fdp |
+| | `pv_columns` | Th, H, T, O | `["TTh", "Th", "H", "T", "O", ".", "t", "h"]` (`.` is the decimal point) |
+| | `number_box_width` | 120 | `170` for long numbers |
+| | `numberline_hint` | Mark your number… | any sentence |
 | | `ten_frames` | 2 | `1` for numbers to 10 |
 | | `show_neighbours` | true | `false` hides the One less / One more row |
 | | `neighbour_labels` | One less, My number, One more | `["10 less", "My number", "10 more"]` |
 | part-whole | `ten_frames` | 1 | `2` for wholes to 20 |
 | | `sentences` | `[["and", "makes"]]` | `[["+", "="], ["−", "="]]` for related facts (Stage 1) |
 | | `prompt` | Make the whole… | any sentence |
+| | `model` | circles | `bar` for a bar model |
+| | `bar_parts` | 2 | `4` for quarters, `5` for fifths |
+| | `left_panel` | ten frame | `numberline` |
+| | `story_heading` / `story_hint` | Tell a story / Draw a story… | Write a word problem / … |
 | always-sometimes-never | `rows` | 3 | `2` for more room |
 | open-it-up | `ways` | 6 | `4` or `8` |
 | convince-me | `strategies` | counted, matched, moved them… | any list |

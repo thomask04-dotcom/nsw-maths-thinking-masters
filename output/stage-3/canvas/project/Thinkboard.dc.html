@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blank thinkboard</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px 36px; display: flex; flex-direction: column; gap: 14px; background: #ffffff; color: #1a1a1a; font-family: 'Andika', 'Century Gothic', sans-serif">
+  <div style="display: flex; gap: 32px; font-size: 20px; align-items: flex-end">
+    <div style="flex: 1; display: flex; gap: 8px; align-items: flex-end"><span>Name</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+    <div style="width: 220px; display: flex; gap: 8px; align-items: flex-end"><span>Date</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+  </div>
+
+  <h1 style="margin: 0; font-size: 38px; line-height: 1.1">My thinkboard</h1>
+
+  <div style="border: 3px solid #1a1a1a; border-radius: 18px; padding: 12px 18px; height: 150px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; background: #f6f6f6">
+    <span style="font-size: 18px; font-weight: 700">The problem</span>
+    <span style="font-size: 13px; color: #555555">Teacher: write, draw or glue the task here.</span>
+  </div>
+
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 14px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"></path><path d="M14 7l3 3"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">I drew it</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Draw a picture of the problem.</p>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="8" height="8"></rect><rect x="13" y="13" width="8" height="8"></rect><rect x="8" y="4" width="8" height="8"></rect></svg>
+        <h2 style="margin: 0; font-size: 26px">I made it</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Draw what you made with blocks, counters or other things.</p>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H10l-5 4v-4H4z"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">I justified it</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Explain why your strategy works. Use “because” and “so”.</p>
+    </div>
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 18V6l-2 2M10 8a2.5 2.5 0 1 1 4 2l-4 8h5M18 6h3l-2 4a2.5 2.5 0 1 1-2 4"></path></svg>
+        <h2 style="margin: 0; font-size: 26px">Numbers and words</h2>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #444444">Write the numbers or words you used.</p>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; border-top: 1px solid #bbbbbb; padding-top: 6px">
+    <span>Stage 3 · Any focus area · MAO-WM-01 Working mathematically (communicating, reasoning)</span>
+    <span>Master 3</span>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

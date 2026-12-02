@@ -1,0 +1,285 @@
+# Stage 2 (Years 3 and 4)
+# Everything stage-specific lives here: outcome codes, wording, options and teacher notes.
+# Layouts live in /templates and are shared by every stage.
+
+id: stage-2
+name: Stage 2
+syllabus: NSW Mathematics K–10 (2022)
+sources: "Sources: NESA Mathematics K–10 Syllabus (2022), Stage 2 outcomes, content and teaching advice"
+
+canvas:
+  title: Stage 2 Maths Thinking Masters
+  url: https://claude.ai/artifact/5DSvFoEkNzPF1e7ZghH49T
+  created: "2026-12-02T03:00:00Z"
+
+voice:
+  scribe: "Write your thinking. Use maths words."
+  scribe_or_write: "Write your reasoning. Use “because” and “so”."
+  tell: "Draw or write. Use maths words."
+  said_it_heading: "I explained it"
+  said_it: "Explain your strategy. Use “because” and “so”."
+
+masters:
+  - number: 1
+    template: number-thinkboard
+    file: Main.dc.html
+    title: Number thinkboard
+    footer: "Representing numbers using place value · MA2-RN-01, MA2-RN-02 · MAO-WM-01"
+    options:
+      panels: [placevalue, partition, numberline, write]
+      pv_columns: ["TTh", "Th", "H", "T", "O", ".", "t", "h"]
+      number_box_width: 170
+      numberline_hint: "Mark your number between two benchmarks (e.g. two thousands, or 0 and 1)."
+      neighbour_labels: ["100 less", "My number", "100 more"]
+    notes:
+      codes: "MA2-RN-01 · MA2-RN-02"
+      purpose: "Students represent numbers to tens of thousands and decimals to hundredths, and rename them using place value."
+      how:
+        - "Write a whole number (e.g. 4062) or a decimal (e.g. 3.45) in <b>My number is</b>."
+        - "In <b>Split it</b>, rename in non-standard ways: 4062 as 40 hundreds and 62 ones; 3.45 as 345 hundredths."
+        - "For decimals, retype the bottom row as 0.1 less / 0.1 more on the canvas."
+      ask:
+        - "What is the value of the 6? How many tens in 4062 altogether?"
+        - "Which is bigger, 0.5 or 0.45? Prove it."
+        - "Which two benchmarks is it between?"
+      try_it_with:
+        - "<b>Internal zeros</b>: 1002, 4062, 30 507 (MA2-RN-01)"
+        - "<b>Decimals</b>: 0.5 vs 0.45; money and metres (MA2-RN-02)"
+        - "<b>Renaming</b>: 3600 as 36 hundreds (MA2-RN-01)"
+        - "<b>Number of the day</b> from real data: crowd sizes, distances"
+        - "<b>Rounding</b> by placing the number between benchmarks"
+      look_for:
+        - "Reads 1001 as ‘one hundred and one’ (internal zeros)"
+        - "Thinks longer decimals are larger (0.45 > 0.5)"
+        - "Treats a decimal as two whole numbers either side of the point"
+
+  - number: 2
+    template: part-whole
+    file: PartWhole.dc.html
+    title: Bar model (part–part–whole)
+    heading: Bar model
+    footer: "Additive relations · MA2-AR-01, MA2-AR-02 · MAO-WM-01"
+    options:
+      model: bar
+      bar_parts: 2
+      left_panel: numberline
+      prompt: "Label the whole, the parts and the unknown (?). Write the related facts."
+      story_heading: "Write a word problem"
+      story_hint: "Write a problem this bar model could solve."
+      sentences: [["+", "="], ["−", "="]]
+    notes:
+      codes: "MA2-AR-01 · MA2-AR-02"
+      purpose: "A bar model shows the part–part–whole structure of addition and subtraction, so students see which value is missing."
+      how:
+        - "Give a word problem or a sentence with a missing value. Students label the bar with numbers and a ?."
+        - "Solve on the empty number line (jump, compensation or inverse strategy)."
+        - "Write both related facts and check with the inverse."
+      ask:
+        - "Which number is the whole? Which value is missing?"
+        - "If 254 + ? = 600, what subtraction also solves it?"
+        - "Is there a quicker way than the algorithm?"
+      try_it_with:
+        - "<b>Missing values</b>: 254 + _ = 600; _ − 38 = 145 (MA2-AR-02)"
+        - "<b>Comparison</b>: how much longer or heavier? (MA2-AR-01)"
+        - "<b>Complement</b>: if 75 − 28 = 47, what is 75 − 47? (MA2-AR-01)"
+        - "<b>Measurement</b>: total mass or length in a context (MA2-NSM-01, MA2-GM-02)"
+      look_for:
+        - "Smaller-from-larger error in column subtraction (543 − 289 = 346)"
+        - "Trouble subtracting across zeros (400 − 128)"
+        - "Can’t see that a − b = c means a − c = b"
+
+  - number: 3
+    template: blank-thinkboard
+    file: Thinkboard.dc.html
+    title: Blank thinkboard
+    footer: "Any focus area · MAO-WM-01 Working mathematically (communicating, reasoning)"
+    notes:
+      codes: "Any focus area"
+      purpose: "A recording sheet for any task: students move between models, diagrams, explanations and number sentences."
+      how:
+        - "Write, draw or glue the task into <b>The problem</b>."
+        - "Ask for at least two representations (e.g. an array and a number sentence)."
+        - "Use completed boards to compare strategies in a number talk."
+      ask:
+        - "Which representation helped most?"
+        - "How does your diagram match your number sentence?"
+        - "Could you solve it a quicker way?"
+      try_it_with:
+        - "“Show 6 × 7 three ways.” (MA2-MR-01)"
+        - "“Mark ⅗ on a number line from 0 to 1.” (MA2-PF-01)"
+        - "“Describe a route on the grid map.” (MA2-GM-01)"
+        - "“Estimate, then measure, the mass of your bag.” (MA2-NSM-01)"
+        - "“Make a column graph of our survey. What does it show?” (MA2-DATA-01)"
+      look_for:
+        - "Chooses efficient models (arrays, number lines, bar models)"
+        - "Labels units and scales correctly"
+
+  - number: 4
+    template: who-is-correct
+    file: WhoIsCorrect.dc.html
+    title: Who is correct?
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "Any focus area"
+      purpose: "Students judge two answers and justify their choice. Use it for the common errors named in the Stage 2 teaching advice."
+      how:
+        - "Write the problem and each friend’s answer: one correct and one a common error, or both correct."
+        - "Students check with a different strategy, then explain the error."
+        - "Ask them to write advice to the friend who was wrong."
+      ask:
+        - "Where exactly did the mistake happen?"
+        - "Why might someone think that?"
+        - "How could you check another way?"
+      try_it_with:
+        - "<b>543 − 289</b>: “346” (smaller-from-larger) vs “254” (MA2-AR-01)"
+        - "<b>0.5 or 0.45?</b> “0.45 is bigger, it’s longer” vs “0.5” (MA2-RN-02)"
+        - "<b>⅓ vs ½</b>: “⅓ is bigger because 3 > 2” vs “½ is bigger” (MA2-PF-01)"
+        - "<b>Angles</b>: “the angle with longer arms is bigger” vs “they’re equal” (MA2-GM-03)"
+      look_for:
+        - "Explains why the error happens, not just the right answer"
+        - "Checks using an estimate or the inverse"
+
+  - number: 5
+    template: same-and-different
+    file: SameDifferent.dc.html
+    title: Same and different
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    notes:
+      codes: "Any focus area"
+      purpose: "Students compare two things using properties. This builds classification and precise vocabulary."
+      how:
+        - "You choose two things to target a property, or students choose their own."
+        - "Students draw or glue each thing, name it, then compare."
+        - "Push for property language (parallel, right angle, face, factor)."
+      ask:
+        - "What is the same? What is different?"
+        - "Which difference matters mathematically?"
+        - "What would you change to make them the same?"
+      try_it_with:
+        - "<b>2D</b>: a square and a rhombus (MA2-2DS-01)"
+        - "<b>3D</b>: a triangular prism and a triangular pyramid, and their nets (MA2-3DS-01)"
+        - "<b>Fractions</b>: ¼ and ⅕ on number lines (MA2-PF-01)"
+        - "<b>Arrays</b>: 6 × 4 and 4 × 6 (MA2-MR-01)"
+        - "<b>Data</b>: a dot plot and a column graph of the same data (MA2-DATA-02)"
+      look_for:
+        - "Uses properties, not just appearance"
+        - "Recognises shapes in non-standard orientations"
+
+  - number: 6
+    template: always-sometimes-never
+    file: AlwaysSometimesNever.dc.html
+    title: Always, sometimes, never
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    options:
+      rows: 3
+    notes:
+      codes: "Any focus area"
+      purpose: "Students test general statements, use counterexamples and begin to justify why something is always true."
+      how:
+        - "Write up to three statements, or one per lesson."
+        - "Students predict, test several examples, then justify."
+        - "For ‘always’, push for a reason, not just more examples."
+      ask:
+        - "Can you find a counterexample?"
+        - "Why does it always work?"
+        - "What would make it always true?"
+      try_it_with:
+        - "“Multiplying makes a number bigger.” <b>Sometimes</b> (× 1, × 0) (MA2-MR-01)"
+        - "“A decimal with more digits is bigger.” <b>Sometimes</b> (MA2-RN-02)"
+        - "“Of two unit fractions, the one with the larger denominator is smaller.” <b>Always</b> (MA2-PF-01)"
+        - "“Angles with longer arms are bigger.” <b>Never</b> (MA2-GM-03)"
+        - "“Odd × odd is odd.” <b>Always</b> (MA2-MR-01)"
+      look_for:
+        - "Seeks counterexamples deliberately"
+        - "Moves from examples towards a general reason"
+
+  - number: 7
+    template: open-it-up
+    file: OpenItUp.dc.html
+    title: Open it up
+    footer: "Any focus area · MAO-WM-01 Working mathematically (problem solving, reasoning)"
+    options:
+      ways: 6
+    notes:
+      codes: "Any focus area"
+      purpose: "Open questions with many answers. Students find several solutions and work systematically."
+      how:
+        - "Write an open challenge in the box."
+        - "Students record one solution per box, with a diagram and a number sentence."
+        - "Share and organise solutions as a class to look for patterns."
+      ask:
+        - "Is there another way?"
+        - "How do you know you have them all?"
+        - "What pattern do you notice?"
+      try_it_with:
+        - "“The product is 24. What could the factors be?” (MA2-MR-01)"
+        - "“The answer is 1000. What could the question be?” (MA2-AR-01)"
+        - "“Draw shapes with an area of 12 cm².” (MA2-2DS-03)"
+        - "“Draw nets for an open box.” (MA2-3DS-01)"
+        - "“Mark fractions equal to ½ on number lines.” (MA2-PF-01)"
+      look_for:
+        - "Works systematically (1 × 24, 2 × 12…)"
+        - "Notices turnarounds and equivalence"
+
+  - number: 8
+    template: convince-me
+    file: ConvinceMe.dc.html
+    title: Convince me
+    footer: "Any focus area · MAO-WM-01 Working mathematically (reasoning, communicating)"
+    options:
+      strategies: ["used place value", "used an array", "used a known fact", "used the inverse", "estimated", "drew a number line"]
+    notes:
+      codes: "Any focus area"
+      purpose: "Students prove a claim to a sceptical listener and name the strategy they used."
+      how:
+        - "Write the claim. It can be false: “I can’t, because…” is a strong answer."
+        - "Students prove it, circle their strategy and write their reasoning."
+        - "Share proofs that use different strategies."
+      ask:
+        - "How can you be sure?"
+        - "Can you prove it a different way?"
+        - "Would it work for any number?"
+      try_it_with:
+        - "“6 × 8 = 48.” Use a known fact: 5 × 8 + 8. (MA2-MR-01)"
+        - "“0.5 is bigger than 0.45.” (MA2-RN-02)"
+        - "“⅔ is bigger than ½.” (MA2-PF-01)"
+        - "“This is a right angle.” (MA2-GM-03)"
+        - "“3:45 is quarter to 4.” (MA2-NSM-02)"
+      look_for:
+        - "Uses known facts and place value as evidence"
+        - "Reasons about the whole when comparing fractions"
+
+overview:
+  file: TeacherOverview.dc.html
+  intro: "These eight blackline masters are <b>open templates</b>, not one-off worksheets. They give Year 3 and 4 students a place to <b>show, explain and justify</b> their thinking through models, diagrams, number sentences and words, and can be reused across any Stage 2 focus area. Write, draw or glue the task into the box, or let students choose. Every master targets <b>MAO-WM-01</b>, especially communicating and reasoning."
+  moves:
+    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Numbers to tens of thousands and hundredths; bar models; any task", masters: "1, 2, 3"}
+    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "Smaller-from-larger, 0.45 vs 0.5, ⅓ vs ½, angle arm length", masters: "4"}
+    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Square vs rhombus, prism vs pyramid, ¼ vs ⅕", masters: "5"}
+    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Justify.”", try: "Multiplying makes bigger; longer decimals; unit fractions", masters: "6"}
+    - {move: "Open it up", stem: "“Find lots of ways. Have you found them all?”", try: "Factors of 24, area of 12 cm², nets", masters: "7"}
+    - {move: "Convince me", stem: "“Convince me (or a friend) that…”", try: "6 × 8 = 48, ⅔ > ½, right angles, time", masters: "8"}
+  phases:
+    - title: Before
+      text:
+        - "Start with materials and models: base 10, place value charts, arrays, fraction strips and number lines."
+        - "Model the recording you expect, including labels and units."
+    - title: During
+      text:
+        - "Students record independently. Prompt for a second representation or strategy."
+        - "Use the key questions on each notes page."
+    - title: After
+      text:
+        - "Run a short <b>number talk</b> to compare strategies and discuss efficiency."
+        - "Use the “look for” points to plan next steps."
+  tips:
+    - "Fill the task box by hand, glue in a picture, or let students choose. Copies can also be edited on the canvas before printing."
+    - "× and ÷ are introduced in Stage 2. Keep connecting them to arrays and groups."
+    - "Teach column subtraction alongside place value materials. The teaching advice names the smaller-from-larger error and zeros as the main pitfalls."
+    - "Use length models (number lines, strips) for fractions. The teaching advice notes that the unit whole is hard to see in collections."
+
+notes_pages:
+  - {file: TeacherNotes1.dc.html, masters: [1, 2]}
+  - {file: TeacherNotes2.dc.html, masters: [3, 4]}
+  - {file: TeacherNotes3.dc.html, masters: [5, 6]}
+  - {file: TeacherNotes4.dc.html, masters: [7, 8]}
