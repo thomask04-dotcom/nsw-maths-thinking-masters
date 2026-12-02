@@ -54,8 +54,9 @@ NO_FRACTIONS = {"file", "template", "id", "from", "url", "logo_url", "created", 
 
 def stack(num, den):
     return ('<span style="display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; '
-            'line-height: 1; font-size: 0.9em; margin: 0 0.12em">'
-            f'<span>{num}</span><span style="border-top: 1.5px solid currentColor; padding: 0 0.15em">{den}</span></span>')
+            'line-height: 1.05; font-size: 1em; margin: 0 0.15em">'
+            f'<span style="padding: 0 0.25em 0.08em">{num}</span>'
+            f'<span style="border-top: 1.5px solid currentColor; padding: 0.08em 0.25em 0">{den}</span></span>')
 
 
 def stack_fractions(text):
