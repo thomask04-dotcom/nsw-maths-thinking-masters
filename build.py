@@ -18,6 +18,7 @@ import base64
 import copy
 import json
 import math
+import re
 import shutil
 import subprocess
 import sys
@@ -30,7 +31,7 @@ from jinja2 import ChainableUndefined, Environment, FileSystemLoader
 
 ROOT = Path(__file__).parent
 DOCS = ROOT / "docs"
-FONTS_URL = "https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Inter:wght@400;600;700&display=swap"
+FONTS_URL = "https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
 SITE = yaml.safe_load((ROOT / "site.yaml").read_text(encoding="utf-8"))
 LOGO_DATA_URI = "data:image/png;base64," + base64.b64encode((ROOT / "assets" / "cedow-mark-black.png").read_bytes()).decode()
 
@@ -44,13 +45,43 @@ env.filters["sin"] = math.sin  # clock faces and spinners
 env.filters["cos"] = math.cos
 
 
+# Fractions are always shown stacked: numerator directly over denominator.
+VULGAR = {"½": "1/2", "⅓": "1/3", "⅔": "2/3", "¼": "1/4", "¾": "3/4", "⅕": "1/5", "⅖": "2/5", "⅗": "3/5",
+          "⅘": "4/5", "⅙": "1/6", "⅚": "5/6", "⅛": "1/8", "⅜": "3/8", "⅝": "5/8", "⅞": "7/8"}
+FRACTION = re.compile(r"(?<![\w/.])(\d+)/(\d+)(?![\w/])")
+NO_FRACTIONS = {"file", "template", "id", "from", "url", "logo_url", "created", "icon", "codes", "footer", "title"}
+
+
+def stack(num, den):
+    return ('<span style="display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; '
+            'line-height: 1; font-size: 0.9em; margin: 0 0.12em">'
+            f'<span>{num}</span><span style="border-top: 1.5px solid currentColor; padding: 0 0.15em">{den}</span></span>')
+
+
+def stack_fractions(text):
+    for char, plain in VULGAR.items():
+        text = text.replace(char, plain)
+    return FRACTION.sub(lambda m: stack(m.group(1), m.group(2)), text)
+
+
+def fractions_in(data, key=None):
+    """Stack the fractions in every piece of wording loaded from a stage or the tool library."""
+    if isinstance(data, dict):
+        return {k: fractions_in(v, k) for k, v in data.items()}
+    if isinstance(data, list):
+        return [fractions_in(v, key) for v in data]
+    if isinstance(data, str) and key not in NO_FRACTIONS:
+        return stack_fractions(data)
+    return data
+
+
 def render(template, **ctx):
     return env.get_template(template).render(fonts_url=FONTS_URL, **ctx).strip() + "\n"
 
 
 def load_tools(stage):
     """Merge the stage's tool list with the shared library in stages/_tools.yaml."""
-    library = yaml.safe_load((ROOT / "stages" / "_tools.yaml").read_text(encoding="utf-8"))["tools"]
+    library = fractions_in(yaml.safe_load((ROOT / "stages" / "_tools.yaml").read_text(encoding="utf-8"))["tools"])
     tools = []
     for n, entry in enumerate(stage.get("tools") or [], start=1):
         entry = {"id": entry} if isinstance(entry, str) else dict(entry)
@@ -75,7 +106,7 @@ def board(i, title, page, per_row):
 
 
 def build_stage(path):
-    stage = yaml.safe_load(path.read_text(encoding="utf-8"))
+    stage = fractions_in(yaml.safe_load(path.read_text(encoding="utf-8")))
     sid = stage["id"]
     canvas = stage.get("canvas") or {}
     out = ROOT / "output" / sid

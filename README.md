@@ -151,6 +151,10 @@ Set once at the top of a stage file to change the instructions on every sheet. E
 
 The finder, PDFs and previews update themselves whenever the Build action runs (any change to `templates/`, `stages/`, `assets/`, `site.yaml` or `build.py`). To rebuild them on your own computer: `python build.py --pdf` (needs Google Chrome and `poppler-utils`).
 
+## Font and fractions
+
+Every page and the tool finder use **Lato** (Google Fonts). Fractions written anywhere in the stage files or tool library, as `3/4` or `¾`, are shown stacked, with the numerator directly over the denominator (`stack_fractions` in `build.py`). Fraction strips and labelled fraction number lines are drawn stacked too.
+
 ## Branding
 
 Every page carries the Catholic Education Diocese of Wollongong mark and name in its footer (`brand_footer` in `templates/macros.html.j2`; logo files in `assets/`). The tool finder uses the white logo on navy. Change the footer once there and every page, for every stage, follows.

@@ -8,7 +8,7 @@
     </div>
     <span style="font-size: 20px; font-weight: 700">Number line</span>
     {%- set step = 620 / top %}
-    <svg width="640" height="62" viewBox="0 0 660 64" aria-hidden="true"><path d="M2 22H658" stroke="#1a1a1a" stroke-width="3"></path>{% for n in range(top + 1) %}<path d="M{{ 20 + n * step }} 10V34" stroke="#1a1a1a" stroke-width="3"></path>{% if pair == 1 or n == 0 or n == top %}<text x="{{ 20 + n * step }}" y="58" text-anchor="middle" font-size="18" font-weight="700" font-family="Andika, sans-serif">{{ n }}</text>{% endif %}{% endfor %}</svg>
+    <svg width="640" height="62" viewBox="0 0 660 64" aria-hidden="true"><path d="M2 22H658" stroke="#1a1a1a" stroke-width="3"></path>{% for n in range(top + 1) %}<path d="M{{ 20 + n * step }} 10V34" stroke="#1a1a1a" stroke-width="3"></path>{% if pair == 1 or n == 0 or n == top %}<text x="{{ 20 + n * step }}" y="58" text-anchor="middle" font-size="18" font-weight="700" font-family="Lato, Helvetica Neue, Arial, sans-serif">{{ n }}</text>{% endif %}{% endfor %}</svg>
   </div>
   {%- endfor %}
   {{ m.scribe_box("How are the track and the line different?", stage.voice.scribe or "Teacher scribes the student’s words.", 130, with_icon=false) }}

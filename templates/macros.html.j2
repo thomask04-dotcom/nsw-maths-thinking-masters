@@ -118,7 +118,7 @@
 {#- Footer on every page: Catholic Education Diocese of Wollongong mark and name, the page details, and its label.
     logo_src is a canvas upload (canvas pages) or an embedded image (print file). -#}
 {%- macro brand_footer(details, label) -%}
-  <div style="display: flex; align-items: center; gap: 12px; font-family: 'Inter', system-ui, sans-serif; font-size: 12px; line-height: 1.3; color: #444444; border-top: 1px solid #bbbbbb; padding-top: 6px">
+  <div style="display: flex; align-items: center; gap: 12px; font-family: 'Lato', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; line-height: 1.3; color: #444444; border-top: 1px solid #bbbbbb; padding-top: 6px">
     <div style="display: flex; align-items: center; gap: 7px; flex: none; color: #1a1a1a">
       {%- if logo_src %}<img src="{{ logo_src }}" alt="Catholic Education Diocese of Wollongong logo" style="height: 30px; width: auto; display: block">{% endif %}
       <span style="display: flex; flex-direction: column; line-height: 1.15"><b style="font-size: 12px; letter-spacing: 0.02em">CATHOLIC EDUCATION</b><span style="font-size: 12px">Diocese of Wollongong</span></span>

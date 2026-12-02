@@ -1,7 +1,7 @@
 {% extends "tools/_base.html.j2" %}
 {% block tool %}{% set four = (o.quadrants or 1) == 4 %}{% set lo = -(o.max or 6) if four else 0 %}{% set hi = o.max or (6 if four else 10) %}{% set n = hi - lo %}{% set s = 600 // n %}
   <div style="flex: 1; min-height: 0; display: flex; justify-content: center; align-items: center">
-    <svg width="{{ n * s + 70 }}" height="{{ n * s + 60 }}" viewBox="0 0 {{ n * s + 70 }} {{ n * s + 60 }}" aria-hidden="true" font-family="Andika, sans-serif" font-size="15" font-weight="700">
+    <svg width="{{ n * s + 70 }}" height="{{ n * s + 60 }}" viewBox="0 0 {{ n * s + 70 }} {{ n * s + 60 }}" aria-hidden="true" font-family="Lato, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700">
       {%- set ox = 40 + (0 - lo) * s %}{% set oy = 20 + (hi - 0) * s %}
       {%- for i in range(n + 1) %}<path d="M{{ 40 + i * s }} 20V{{ 20 + n * s }}M40 {{ 20 + i * s }}H{{ 40 + n * s }}" stroke="#8a8a8a" stroke-width="1"></path>{% endfor %}
       <path d="M40 {{ oy }}H{{ 40 + n * s + 16 }}M{{ ox }} {{ 20 + n * s }}V4" stroke="#1a1a1a" stroke-width="3"></path>
