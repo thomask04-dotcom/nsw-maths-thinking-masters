@@ -94,6 +94,7 @@ tools:
     icon: grid
     use: "Partition both factors and record the partial products (e.g. 24 × 15)."
     advice: "The area model represents multiplication and fractions (Stage 3 Multiplicative relations, Representing quantity fractions)."
+    options: {rows: 2, cols: 2, problems: 3}
 
   fraction-strips:
     template: fraction-strips

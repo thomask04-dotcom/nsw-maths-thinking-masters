@@ -295,7 +295,10 @@ tools:
   - {id: examples-nonexamples, codes: "MA3-2DS-01"}
   - {id: number-talk, codes: "MA3-AR-01, MA3-MR-01"}
   - {id: jump-split, codes: "MA3-AR-01"}
-  - {id: area-model, codes: "MA3-MR-01"}
+  - {id: area-model-1x2, from: area-model, title: "Area model: 1-digit × 2-digit", codes: "MA3-MR-01", use: "Partition the 2-digit factor into tens and ones (e.g. 8 × 27 = 8 × 20 + 8 × 7).", advice: "The syllabus example 8 × 27 uses the area model as an informal written strategy (Stage 3 Multiplicative relations).", options: {rows: 1, cols: 2, problems: 4}}
+  - {id: area-model-1x3, from: area-model, title: "Area model: 1-digit × 3-digit", codes: "MA3-MR-01", use: "Partition the 3-digit factor by place value (e.g. 684 × 5 = 600 × 5 + 80 × 5 + 4 × 5).", advice: "The syllabus example 684 × 5 uses the distributive property with the area model (Stage 3 Multiplicative relations).", options: {rows: 1, cols: 3, problems: 4}}
+  - {id: area-model, title: "Area model: 2-digit × 2-digit", codes: "MA3-MR-01", use: "Partition both factors and record the four partial products (e.g. 24 × 15)."}
+  - {id: area-model-2x3, from: area-model, title: "Area model: 2-digit × 3-digit", codes: "MA3-MR-01", use: "Partition both factors and record the six partial products (e.g. 236 × 14).", advice: "Stage 3 extends to multiplying 2- and 3-digit numbers by 2-digit numbers, linking the area model to the algorithm.", options: {rows: 2, cols: 3}}
   - {id: fraction-strips, codes: "MA3-RQF-01"}
   - {id: fraction-lines, codes: "MA3-RQF-01"}
   - {id: fraction-lines-labelled, from: fraction-lines, title: "Fraction number lines (labelled)", codes: "MA3-RQF-01", use: "Compare and order fractions with denominators 2–10; find equivalents.", options: {labels: true}}

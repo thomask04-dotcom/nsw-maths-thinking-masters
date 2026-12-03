@@ -1,24 +1,32 @@
 {% extends "tools/_base.html.j2" %}
-{% block tool %}
-  <div style="flex: 1; min-height: 0; display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 14px">
-    {%- for k in range(3) %}
-    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; gap: 20px">
-      <div style="display: flex; flex-direction: column; gap: 6px; width: 170px; font-size: 16px">
+{#- Options: rows = parts down the side (1 for a 1-digit factor, 2 for a 2-digit factor),
+             cols = parts across the top (2 for a 2-digit factor, 3 for a 3-digit factor),
+             problems = how many on the page. Bigger place values get wider/taller parts. -#}
+{% block tool %}{% set rows = o.rows or 2 %}{% set cols = o.cols or 2 %}{% set n = o.problems or 3 %}
+  {%- set col_w = {1: [1], 2: [3, 2], 3: [4, 3, 2], 4: [5, 4, 3, 2]}[cols] %}
+  {%- set row_w = {1: [1], 2: [3, 2], 3: [4, 3, 2]}[rows] %}
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-rows: repeat({{ n }}, minmax(0, 1fr)); gap: 14px">
+    {%- for k in range(n) %}
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; gap: 18px">
+      <div style="display: flex; flex-direction: column; gap: 6px; width: 160px; flex: none; font-size: 16px">
         <span style="font-weight: 700">Problem</span>
         <span style="border-bottom: 2px solid #1a1a1a; height: 26px"></span>
-        <span style="font-weight: 700; margin-top: 10px">Answer</span>
+        <span style="font-weight: 700; margin-top: auto">Add the parts</span>
+        <span style="border-bottom: 2px solid #1a1a1a; height: 26px"></span>
+        <span style="font-weight: 700">Answer</span>
         <span style="border-bottom: 2px solid #1a1a1a; height: 26px"></span>
       </div>
-      <div style="flex: 1; display: grid; grid-template-columns: 54px 3fr 2fr; grid-template-rows: 40px 3fr 2fr; gap: 0">
-        <span></span>
-        <div style="display: flex; justify-content: center; align-items: center">{{ m.number_box(64, 34) }}</div>
-        <div style="display: flex; justify-content: center; align-items: center">{{ m.number_box(64, 34) }}</div>
-        <div style="display: flex; align-items: center">{{ m.number_box(50, 34) }}</div>
-        <div style="border: 3px solid #1a1a1a"></div>
-        <div style="border: 3px solid #1a1a1a; border-left: none"></div>
-        <div style="display: flex; align-items: center">{{ m.number_box(50, 34) }}</div>
-        <div style="border: 3px solid #1a1a1a; border-top: none"></div>
-        <div style="border: 3px solid #1a1a1a; border-top: none; border-left: none"></div>
+      <div style="flex: 1; min-width: 0; display: grid; grid-template-columns: 62px 1fr; grid-template-rows: 44px 1fr; column-gap: 8px; row-gap: 6px">
+        <span style="display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700">×</span>
+        <div style="display: grid; grid-template-columns: {% for w in col_w %}{{ w }}fr {% endfor %}">
+          {%- for w in col_w %}<div style="display: flex; align-items: center; justify-content: center">{{ m.number_box(58, 36) }}</div>{% endfor %}
+        </div>
+        <div style="display: grid; grid-template-rows: {% for w in row_w %}{{ w }}fr {% endfor %}">
+          {%- for w in row_w %}<div style="display: flex; align-items: center; justify-content: center">{{ m.number_box(54, 36) }}</div>{% endfor %}
+        </div>
+        <div style="display: grid; grid-template-columns: {% for w in col_w %}{{ w }}fr {% endfor %}; grid-template-rows: {% for w in row_w %}{{ w }}fr {% endfor %}; border: 3px solid #1a1a1a">
+          {%- for r in range(rows) %}{% for c in range(cols) %}<div style="{% if c < cols - 1 %}border-right: 2.5px solid #1a1a1a; {% endif %}{% if r < rows - 1 %}border-bottom: 2.5px solid #1a1a1a{% endif %}"></div>{% endfor %}{% endfor %}
+        </div>
       </div>
     </div>
     {%- endfor %}

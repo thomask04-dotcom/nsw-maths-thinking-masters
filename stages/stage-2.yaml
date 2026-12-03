@@ -299,6 +299,7 @@ tools:
   - {id: rekenrek, codes: "MA2-AR-01"}
   - {id: jump-split, codes: "MA2-AR-01"}
   - {id: array-grid, codes: "MA2-MR-01", options: {sentence: ["×", "="]}}
+  - {id: area-model-1x2, from: area-model, title: "Area model: 1-digit × 2-digit", codes: "MA2-MR-02", use: "Move from arrays to area models: partition the 2-digit factor into tens and ones (e.g. 6 × 14 = 6 × 10 + 6 × 4).", advice: "Stage 2 moves from arrays to partially covered area models to show multiplicative structure.", options: {rows: 1, cols: 2, problems: 4}}
   - {id: fraction-strips, codes: "MA2-PF-01"}
   - {id: fraction-strips-blank, from: fraction-strips, title: "Fraction strips (blank)", codes: "MA2-PF-01", use: "Students label the parts themselves, or cut and fold to find equivalents.", options: {labels: false}}
   - {id: fraction-lines, codes: "MA2-PF-01"}
