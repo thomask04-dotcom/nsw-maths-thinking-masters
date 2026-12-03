@@ -2,20 +2,25 @@
 {% block tool %}{% set kind = o.kind or "picture" %}{% set cats = o.categories or 6 %}{% set levels = o.levels or 10 %}
   <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 19px; font-weight: 700"><span>Title</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 26px"></span></div>
   {%- set W = 600 %}{% set H = 620 %}{% set cw = W / cats %}{% set lh = H / levels %}
+  {#- Picture graph keeps its own layout. Column and line graphs: axes at (ox, oy), scale boxes beside the
+      horizontal lines, category boxes under the columns (column) or under the vertical lines (line). -#}
+  {%- set ox = 88 if kind != "picture" else 80 %}{% set top = 22 %}{% set oy = top + H %}
+  {%- set bw = [cw - 12, 58] | min %}
   <div style="flex: 1; min-height: 0; display: flex; justify-content: center; align-items: center">
-    <svg width="{{ W + 90 }}" height="{{ H + 80 }}" viewBox="0 0 {{ W + 90 }} {{ H + 80 }}" aria-hidden="true">
+    <svg width="{{ ox + W + 40 }}" height="{{ oy + 76 }}" viewBox="0 0 {{ ox + W + 40 }} {{ oy + 76 }}" aria-hidden="true">
       {%- if kind == "picture" %}
-        {%- for c in range(cats) %}{% for l in range(levels) %}<rect x="{{ 80 + c * cw + 8 }}" y="{{ 10 + l * lh + 4 }}" width="{{ cw - 16 }}" height="{{ lh - 8 }}" fill="none" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="4 3"></rect>{% endfor %}{% endfor %}
-      {%- elif kind == "column" %}
-        {%- for l in range(levels + 1) %}<path d="M80 {{ 10 + l * lh }}H{{ 80 + W }}" stroke="#8a8a8a" stroke-width="1"></path><rect x="20" y="{{ 10 + l * lh - 13 }}" width="48" height="26" fill="none" stroke="#1a1a1a" stroke-width="1.5"></rect>{% endfor %}
-        <path d="M80 10V{{ 10 + H }}" stroke="#1a1a1a" stroke-width="3"></path>
+        {%- for c in range(cats) %}{% for l in range(levels) %}<rect x="{{ ox + c * cw + 8 }}" y="{{ top + l * lh + 4 }}" width="{{ cw - 16 }}" height="{{ lh - 8 }}" fill="none" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="4 3"></rect>{% endfor %}{% endfor %}
+        {%- for c in range(cats) %}<rect x="{{ ox + c * cw + 6 }}" y="{{ oy + 14 }}" width="{{ cw - 12 }}" height="40" fill="none" stroke="#1a1a1a" stroke-width="1.5"></rect>{% endfor %}
       {%- else %}
-        {%- for l in range(levels + 1) %}<path d="M80 {{ 10 + l * lh }}H{{ 80 + W }}" stroke="#8a8a8a" stroke-width="1"></path><rect x="20" y="{{ 10 + l * lh - 13 }}" width="48" height="26" fill="none" stroke="#1a1a1a" stroke-width="1.5"></rect>{% endfor %}
-        {%- for c in range(cats + 1) %}<path d="M{{ 80 + c * cw }} 10V{{ 10 + H }}" stroke="#8a8a8a" stroke-width="1"></path>{% endfor %}
-        <path d="M80 10V{{ 10 + H }}" stroke="#1a1a1a" stroke-width="3"></path>
+        {%- for l in range(levels + 1) %}{% set y = top + l * lh %}<path d="M{{ ox }} {{ y }}H{{ ox + W }}" stroke="#9a9a9a" stroke-width="1"></path><path d="M{{ ox - 8 }} {{ y }}H{{ ox }}" stroke="#1a1a1a" stroke-width="2"></path><rect x="{{ ox - 70 }}" y="{{ y - 13 }}" width="54" height="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"></rect>{% endfor %}
+        {%- if kind == "line" %}
+          {%- for c in range(cats + 1) %}{% set x = ox + c * cw %}<path d="M{{ x }} {{ top }}V{{ oy }}" stroke="#9a9a9a" stroke-width="1"></path><path d="M{{ x }} {{ oy }}V{{ oy + 8 }}" stroke="#1a1a1a" stroke-width="2"></path><rect x="{{ x - bw / 2 }}" y="{{ oy + 16 }}" width="{{ bw }}" height="34" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"></rect>{% endfor %}
+        {%- else %}
+          {%- for c in range(cats) %}<rect x="{{ ox + c * cw + (cw - bw) / 2 }}" y="{{ oy + 16 }}" width="{{ bw }}" height="34" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"></rect>{% endfor %}
+        {%- endif %}
       {%- endif %}
-      <path d="M70 {{ 10 + H }}H{{ 80 + W + 6 }}" stroke="#1a1a1a" stroke-width="4"></path>
-      {%- for c in range(cats if kind != "line" else cats + 1) %}<rect x="{{ 80 + c * cw + (6 if kind != 'line' else -cw / 2 + 6) }}" y="{{ 20 + H }}" width="{{ cw - 12 }}" height="40" fill="none" stroke="#1a1a1a" stroke-width="1.5"></rect>{% endfor %}
+      <path d="M{{ ox }} {{ top - 6 }}V{{ oy }}" stroke="#1a1a1a" stroke-width="3"></path>
+      <path d="M{{ ox - 10 if kind != 'picture' else ox - 10 }} {{ oy }}H{{ ox + W + 10 }}" stroke="#1a1a1a" stroke-width="4"></path>
     </svg>
   </div>
   {%- if kind == "picture" %}
