@@ -1,0 +1,52 @@
+{% extends "tools/_base.html.j2" %}
+{#- The four uses of the bar model from the NESA teaching advice. Options:
+      kind: part-whole (additive), compare (additive comparison),
+            equal-parts (multiplicative part-whole, fractions, percentages),
+            times (multiplicative comparison: “times as many”)
+      parts: number of parts (part-whole 2–3; equal-parts any; times = how many times)
+      problems: per page -#}
+{% block tool %}{% set kind = o.kind or "part-whole" %}{% set n = o.problems or 3 %}{% set parts = o.parts or (2 if kind == "part-whole" else (4 if kind == "equal-parts" else 3)) %}
+  {%- set X = 120 %}{% set W = 500 %}{% set BH = 46 %}
+  {%- macro box(x, y, w=64, h=30) -%}<rect x="{{ x }}" y="{{ y }}" width="{{ w }}" height="{{ h }}" rx="5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"></rect>{%- endmacro -%}
+  {%- macro brace(x1, x2, y, up=true) -%}{% set d = -1 if up else 1 %}{% set mid = (x1 + x2) / 2 %}<path d="M{{ x1 }} {{ y }}q0 {{ 8 * d }} 8 {{ 8 * d }}H{{ mid - 8 }}q8 0 8 {{ 8 * d }}q0 {{ -8 * d }} 8 {{ -8 * d }}H{{ x2 - 8 }}q8 0 8 {{ -8 * d }}" fill="none" stroke="#1a1a1a" stroke-width="2"></path>{%- endmacro -%}
+  <div style="flex: 1; min-height: 0; display: grid; grid-template-rows: repeat({{ n }}, minmax(0, 1fr)); gap: 14px">
+    {%- for k in range(n) %}
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 17px; font-weight: 700"><span>Problem</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+      <div style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center">
+        <svg width="{{ X + W + 20 }}" height="170" viewBox="0 0 {{ X + W + 20 }} 170" aria-hidden="true" font-family="Lato, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700">
+        {%- if kind == "part-whole" %}
+          {%- set ws = {2: [0.6, 0.4], 3: [0.45, 0.33, 0.22]}[parts] %}
+          {{ brace(X, X + W, 40) }}{{ box(X + W / 2 - 32, 2) }}
+          <rect x="{{ X }}" y="46" width="{{ W }}" height="{{ BH }}" fill="none" stroke="#1a1a1a" stroke-width="3"></rect>
+          {%- set ns = namespace(x=X) %}{% for f in ws %}{% if not loop.first %}<path d="M{{ ns.x }} 46V{{ 46 + BH }}" stroke="#1a1a1a" stroke-width="2.5"></path>{% endif %}{{ brace(ns.x + 4, ns.x + f * W - 4, 98, false) }}{{ box(ns.x + f * W / 2 - 32, 112) }}{% set ns.x = ns.x + f * W %}{% endfor %}
+          <text x="{{ X - 12 }}" y="{{ 46 + BH / 2 + 5 }}" text-anchor="end">Whole</text><text x="{{ X - 12 }}" y="132" text-anchor="end">Parts</text>
+        {%- elif kind == "compare" %}
+          <rect x="{{ X }}" y="22" width="{{ W }}" height="{{ BH }}" fill="none" stroke="#1a1a1a" stroke-width="3"></rect>
+          <rect x="{{ X }}" y="84" width="{{ W * 0.6 }}" height="{{ BH }}" fill="none" stroke="#1a1a1a" stroke-width="3"></rect>
+          <rect x="{{ X + W * 0.6 }}" y="84" width="{{ W * 0.4 }}" height="{{ BH }}" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="6 5"></rect>
+          {{ box(10, 30, 96) }}{{ box(10, 92, 96) }}
+          {{ box(X + W * 0.3 - 32, 92) }}{{ box(X + W / 2 - 32, 30) }}
+          {{ brace(X + W * 0.6 + 4, X + W - 4, 136, false) }}<text x="{{ X + W * 0.8 }}" y="166" text-anchor="middle">difference</text>
+        {%- elif kind == "equal-parts" %}
+          {{ brace(X, X + W, 40) }}{{ box(X + W / 2 - 32, 2) }}
+          <rect x="{{ X }}" y="46" width="{{ W }}" height="{{ BH }}" fill="none" stroke="#1a1a1a" stroke-width="3"></rect>
+          {%- for i in range(1, parts) %}<path d="M{{ X + i * W / parts }} 46V{{ 46 + BH }}" stroke="#1a1a1a" stroke-width="2.5"></path>{% endfor %}
+          {{ brace(X + 3, X + W / parts - 3, 98, false) }}{{ box(X + W / parts / 2 - 30, 112, 60) }}
+          <text x="{{ X - 12 }}" y="{{ 46 + BH / 2 + 5 }}" text-anchor="end">Whole</text><text x="{{ X - 12 }}" y="132" text-anchor="end">1 part</text>
+        {%- else %}
+          {%- set u = W / (parts + 1) %}
+          <rect x="{{ X }}" y="30" width="{{ u }}" height="{{ BH }}" fill="none" stroke="#1a1a1a" stroke-width="3"></rect>
+          <rect x="{{ X }}" y="96" width="{{ u * parts }}" height="{{ BH }}" fill="none" stroke="#1a1a1a" stroke-width="3"></rect>
+          {%- for i in range(1, parts) %}<path d="M{{ X + i * u }} 96V{{ 96 + BH }}" stroke="#1a1a1a" stroke-width="2.5"></path>{% endfor %}
+          {{ box(10, 38, 96) }}{{ box(10, 104, 96) }}{{ box(X + u / 2 - 30, 38, 60) }}
+          <path d="M{{ X + u * parts + 8 }} 96h6v{{ BH }}h-6" fill="none" stroke="#1a1a1a" stroke-width="2"></path>{{ box(X + u * parts + 22, 104, 64) }}
+          <text x="{{ X + u + 12 }}" y="{{ 30 + BH / 2 + 5 }}">1 unit</text>
+        {%- endif %}
+        </svg>
+      </div>
+      <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 16px"><span style="font-weight: 700">Number sentence</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span><span style="font-weight: 700">Answer</span><span style="width: 120px; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+    </div>
+    {%- endfor %}
+  </div>
+{% endblock %}

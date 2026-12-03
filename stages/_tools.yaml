@@ -96,6 +96,24 @@ tools:
     advice: "The area model represents multiplication and fractions (Stage 3 Multiplicative relations, Representing quantity fractions)."
     options: {rows: 2, cols: 2, problems: 3}
 
+  area-model-division:
+    template: area-model-division
+    group: Number
+    title: Area model for division
+    icon: grid
+    use: "Split the dividend into friendly chunks, find each missing side, then add the sides on top (e.g. 156 ÷ 6 = 20 + 6)."
+    advice: "The area model represents multiplication and division (Stage 2); Stage 3 uses it as an informal written strategy for division."
+    options: {parts: 2, problems: 3}
+
+  bar-model:
+    template: bar-model
+    group: Number
+    title: Bar model
+    icon: tenframe
+    use: "Show what is known and what is unknown in a word problem before choosing an operation."
+    advice: "Bar models are introduced in Stage 2: students know what picture to draw to show what is known, and they lay a foundation for algebra."
+    options: {kind: part-whole, problems: 3}
+
   fraction-strips:
     template: fraction-strips
     group: Number

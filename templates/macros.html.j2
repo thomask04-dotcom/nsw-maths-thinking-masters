@@ -48,7 +48,7 @@
 {%- macro title_row(icon_name, text, aside="") -%}
   <div style="display: flex; align-items: center; gap: 16px">
     {{ icon(icon_name, 54) }}
-    <h1 style="margin: 0; font-size: 40px; line-height: 1.1">{{ text }}</h1>
+    <h1 style="margin: 0; font-size: {{ 40 if text | length <= 26 else (34 if text | length <= 32 else 30) }}px; line-height: 1.1">{{ text }}</h1>
     {%- if aside %}
     <span style="font-size: 20px; margin-left: auto">{{ aside }}</span>
     {%- endif %}
