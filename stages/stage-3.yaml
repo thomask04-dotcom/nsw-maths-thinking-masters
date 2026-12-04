@@ -318,3 +318,4 @@ tools:
   - {id: graph-line, from: graph, title: "Line graph", codes: "MA3-DATA-02", use: "Plot and interpret line graphs, e.g. temperature over a day.", advice: "Line graphs and timelines are interpreted in Stage 3 Data.", options: {kind: line, categories: 8}}
   - {id: two-way-table, codes: "MA3-DATA-01"}
   - {id: spinners, codes: "MA3-CHAN-01"}
+  - {id: problem-solving, codes: "MAO-WM-01", options: {strategies: ["draw a diagram", "use a bar model", "make a table or list", "look for a pattern", "guess, check and improve", "work backwards", "solve a simpler problem", "write a number sentence"], checks: ["My estimate was close.", "I answered the question asked.", "I checked it another way.", "Is there another answer?"], explain: "My answer is … because … Therefore …"}}

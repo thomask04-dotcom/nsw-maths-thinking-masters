@@ -316,3 +316,4 @@ tools:
   - {id: graph-column, from: graph, title: "Column graph", codes: "MA2-DATA-01, MA2-DATA-02", use: "Construct column graphs with a given scale; write the scale in the boxes.", advice: "Column graphs with scale intervals of 1, then many-to-one scales (Stage 2 Data).", options: {kind: column}}
   - {id: dot-plot, codes: "MA2-DATA-01, MA2-DATA-02"}
   - {id: spinners, codes: "MA2-CHAN-01"}
+  - {id: problem-solving, codes: "MAO-WM-01", options: {strategies: ["draw a diagram", "use a bar model", "use a number line", "make a table or list", "look for a pattern", "guess, check and improve", "work backwards"], checks: ["My estimate was close.", "My answer makes sense.", "I checked using the inverse."], explain: "My answer is … because … so …"}}

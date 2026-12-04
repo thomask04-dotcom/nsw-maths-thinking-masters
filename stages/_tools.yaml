@@ -35,6 +35,14 @@ tools:
     use: "Record a mental strategy and a classmate’s strategy, then compare efficiency."
     advice: "Number talks build reasoning. Use think-pair-share, home-language buddies, journals or a yarning circle (Stage 1)."
 
+  problem-solving:
+    template: problem-solving
+    group: Thinking and vocabulary
+    title: Problem-solving scaffold
+    icon: question
+    use: "Work through a problem step by step: understand, plan, solve, check and explain."
+    advice: "Working mathematically: choose and apply techniques to solve problems and communicate reasoning (MAO-WM-01). Diagrams that show the structure of a problem support success more than detailed pictures."
+
   number-chart:
     template: number-chart
     group: Number

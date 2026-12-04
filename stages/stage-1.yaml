@@ -301,3 +301,4 @@ tools:
   - {id: graph, title: "Picture graph", codes: "MA1-DATA-01, MA1-DATA-02"}
   - {id: first-then, codes: "MA1-NSM-02"}
   - {id: visual-schedule, codes: "MA1-NSM-02"}
+  - {id: problem-solving, codes: "MAO-WM-01", options: {strategies: ["draw a diagram", "make it with materials", "act it out", "use a number line", "look for a pattern", "guess and check"], checks: ["My answer makes sense.", "I checked it another way."], explain: "My answer is … because …"}}

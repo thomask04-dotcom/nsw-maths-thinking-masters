@@ -195,6 +195,15 @@
    "page": "tools",
    "paper": "a4"
   },
+  "Tool-problem-solving.dc.html": {
+   "x": 2622,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 12 · Problem-solving scaffold",
+   "page": "tools",
+   "paper": "a4"
+  },
   "TeacherOverview.dc.html": {
    "x": 0,
    "y": 0,
@@ -245,7 +254,16 @@
    "y": 0,
    "w": 794,
    "h": 1123,
-   "title": "G1 · Tools guide",
+   "title": "G1 · Tools guide (1)",
+   "page": "teacher",
+   "paper": "a4"
+  },
+  "TeacherTools2.dc.html": {
+   "x": 5244,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "G2 · Tools guide (2)",
    "page": "teacher",
    "paper": "a4"
   }
@@ -270,12 +288,14 @@
   "Tool-calendar.dc.html",
   "Tool-first-then.dc.html",
   "Tool-visual-schedule.dc.html",
+  "Tool-problem-solving.dc.html",
   "TeacherOverview.dc.html",
   "TeacherNotes1.dc.html",
   "TeacherNotes2.dc.html",
   "TeacherNotes3.dc.html",
   "TeacherNotes4.dc.html",
-  "TeacherTools1.dc.html"
+  "TeacherTools1.dc.html",
+  "TeacherTools2.dc.html"
  ],
  "notes": {
   "studentTitle": {
@@ -299,7 +319,7 @@
    "y": -320,
    "text": "Early Stage 1 · Teacher notes (A4)",
    "kind": "title1",
-   "maxW": 5164,
+   "maxW": 6038,
    "page": "teacher"
   }
  },

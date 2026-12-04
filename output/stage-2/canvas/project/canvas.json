@@ -330,6 +330,15 @@
    "page": "tools",
    "paper": "a4"
   },
+  "Tool-problem-solving.dc.html": {
+   "x": 1748,
+   "y": 7458,
+   "w": 794,
+   "h": 1123,
+   "title": "Tool 27 · Problem-solving scaffold",
+   "page": "tools",
+   "paper": "a4"
+  },
   "TeacherOverview.dc.html": {
    "x": 0,
    "y": 0,
@@ -438,6 +447,7 @@
   "Tool-graph-column.dc.html",
   "Tool-dot-plot.dc.html",
   "Tool-spinners.dc.html",
+  "Tool-problem-solving.dc.html",
   "TeacherOverview.dc.html",
   "TeacherNotes1.dc.html",
   "TeacherNotes2.dc.html",

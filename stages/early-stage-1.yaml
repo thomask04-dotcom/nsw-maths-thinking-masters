@@ -298,3 +298,4 @@ tools:
   - {id: calendar, codes: "MAE-NSM-02", use: "Name and order the days of the week; link events to days."}
   - {id: first-then, codes: "MAE-NSM-02"}
   - {id: visual-schedule, codes: "MAE-NSM-02"}
+  - {id: problem-solving, codes: "MAO-WM-01", use: "A picture-led scaffold: what do I know, what do I need to find, show it, does it make sense? The teacher reads the problem and scribes.", options: {style: early}}

@@ -23,7 +23,7 @@ Each stage also has a set of **tools**: the models and representations named in 
 
 | Group | Tools |
 |---|---|
-| Thinking and vocabulary | Frayer model · Examples and non-examples · Number talk recording sheet |
+| Thinking and vocabulary | Frayer model · Examples and non-examples · Number talk recording sheet · Problem-solving scaffold |
 | Number | Number charts (filled and blank) · Numeral track and number line · Bead string and empty number line · Rekenrek · Jump and split strategies · Array dot paper · Area model (multiplication: 1×2, 1×3, 2×2, 2×3 digits; division in 2–4 chunks) · Bar models (part–part–whole, comparison, equal parts, times as many, 10-part tape diagram) · Fraction strips · Fraction number lines |
 | Measurement and space | Make, mark and move unit strip · Square grid paper · Isometric dot paper · Grid map · Coordinate plane · Clock faces · Calendar · Equal-arm balance |
 | Statistics and probability | Tally sheet · Picture / column / line graph · Dot plot · Two-way table · Spinners |
