@@ -151,6 +151,10 @@ Set once at the top of a stage file to change the instructions on every sheet. E
 
 The finder, PDFs and previews update themselves whenever the Build action runs (any change to `templates/`, `stages/`, `assets/`, `site.yaml` or `build.py`). To rebuild them on your own computer: `python build.py --pdf` (needs Google Chrome and `poppler-utils`).
 
+## Extras
+
+Ready-made PDFs (such as the problem-solving placemats) go in `extras/` and are listed in `site.yaml` under `extras:` with a title, stages and description. They appear in the tool finder’s **Extras** group exactly as supplied.
+
 ## Font and fractions
 
 Every page and the tool finder use **Lato** (Google Fonts). Fractions written anywhere in the stage files or tool library, as `3/4` or `¾`, are shown stacked, with the numerator directly over the denominator (`stack_fractions` in `build.py`). Fraction strips and labelled fraction number lines are drawn stacked too.

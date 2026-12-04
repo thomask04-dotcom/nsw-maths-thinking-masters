@@ -5,7 +5,7 @@ name: Build
 on:
   push:
     branches: [main]
-    paths: ["templates/**", "stages/**", "assets/**", "site.yaml", "build.py"]
+    paths: ["templates/**", "stages/**", "assets/**", "extras/**", "site.yaml", "build.py"]
   workflow_dispatch:
 
 permissions:

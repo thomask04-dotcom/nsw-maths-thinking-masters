@@ -16,3 +16,17 @@ finder:
     - Statistics and probability
     - Visual supports
     - Teacher notes
+    - Extras
+
+# Extras: ready-made PDFs kept in extras/ and listed in the tool finder as they are.
+extras:
+  - file: stage-1-problem-solving-placemat.pdf
+    title: "I can solve problems! placemat"
+    stages: [stage-1]
+    use: "A colourful A4 landscape placemat of problem-solving steps for students to keep on their desks: read it, pick a way, have a go, check and share, go further."
+    codes: "MAO-WM-01"
+  - file: stage-2-3-problem-solving-placemat.pdf
+    title: "Problem-solving steps placemat"
+    stages: [stage-2, stage-3]
+    use: "A colourful A4 landscape placemat: understand, plan, solve, check, explain and go beyond, with ‘stuck?’ prompts and a self-assessment strip."
+    codes: "MAO-WM-01"

@@ -40,8 +40,8 @@ tools:
     group: Thinking and vocabulary
     title: Problem-solving scaffold
     icon: question
-    use: "Work through a problem step by step: understand, plan, solve, check and explain."
-    advice: "Working mathematically: choose and apply techniques to solve problems and communicate reasoning (MAO-WM-01). Diagrams that show the structure of a problem support success more than detailed pictures."
+    use: "Work through a problem: understand it, represent it and connect it to maths you know, solve, check, explain and reflect."
+    advice: "There is no set of generic strategies that turns non-routine problems into routine ones; problem solvers form representations, apply relationships and invent methods. Reflecting builds habits of mind (Working mathematically in Mathematics K–6)."
 
   number-chart:
     template: number-chart

@@ -1,7 +1,8 @@
 {% extends "tools/_base.html.j2" %}
 {#- Problem-solving scaffold. Options:
       style: early (Early Stage 1: picture-led, teacher scribes) or steps (Stages 1–3)
-      strategies: list of strategies to circle in "Plan"
+      representations: models to circle in "Represent" (mathematical representations, not generic tricks)
+      connect: hint for "Connect" (the facts, relationships and properties students already know)
       checks: list of tick-box checks in "Check"
       explain: sentence starter in "Explain" -#}
 {% block tool %}
@@ -25,37 +26,45 @@
     {{ step(4, "Does it make sense?") }}
     {{ m.chips(["Yes", "Not yet"], 18) }}
   </div>
-  {{ m.scribe_box("Tell your teacher how you solved it.", stage.voice.scribe or "Teacher scribes the student’s words.", 110, with_icon=false) }}
+  {{ m.scribe_box("How do you know? Could you do it another way?", stage.voice.scribe or "Teacher scribes the student’s words.", 110, with_icon=false) }}
 {%- else %}
-  {{ m.task_box("The problem", "Write, draw or glue the problem here. Underline the question.", 120) }}
+  {{ m.task_box("The problem", "Write, draw or glue the problem here. Underline the question.", 104) }}
   <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column; gap: 6px">
     {{ step(1, "Understand") }}
     <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; font-size: 15px">
       {%- for q in ["What do I know?", "What do I need to find out?"] %}
-      <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700">{{ q }}</span><span style="border-bottom: 2px solid #1a1a1a; height: 24px"></span><span style="border-bottom: 2px solid #1a1a1a; height: 24px"></span></div>
+      <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700">{{ q }}</span><span style="border-bottom: 2px solid #1a1a1a; height: 26px"></span></div>
       {%- endfor %}
     </div>
   </div>
   <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column; gap: 8px">
-    {{ step(2, "Plan", "Circle a strategy.") }}
-    {{ m.chips(o.strategies or ["draw a diagram", "make a model", "use a number line", "look for a pattern", "make a list", "guess and check"], 15) }}
+    {{ step(2, "Represent and connect") }}
+    <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap"><span style="font-size: 15px; font-weight: 700">What model shows how the numbers are related?</span>{{ m.chips(o.representations or ["a diagram", "a number line", "a bar model", "an array", "a table", "materials"], 14) }}</div>
+    <div style="display: flex; align-items: flex-end; gap: 8px; font-size: 15px"><span style="font-weight: 700; flex: none">What maths do I already know that helps?</span><span style="flex: 1; border-bottom: 2px solid #1a1a1a; height: 22px"></span></div>
+    {%- if o.connect %}<span style="font-size: 13px; color: #444444; margin-top: -4px">{{ o.connect }}</span>{% endif %}
   </div>
   <div style="flex: 1; min-height: 0; border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column; gap: 4px">
-    {{ step(3, "Solve", o.solve_hint or "Show your thinking. A diagram that shows the maths beats a detailed picture.") }}
+    {{ step(3, "Solve", o.solve_hint or "Show your thinking, step by step.") }}
   </div>
-  <div style="display: grid; grid-template-columns: 5fr 6fr; gap: 14px">
-    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column; gap: 6px">
+  <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 5px">
       {{ step(4, "Check") }}
       {%- for c in (o.checks or ["My answer makes sense.", "I checked it another way."]) %}
-      <div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><span style="width: 22px; height: 22px; flex: none; border: 2.5px solid #1a1a1a; border-radius: 4px"></span><span>{{ c }}</span></div>
+      <div style="display: flex; align-items: flex-start; gap: 7px; font-size: 13.5px; line-height: 1.2"><span style="width: 18px; height: 18px; flex: none; border: 2.2px solid #1a1a1a; border-radius: 4px"></span><span>{{ c }}</span></div>
       {%- endfor %}
     </div>
-    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column; gap: 6px">
+    <div style="border: 2.5px solid #1a1a1a; border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 5px">
       {{ step(5, "Explain") }}
-      <span style="font-size: 15px">{{ o.explain or "My answer is … because …" }}</span>
-      <span style="border-bottom: 2px solid #1a1a1a; height: 24px"></span>
-      <span style="border-bottom: 2px solid #1a1a1a; height: 24px"></span>
-      <span style="border-bottom: 2px solid #1a1a1a; height: 24px"></span>
+      <span style="font-size: 13.5px">{{ o.explain or "My answer is … because …" }}</span>
+      <span style="border-bottom: 2px solid #1a1a1a; height: 22px"></span>
+      <span style="border-bottom: 2px solid #1a1a1a; height: 22px"></span>
+      <span style="border-bottom: 2px solid #1a1a1a; height: 22px"></span>
+    </div>
+    <div style="border: 2.5px dashed #1a1a1a; border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 5px">
+      {{ step(6, "Reflect") }}
+      <span style="font-size: 13.5px">{{ o.reflect or "What did I notice? Would this work with other numbers?" }}</span>
+      <span style="border-bottom: 2px solid #1a1a1a; height: 22px"></span>
+      <span style="border-bottom: 2px solid #1a1a1a; height: 22px"></span>
     </div>
   </div>
 {%- endif %}

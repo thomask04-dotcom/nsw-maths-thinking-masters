@@ -191,7 +191,7 @@ masters:
         - "“Doubling the sides of a rectangle doubles its area.” <b>Never</b> (MA3-2DS-02)"
         - "“Prime numbers are odd.” <b>Sometimes</b> (2) (MA3-RN-01)"
         - "“Angles on a straight line add to 180°.” <b>Always</b> (MA3-GM-03)"
-        - "“A bigger perimeter means a bigger area.” <b>Sometimes</b> (MA3-GM-02)"
+        - "“The square of a number ending in 5 ends in 25.” <b>Always</b>. Why? (MA3-MR-01)"
       look_for:
         - "Uses counterexamples deliberately"
         - "Gives general reasons, not just more examples"
@@ -247,7 +247,7 @@ masters:
         - "“⅝ is bigger than ½.” (MA3-RQF-01)"
         - "“Angles at a point add to 360°.” (MA3-GM-03)"
         - "“The probability of rolling an even number is ½.” (MA3-CHAN-01)"
-        - "“24 × 25 = 600.” Use a known fact. (MA3-MR-01)"
+        - "“35 × 35 = 3 × 4 hundreds + 25.” Explain why with an area model. (MA3-MR-01, MA3-2DS-02)"
       look_for:
         - "Gives a general argument, not one example"
         - "Uses precise vocabulary (factor, product, equivalent)"
@@ -256,12 +256,12 @@ overview:
   file: TeacherOverview.dc.html
   intro: "These eight blackline masters are <b>open templates</b>, not one-off worksheets. They give Year 5 and 6 students a place to <b>show, justify and generalise</b> their thinking through models, diagrams, symbols and written arguments, and can be reused across any Stage 3 focus area. Write, draw or glue the task into the box, or let students choose. Every master targets <b>MAO-WM-01</b>, especially reasoning and communicating."
   moves:
-    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Properties, decimals to thousandths, percentages; bar models; any task", masters: "1, 2, 3"}
-    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "0.5 vs 0.50, protractor scales, doubling sides, order of operations", masters: "4"}
-    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Parallelogram vs rhombus, ⅗ vs 60%, perimeter vs area", masters: "5"}
-    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Justify.”", try: "Primes are odd; multiplying makes bigger; area and perimeter", masters: "6"}
-    - {move: "Open it up", stem: "“Find lots of ways. What is the rule?”", try: "Rectangles with perimeter 24 cm, numbers with 3 factors", masters: "7"}
-    - {move: "Convince me", stem: "“Convince me (or a sceptic) that…”", try: "⅝ > ½, angles at a point, probability claims", masters: "8"}
+    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Properties, decimals to thousandths, percentages; bar models; any task", masters: "1, 2, 3", processes: "Understanding and fluency, communicating"}
+    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "0.5 vs 0.50, protractor scales, doubling sides, order of operations", masters: "4", processes: "Reasoning, communicating"}
+    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Parallelogram vs rhombus, ⅗ vs 60%, perimeter vs area", masters: "5", processes: "Understanding, reasoning"}
+    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Justify.”", try: "Primes are odd; multiplying makes bigger; area and perimeter", masters: "6", processes: "Reasoning"}
+    - {move: "Open it up", stem: "“Find lots of ways. What is the rule?”", try: "Rectangles with perimeter 24 cm, numbers with 3 factors", masters: "7", processes: "Problem solving, reasoning"}
+    - {move: "Convince me", stem: "“Convince me (or a sceptic) that…”", try: "⅝ > ½, angles at a point, probability claims", masters: "8", processes: "Reasoning, communicating"}
   phases:
     - title: Before
       text:
@@ -318,4 +318,4 @@ tools:
   - {id: graph-line, from: graph, title: "Line graph", codes: "MA3-DATA-02", use: "Plot and interpret line graphs, e.g. temperature over a day.", advice: "Line graphs and timelines are interpreted in Stage 3 Data.", options: {kind: line, categories: 8}}
   - {id: two-way-table, codes: "MA3-DATA-01"}
   - {id: spinners, codes: "MA3-CHAN-01"}
-  - {id: problem-solving, codes: "MAO-WM-01", options: {strategies: ["draw a diagram", "use a bar model", "make a table or list", "look for a pattern", "guess, check and improve", "work backwards", "solve a simpler problem", "write a number sentence"], checks: ["My estimate was close.", "I answered the question asked.", "I checked it another way.", "Is there another answer?"], explain: "My answer is … because … Therefore …"}}
+  - {id: problem-solving, codes: "MAO-WM-01", options: {representations: ["a bar model", "a number line", "an area model", "a table", "a diagram", "a number sentence"], connect: "e.g. known facts, the inverse, equivalence, the distributive property", reflect: "What did I notice? Will it always work? How do I know?", checks: ["My estimate was close.", "I answered the question asked.", "I checked it another way.", "Is there another answer?"], explain: "My answer is … because … Therefore …"}}

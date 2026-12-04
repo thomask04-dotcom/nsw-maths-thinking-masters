@@ -211,7 +211,7 @@ masters:
         - "“The difference between two numbers is 3. What could they be?” (MA1-CSQ-01)"
         - "“Show 326 in different ways.” (MA1-RWN-02)"
         - "“Make 24 counters into arrays.” (MA1-FG-01)"
-        - "“Build prisms from 12 cubes.” (MA1-3DS-02)"
+        - "<b>Mystery envelopes</b>: two different digit cards (0–5) total 7, 5 and 3. Find both solutions; ask “How do you know?” (MA1-CSQ-01)"
       look_for:
         - "Works systematically and spots turnarounds"
         - "Notices constant difference (4 and 7, 5 and 8)"
@@ -248,12 +248,12 @@ overview:
   file: TeacherOverview.dc.html
   intro: "These eight blackline masters are <b>open templates</b>, not one-off worksheets. They give Year 1 and 2 students a place to <b>show and explain</b> their thinking through models, drawings, number sentences and words, and can be reused across any Stage 1 focus area. Write, draw or glue the task into the box, or let students choose. Every master targets <b>MAO-WM-01</b>, especially communicating and reasoning."
   moves:
-    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Any number to 1000; any whole to 20 with related facts; any task", masters: "1, 2, 3"}
-    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "Common errors: split strategy for subtraction, 1010 for 110, gaps when measuring", masters: "4"}
-    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Square vs rectangle, cube vs prism, 47 vs 74, two arrays", masters: "5"}
-    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Show me.”", try: "Claims about adding, odd and even, units, clocks", masters: "6"}
-    - {move: "Open it up", stem: "“Find lots of ways. Have you found them all?”", try: "Numbers that add to 11, ways to show 326, arrays of 24", masters: "7"}
-    - {move: "Convince me", stem: "“Convince me (or a friend) that…”", try: "8 + 7 = 15, 5 + 2 = 3 + 4, half-past times", masters: "8"}
+    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Any number to 1000; any whole to 20 with related facts; any task", masters: "1, 2, 3", processes: "Understanding and fluency, communicating"}
+    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "Common errors: split strategy for subtraction, 1010 for 110, gaps when measuring", masters: "4", processes: "Reasoning, communicating"}
+    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Square vs rectangle, cube vs prism, 47 vs 74, two arrays", masters: "5", processes: "Understanding, reasoning"}
+    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Show me.”", try: "Claims about adding, odd and even, units, clocks", masters: "6", processes: "Reasoning"}
+    - {move: "Open it up", stem: "“Find lots of ways. Have you found them all?”", try: "Numbers that add to 11, ways to show 326, arrays of 24", masters: "7", processes: "Problem solving, reasoning"}
+    - {move: "Convince me", stem: "“Convince me (or a friend) that…”", try: "8 + 7 = 15, 5 + 2 = 3 + 4, half-past times", masters: "8", processes: "Reasoning, communicating"}
   phases:
     - title: Before
       text:
@@ -301,4 +301,4 @@ tools:
   - {id: graph, title: "Picture graph", codes: "MA1-DATA-01, MA1-DATA-02"}
   - {id: first-then, codes: "MA1-NSM-02"}
   - {id: visual-schedule, codes: "MA1-NSM-02"}
-  - {id: problem-solving, codes: "MAO-WM-01", options: {strategies: ["draw a diagram", "make it with materials", "act it out", "use a number line", "look for a pattern", "guess and check"], checks: ["My answer makes sense.", "I checked it another way."], explain: "My answer is … because …"}}
+  - {id: problem-solving, codes: "MAO-WM-01", options: {representations: ["a drawing", "materials", "acting it out", "a number line", "a ten frame", "part–part–whole"], connect: "e.g. number bonds, doubles, making ten", reflect: "What did I notice? Is there another answer?", checks: ["My answer makes sense.", "I checked it another way."], explain: "My answer is … because …"}}

@@ -246,6 +246,22 @@ def build_finder(built):
             item["stages"].append({"stage": sid, "use": p["use"], "advice": p["advice"], "codes": p["codes"],
                                    "label": p["label"], "pdf": f"{base}pdf/{sid}/{p['slug']}.pdf",
                                    "thumb": f"{base}thumbs/{sid}/{p['slug']}.png"})
+    # Extras: ready-made PDFs from extras/, copied to the website as they are
+    extra_dir, extra_thumbs = DOCS / "extras", DOCS / "thumbs" / "extras"
+    extra_dir.mkdir(parents=True, exist_ok=True)
+    extra_thumbs.mkdir(parents=True, exist_ok=True)
+    for e in SITE.get("extras") or []:
+        src = ROOT / "extras" / e["file"]
+        shutil.copy(src, extra_dir / e["file"])
+        slug = Path(e["file"]).stem
+        thumb = extra_thumbs / f"{slug}.png"
+        if shutil.which("pdftoppm") and (not thumb.exists() or thumb.stat().st_mtime < src.stat().st_mtime):
+            subprocess.run(["pdftoppm", "-png", "-singlefile", "-scale-to", "360", str(src), str(extra_thumbs / slug)], check=True)
+        item = items.setdefault(f"Extras|{e['title']}", {"title": e["title"], "group": "Extras", "kind": "extra", "stages": []})
+        for sid in e["stages"]:
+            item["stages"].append({"stage": sid, "use": e.get("use", ""), "advice": e.get("advice", ""),
+                                   "codes": e.get("codes", ""), "label": "Extra",
+                                   "pdf": f"{base}extras/{e['file']}", "thumb": f"{base}thumbs/extras/{slug}.png"})
     groups = SITE["finder"]["groups"]
     data = sorted(items.values(), key=lambda it: (groups.index(it["group"]) if it["group"] in groups else 99, it["title"]))
     DOCS.mkdir(exist_ok=True)

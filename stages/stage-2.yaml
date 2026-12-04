@@ -217,7 +217,7 @@ masters:
         - "“The product is 24. What could the factors be?” (MA2-MR-01)"
         - "“The answer is 1000. What could the question be?” (MA2-AR-01)"
         - "“Draw shapes with an area of 12 cm².” (MA2-2DS-03)"
-        - "“Draw nets for an open box.” (MA2-3DS-01)"
+        - "<b>Make it equal</b>: digits 1–9 once each in _ + _ = _ + _. How many solutions? (MA2-AR-02)"
         - "“Mark fractions equal to ½ on number lines.” (MA2-PF-01)"
       look_for:
         - "Works systematically (1 × 24, 2 × 12…)"
@@ -255,12 +255,12 @@ overview:
   file: TeacherOverview.dc.html
   intro: "These eight blackline masters are <b>open templates</b>, not one-off worksheets. They give Year 3 and 4 students a place to <b>show, explain and justify</b> their thinking through models, diagrams, number sentences and words, and can be reused across any Stage 2 focus area. Write, draw or glue the task into the box, or let students choose. Every master targets <b>MAO-WM-01</b>, especially communicating and reasoning."
   moves:
-    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Numbers to tens of thousands and hundredths; bar models; any task", masters: "1, 2, 3"}
-    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "Smaller-from-larger, 0.45 vs 0.5, ⅓ vs ½, angle arm length", masters: "4"}
-    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Square vs rhombus, prism vs pyramid, ¼ vs ⅕", masters: "5"}
-    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Justify.”", try: "Multiplying makes bigger; longer decimals; unit fractions", masters: "6"}
-    - {move: "Open it up", stem: "“Find lots of ways. Have you found them all?”", try: "Factors of 24, area of 12 cm², nets", masters: "7"}
-    - {move: "Convince me", stem: "“Convince me (or a friend) that…”", try: "6 × 8 = 48, ⅔ > ½, right angles, time", masters: "8"}
+    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Numbers to tens of thousands and hundredths; bar models; any task", masters: "1, 2, 3", processes: "Understanding and fluency, communicating"}
+    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "Smaller-from-larger, 0.45 vs 0.5, ⅓ vs ½, angle arm length", masters: "4", processes: "Reasoning, communicating"}
+    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Square vs rhombus, prism vs pyramid, ¼ vs ⅕", masters: "5", processes: "Understanding, reasoning"}
+    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Justify.”", try: "Multiplying makes bigger; longer decimals; unit fractions", masters: "6", processes: "Reasoning"}
+    - {move: "Open it up", stem: "“Find lots of ways. Have you found them all?”", try: "Factors of 24, area of 12 cm², nets", masters: "7", processes: "Problem solving, reasoning"}
+    - {move: "Convince me", stem: "“Convince me (or a friend) that…”", try: "6 × 8 = 48, ⅔ > ½, right angles, time", masters: "8", processes: "Reasoning, communicating"}
   phases:
     - title: Before
       text:
@@ -316,4 +316,4 @@ tools:
   - {id: graph-column, from: graph, title: "Column graph", codes: "MA2-DATA-01, MA2-DATA-02", use: "Construct column graphs with a given scale; write the scale in the boxes.", advice: "Column graphs with scale intervals of 1, then many-to-one scales (Stage 2 Data).", options: {kind: column}}
   - {id: dot-plot, codes: "MA2-DATA-01, MA2-DATA-02"}
   - {id: spinners, codes: "MA2-CHAN-01"}
-  - {id: problem-solving, codes: "MAO-WM-01", options: {strategies: ["draw a diagram", "use a bar model", "use a number line", "make a table or list", "look for a pattern", "guess, check and improve", "work backwards"], checks: ["My estimate was close.", "My answer makes sense.", "I checked using the inverse."], explain: "My answer is … because … so …"}}
+  - {id: problem-solving, codes: "MAO-WM-01", options: {representations: ["a bar model", "a number line", "an array", "a table", "a diagram", "materials"], connect: "e.g. known facts, the inverse, turnarounds, place value", checks: ["My estimate was close.", "My answer makes sense.", "I checked using the inverse."], explain: "My answer is … because … so …"}}

@@ -154,7 +154,7 @@ masters:
         - "<b>3D</b>: a ball and a can: both roll, but only one stacks (MAE-3DS-01)"
         - "<b>Numbers</b>: 5 as a dice pattern vs 5 on a ten frame; 13 vs 30 (MAE-RWN)"
         - "<b>Patterns</b>: AB vs ABB repeating patterns (MAE-FG-01)"
-        - "<b>Containers</b> or two <b>data displays</b>"
+        - "<b>Pattern blocks</b>: a yellow hexagon and the red pieces that cover it. “These would fit, wouldn’t they?” (MAE-2DS-01)"
       look_for:
         - "Names features (sides, corners, curved, flat), not only looks"
         - "Relies on orientation (“it’s upside down”)"
@@ -250,16 +250,16 @@ overview:
   file: TeacherOverview.dc.html
   intro: "These eight blackline masters are <b>open templates</b>, not one-off worksheets. Each gives Kindergarten students a place to <b>show</b> their thinking by drawing, building, talking and writing, and can be reused across any Early Stage 1 focus area. You (or your students) write, draw or glue the task into the box. Every master targets the Working mathematically outcome (<b>MAO-WM-01</b>), especially communicating and reasoning."
   moves:
-    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Any number to 20; any whole to 10; any task", masters: "1, 2, 3"}
-    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "Two answers to a “how many more?”, a shape name, or which is longer", masters: "4"}
-    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Two shapes, objects, numbers, patterns or collections, chosen by you or the student", masters: "5"}
-    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Show me.”", try: "Claims about counting, shapes, volume, mass or time", masters: "6"}
-    - {move: "Open it up", stem: "“Find lots of ways. Have you found them all?”", try: "Ways to make a number, sort a collection or build a pattern", masters: "7"}
-    - {move: "Convince me", stem: "“Convince me (or a friend) that…”", try: "A fair share, “this is longer”, or “there are 8 here”", masters: "8"}
+    - {move: "Thinkboards", stem: "“Show me your number / your thinking in different ways.”", try: "Any number to 20; any whole to 10; any task", masters: "1, 2, 3", processes: "Understanding and fluency, communicating"}
+    - {move: "Who is correct?", stem: "“A says…, B says… Who is correct? How do you know?”", try: "Two answers to a “how many more?”, a shape name, or which is longer", masters: "4", processes: "Reasoning, communicating"}
+    - {move: "Same and different", stem: "“What is the same? What is different?”", try: "Two shapes, objects, numbers, patterns or collections, chosen by you or the student", masters: "5", processes: "Understanding, reasoning"}
+    - {move: "Always, sometimes, never", stem: "“Is this always, sometimes or never true? Show me.”", try: "Claims about counting, shapes, volume, mass or time", masters: "6", processes: "Reasoning"}
+    - {move: "Open it up", stem: "“Find lots of ways. Have you found them all?”", try: "Ways to make a number, sort a collection or build a pattern", masters: "7", processes: "Problem solving, reasoning"}
+    - {move: "Convince me", stem: "“Convince me (or a friend) that…”", try: "A fair share, “this is longer”, or “there are 8 here”", masters: "8", processes: "Reasoning, communicating"}
   phases:
     - title: Before
       text:
-        - "Do the task with <b>concrete materials first</b>. The teaching advice stresses manipulating real objects, especially for forming groups. The sheet records thinking; it doesn’t replace hands-on work."
+        - "Do the task with <b>concrete materials first</b>. The sheet records thinking; it doesn’t replace hands-on work."
         - "Read every prompt aloud. Model one example on an enlarged (A3) copy."
     - title: During
       text:
@@ -270,10 +270,10 @@ overview:
         - "Share two or three contrasting responses. Ask: <i>“How is Jai’s way the same as Ava’s?”</i> This rehearses the same-and-different move."
         - "Annotate the sheet with what you heard. It becomes evidence for the “look for” points."
   tips:
-    - "Fill the “task” box by hand, glue in a picture or photo of materials, or let students choose their own (e.g. “Pick two shapes from the tub” for Same and different). Copies can also be edited on the canvas before printing."
-    - "Masters print on A4; enlarge to A3 for small-group work, or slip into a plastic sleeve for whiteboard markers."
-    - "The sheets use “and … makes” rather than +, − and =. The teaching advice notes that formal number sentences are introduced in Stage 1."
-    - "Use everyday and culturally familiar contexts. The teaching advice highlights storytelling and items collected on-Country, and notes that “familiar” objects differ between students."
+    - "Fill the task box by hand, glue in a picture, or let students choose (e.g. “Pick two shapes from the tub”)."
+    - "Print on A4; enlarge to A3 for groups, or use plastic sleeves with whiteboard markers."
+    - "The sheets use “and … makes”. Formal number sentences (+, −, =) start in Stage 1."
+    - "Use familiar contexts, storytelling and items collected on-Country."
 
 # Teacher notes pages: two masters per page. The file names are the canvas artboards.
 notes_pages:
